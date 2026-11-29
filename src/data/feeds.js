@@ -1,7 +1,21 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-11-29T01:20:47.761Z",
+  "updated": "2026-11-29T13:27:48.025Z",
   "items": [
+    {
+      "title": "Les premières solutions concrètes des ordinateurs quantiques peuvent le jour dans le domaine de la production d'énergie, d'après des rapports dont certains annoncent les applications commerciales pour 2029",
+      "link": "https://quantique.developpez.com/actu/389569/Les-premieres-solutions-concretes-des-ordinateurs-quantiques-peuvent-le-jour-dans-le-domaine-de-la-production-d-energie-d-apres-des-rapports-dont-certains-annoncent-les-applications-commerciales-pour-2029/",
+      "source": "Developpez.com",
+      "site": "quantique.developpez.com",
+      "date": "2026-11-29T10:55:00.000Z"
+    },
+    {
+      "title": "Nos chroniqueuses et chroniqueurs ont du talent — « Libre à vous ! » du 10 novembre 2026 — Podcasts et références",
+      "link": "https://linuxfr.org/news/nos-chroniqueuses-et-chroniqueurs-ont-du-talent-libre-a-vous-du-10-novembre-2026-podcasts-et-references",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-11-29T08:05:11.000Z"
+    },
     {
       "title": "Le physicien Michael Nielsen retire de la circulation son manuel gratuit sur l'IA intitulé « Neural Networks and Deep Learning », après 13 ans : « Les labos de pointe en IA mettent en danger l'humanité »",
       "link": "https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/",
@@ -59,13 +73,6 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-11-27T15:51:00.000Z"
     },
     {
-      "title": "« Pas de GPS, pas de Starlink, pas de problème » : un lycéen ukrainien conçoit un pilote automatique de drone basé sur l'IA fonctionnant sans signaux satellites, et remporte un prix présidentiel",
-      "link": "https://embarque.developpez.com/actu/389560/-Pas-de-GPS-pas-de-Starlink-pas-de-probleme-un-lyceen-ukrainien-concoit-un-pilote-automatique-de-drone-base-sur-l-IA-fonctionnant-sans-signaux-satellites-et-remporte-un-prix-presidentiel/",
-      "source": "Developpez.com",
-      "site": "embarque.developpez.com",
-      "date": "2026-11-27T15:12:00.000Z"
-    },
-    {
       "title": "Mini-Kit - Pour faire un bilan de santé de votre Windows",
       "link": "https://korben.info/mini-kit-diagnostic-rapide-pc-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
@@ -78,13 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "camilleroux.com",
       "date": "2026-11-27T11:13:23.000Z"
-    },
-    {
-      "title": "La domotique, c'est quoi : protocoles, cloud ou local, et premiers pas",
-      "link": "https://jurojin.net/cest-quoi-la-domotique/",
-      "source": "Journal du hacker",
-      "site": "jurojin.net",
-      "date": "2026-11-26T18:02:10.000Z"
     }
   ]
 };

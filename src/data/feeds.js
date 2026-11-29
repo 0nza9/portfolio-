@@ -1,7 +1,14 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-11-28T16:56:09.591Z",
+  "updated": "2026-11-29T01:20:47.761Z",
   "items": [
+    {
+      "title": "Le physicien Michael Nielsen retire de la circulation son manuel gratuit sur l'IA intitulé « Neural Networks and Deep Learning », après 13 ans : « Les labos de pointe en IA mettent en danger l'humanité »",
+      "link": "https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-11-28T17:41:00.000Z"
+    },
     {
       "title": "Petite histoire du Cambodge",
       "link": "https://korben.info/cambodge-histoire-protectorat-khmers-rouges.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -57,13 +64,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Developpez.com",
       "site": "embarque.developpez.com",
       "date": "2026-11-27T15:12:00.000Z"
-    },
-    {
-      "title": "« Ce n'est pas un signe de recul » : le vote historique sur la syndicalisation chez Rockstar a échoué, avec 75 % de votes contre, mais les organisateurs vont « continuer à se battre »",
-      "link": "https://jeux.developpez.com/actu/389558/-Ce-n-est-pas-un-signe-de-recul-le-vote-historique-sur-la-syndicalisation-chez-Rockstar-a-echoue-avec-75-pourcent-de-votes-contre-mais-les-organisateurs-vont-continuer-a-se-battre/",
-      "source": "Developpez.com",
-      "site": "jeux.developpez.com",
-      "date": "2026-11-27T13:53:00.000Z"
     },
     {
       "title": "Mini-Kit - Pour faire un bilan de santé de votre Windows",

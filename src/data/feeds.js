@@ -1,13 +1,41 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-11-29T13:27:48.025Z",
+  "updated": "2026-11-29T22:41:54.207Z",
   "items": [
+    {
+      "title": "Venez nous retrouver à Open Source Experience les 9 et 10 décembre #OSXP2026",
+      "link": "https://linuxfr.org/news/venez-nous-retrouver-a-open-source-experience-les-9-et-10-decembre-osxp2026",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-11-29T20:21:25.000Z"
+    },
+    {
+      "title": "Portrait de Killian Larcher, cofondateur de Portabase",
+      "link": "https://www.rudeops.com/portraits/killian-larcher",
+      "source": "Journal du hacker",
+      "site": "rudeops.com",
+      "date": "2026-11-29T14:45:54.000Z"
+    },
     {
       "title": "Les premières solutions concrètes des ordinateurs quantiques peuvent le jour dans le domaine de la production d'énergie, d'après des rapports dont certains annoncent les applications commerciales pour 2029",
       "link": "https://quantique.developpez.com/actu/389569/Les-premieres-solutions-concretes-des-ordinateurs-quantiques-peuvent-le-jour-dans-le-domaine-de-la-production-d-energie-d-apres-des-rapports-dont-certains-annoncent-les-applications-commerciales-pour-2029/",
       "source": "Developpez.com",
       "site": "quantique.developpez.com",
       "date": "2026-11-29T10:55:00.000Z"
+    },
+    {
+      "title": "Votre agent IA ne devrait pas pouvoir faire planter votre PC",
+      "link": "https://blog.ght1pc9kc.fr/2026/votre-agent-ia-ne-devrait-pas-pouvoir-faire-planter-votre-pc/",
+      "source": "Journal du hacker",
+      "site": "blog.ght1pc9kc.fr",
+      "date": "2026-11-29T10:37:15.000Z"
+    },
+    {
+      "title": "AI Fatigue : quand la productivité des uns devient la charge cognitive des autres",
+      "link": "https://tferdinand.net/ai-fatigue-workslop-tokenmaxxing/",
+      "source": "Journal du hacker",
+      "site": "tferdinand.net",
+      "date": "2026-11-29T09:49:57.000Z"
     },
     {
       "title": "Nos chroniqueuses et chroniqueurs ont du talent — « Libre à vous ! » du 10 novembre 2026 — Podcasts et références",
@@ -57,34 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Developpez.com",
       "site": "web.developpez.com",
       "date": "2026-11-27T18:59:00.000Z"
-    },
-    {
-      "title": "NVIDIA accepte de verser 290 millions de dollars pour solder le litige sur le minage",
-      "link": "https://next.ink/270694/nvidia-accepte-de-verser-290-millions-de-dollars-pour-solder-le-litige-sur-le-minage/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-11-27T16:30:37.000Z"
-    },
-    {
-      "title": "Oui, on peut faire tourner macOS sur une base Linux",
-      "link": "https://next.ink/270674/oui-on-peut-faire-tourner-macos-sur-une-base-linux/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-11-27T15:51:00.000Z"
-    },
-    {
-      "title": "Mini-Kit - Pour faire un bilan de santé de votre Windows",
-      "link": "https://korben.info/mini-kit-diagnostic-rapide-pc-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-11-27T13:49:54.000Z"
-    },
-    {
-      "title": "Veille 84 - 40 actus qu'il ne fallait pas rater cette semaine",
-      "link": "https://www.camilleroux.com/claude-code-dbdelve-rustrak-veille-84/",
-      "source": "Journal du hacker",
-      "site": "camilleroux.com",
-      "date": "2026-11-27T11:13:23.000Z"
     }
   ]
 };

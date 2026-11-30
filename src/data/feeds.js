@@ -1,7 +1,42 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-11-29T22:41:54.207Z",
+  "updated": "2026-11-30T08:30:54.629Z",
   "items": [
+    {
+      "title": "La RAM hors de prix pourrait durer jusqu’en 2028",
+      "link": "https://next.ink/270739/la-ram-hors-de-prix-pourrait-durer-jusquen-2028/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-11-30T08:04:16.000Z"
+    },
+    {
+      "title": "Kapitsa - Le moteur LLM local super rapide pour Apple Silicon",
+      "link": "https://korben.info/kapitsa-inference-llm-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-11-30T07:41:09.000Z"
+    },
+    {
+      "title": "Dans la zone euro, une adoption plus rapide de l’IA qu’aux États-Unis",
+      "link": "https://next.ink/270729/dans-la-zone-euro-une-adoption-plus-rapide-de-lia-quaux-etats-unis/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-11-30T07:12:13.000Z"
+    },
+    {
+      "title": "Bae - Pour vraiment piloter à distance le Monsieur Cuisine de Lidl",
+      "link": "https://korben.info/monsieur-cuisine-connect-bae-cuisine.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-11-30T07:11:58.000Z"
+    },
+    {
+      "title": "unkernel - 4 vrais usages pour un Linux en WebAssembly",
+      "link": "https://korben.info/unkernel-linux-webassembly.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-11-30T06:56:01.000Z"
+    },
     {
       "title": "Venez nous retrouver à Open Source Experience les 9 et 10 décembre #OSXP2026",
       "link": "https://linuxfr.org/news/venez-nous-retrouver-a-open-source-experience-les-9-et-10-decembre-osxp2026",
@@ -50,41 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
       "date": "2026-11-28T17:41:00.000Z"
-    },
-    {
-      "title": "Petite histoire du Cambodge",
-      "link": "https://korben.info/cambodge-histoire-protectorat-khmers-rouges.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-11-28T16:17:40.000Z"
-    },
-    {
-      "title": "SPIP et ses mises à jour",
-      "link": "https://linuxfr.org/news/spip-et-ses-mises-a-jour",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-11-28T15:39:29.000Z"
-    },
-    {
-      "title": "Flock : Manhack Nettoyage",
-      "link": "https://next.ink/270650/flock-manhack-nettoyage/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-11-28T12:37:00.000Z"
-    },
-    {
-      "title": "usb-rea - Pour faire du reverse engineering d'appareils USB en quelques clics",
-      "link": "https://korben.info/usb-rea-pilote-linux-gadget-usb.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-11-28T07:59:21.000Z"
-    },
-    {
-      "title": "La tarification par surveillance exploite l'IA et les données personnelles pour majorer les prix selon le profil. Elle expose certains consommateurs à des prix inéquitables, voire discriminatoires",
-      "link": "https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires/",
-      "source": "Developpez.com",
-      "site": "web.developpez.com",
-      "date": "2026-11-27T18:59:00.000Z"
     }
   ]
 };

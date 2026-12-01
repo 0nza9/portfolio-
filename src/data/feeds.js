@@ -1,41 +1,83 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-11-30T08:30:54.629Z",
+  "updated": "2026-12-01T02:15:34.243Z",
   "items": [
     {
-      "title": "La RAM hors de prix pourrait durer jusqu’en 2028",
-      "link": "https://next.ink/270739/la-ram-hors-de-prix-pourrait-durer-jusquen-2028/",
+      "title": "Alors qu'OpenAI et Anthropic annoncent de plus en plus de percées mathématiques, des experts se demandent si ces laboratoires d'IA ne cachent pas des découvertes capables de briser le chiffrement",
+      "link": "https://intelligence-artificielle.developpez.com/actu/389623/Alors-qu-OpenAI-et-Anthropic-annoncent-de-plus-en-plus-de-percees-mathematiques-des-experts-se-demandent-si-ces-laboratoires-d-IA-ne-cachent-pas-des-decouvertes-capables-de-briser-le-chiffrement/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-11-30T22:34:00.000Z"
+    },
+    {
+      "title": "Éric Bothorel, bloqué en ADSL, proposé à la présidence de l’Arcep",
+      "link": "https://next.ink/271063/eric-bothorel-bloque-en-adsl-propose-a-la-presidence-de-larcep/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-11-30T08:04:16.000Z"
+      "date": "2026-11-30T18:54:13.000Z"
     },
     {
-      "title": "Kapitsa - Le moteur LLM local super rapide pour Apple Silicon",
-      "link": "https://korben.info/kapitsa-inference-llm-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-11-30T07:41:09.000Z"
+      "title": "ONLYOFFICE Apps : huit nouveaux exemples pour les SDK Embed et Plugins, du workflow d'approbation aux plugins",
+      "link": "https://onlyoffice.developpez.com/actu/389616/ONLYOFFICE-Apps-huit-nouveaux-exemples-pour-les-SDK-Embed-et-Plugins-du-workflow-d-approbation-aux-plugins/",
+      "source": "Developpez.com",
+      "site": "onlyoffice.developpez.com",
+      "date": "2026-11-30T17:10:00.000Z"
     },
     {
-      "title": "Dans la zone euro, une adoption plus rapide de l’IA qu’aux États-Unis",
-      "link": "https://next.ink/270729/dans-la-zone-euro-une-adoption-plus-rapide-de-lia-quaux-etats-unis/",
+      "title": "Revue de presse de l’April pour la semaine 48 de l’année 2026",
+      "link": "https://linuxfr.org/news/revue-de-presse-de-l-april-pour-la-semaine-48-de-l-annee-2026",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-11-30T17:07:20.000Z"
+    },
+    {
+      "title": "☕️ Flock : partenariat de Stockholm entre presse et IA",
+      "link": "https://next.ink/brief-article/flock-partenariat-de-stockholm-entre-presse-et-ia/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-11-30T07:12:13.000Z"
+      "date": "2026-11-30T16:55:21.000Z"
     },
     {
-      "title": "Bae - Pour vraiment piloter à distance le Monsieur Cuisine de Lidl",
-      "link": "https://korben.info/monsieur-cuisine-connect-bae-cuisine.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-11-30T07:11:58.000Z"
+      "title": "☕️ Fuites de données : au tour du CHU de Bordeaux",
+      "link": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-11-30T16:31:20.000Z"
     },
     {
-      "title": "unkernel - 4 vrais usages pour un Linux en WebAssembly",
-      "link": "https://korben.info/unkernel-linux-webassembly.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "JetBrains annonce la disponibilité de la version 2026.3 de Qodana, son outil d'analyse de la qualité du code, avec l'intégration des projets Dart et Flutter, et des améliorations en matière de sécurité",
+      "link": "https://jetbrains.developpez.com/actu/389608/JetBrains-annonce-la-disponibilite-de-la-version-2026-3-de-Qodana-son-outil-d-analyse-de-la-qualite-du-code-avec-l-integration-des-projets-Dart-et-Flutter-et-des-ameliorations-en-matiere-de-securite/",
+      "source": "Developpez.com",
+      "site": "jetbrains.developpez.com",
+      "date": "2026-11-30T16:31:00.000Z"
+    },
+    {
+      "title": "Win4Wine - Le menu Démarrer de XP revient sous Linux",
+      "link": "https://korben.info/debian-skin-windows-xp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-11-30T06:56:01.000Z"
+      "date": "2026-11-30T16:09:57.000Z"
+    },
+    {
+      "title": "SimCity 2000 en natif sur Mac Silicon, sans Rosetta",
+      "link": "https://korben.info/jeux-dos-gog-mac-dosbox.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-11-30T13:11:13.000Z"
+    },
+    {
+      "title": "Thermal Master P3 Lite - la caméra thermique pour smartphone qui va à l'essentiel",
+      "link": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-11-30T09:55:56.000Z"
+    },
+    {
+      "title": "Liens intéressants Journal du hacker semaine #48",
+      "link": "https://blog.journalduhacker.net/index.php?article615/liens-interessants-journal-du-hacker-semaine-48-2026",
+      "source": "Journal du hacker",
+      "site": "blog.journalduhacker.net",
+      "date": "2026-11-30T05:10:09.000Z"
     },
     {
       "title": "Venez nous retrouver à Open Source Experience les 9 et 10 décembre #OSXP2026",
@@ -43,48 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "LinuxFr.org",
       "site": "linuxfr.org",
       "date": "2026-11-29T20:21:25.000Z"
-    },
-    {
-      "title": "Portrait de Killian Larcher, cofondateur de Portabase",
-      "link": "https://www.rudeops.com/portraits/killian-larcher",
-      "source": "Journal du hacker",
-      "site": "rudeops.com",
-      "date": "2026-11-29T14:45:54.000Z"
-    },
-    {
-      "title": "Les premières solutions concrètes des ordinateurs quantiques peuvent le jour dans le domaine de la production d'énergie, d'après des rapports dont certains annoncent les applications commerciales pour 2029",
-      "link": "https://quantique.developpez.com/actu/389569/Les-premieres-solutions-concretes-des-ordinateurs-quantiques-peuvent-le-jour-dans-le-domaine-de-la-production-d-energie-d-apres-des-rapports-dont-certains-annoncent-les-applications-commerciales-pour-2029/",
-      "source": "Developpez.com",
-      "site": "quantique.developpez.com",
-      "date": "2026-11-29T10:55:00.000Z"
-    },
-    {
-      "title": "Votre agent IA ne devrait pas pouvoir faire planter votre PC",
-      "link": "https://blog.ght1pc9kc.fr/2026/votre-agent-ia-ne-devrait-pas-pouvoir-faire-planter-votre-pc/",
-      "source": "Journal du hacker",
-      "site": "blog.ght1pc9kc.fr",
-      "date": "2026-11-29T10:37:15.000Z"
-    },
-    {
-      "title": "AI Fatigue : quand la productivité des uns devient la charge cognitive des autres",
-      "link": "https://tferdinand.net/ai-fatigue-workslop-tokenmaxxing/",
-      "source": "Journal du hacker",
-      "site": "tferdinand.net",
-      "date": "2026-11-29T09:49:57.000Z"
-    },
-    {
-      "title": "Nos chroniqueuses et chroniqueurs ont du talent — « Libre à vous ! » du 10 novembre 2026 — Podcasts et références",
-      "link": "https://linuxfr.org/news/nos-chroniqueuses-et-chroniqueurs-ont-du-talent-libre-a-vous-du-10-novembre-2026-podcasts-et-references",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-11-29T08:05:11.000Z"
-    },
-    {
-      "title": "Le physicien Michael Nielsen retire de la circulation son manuel gratuit sur l'IA intitulé « Neural Networks and Deep Learning », après 13 ans : « Les labos de pointe en IA mettent en danger l'humanité »",
-      "link": "https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-11-28T17:41:00.000Z"
     }
   ]
 };

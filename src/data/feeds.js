@@ -1,90 +1,90 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-01T02:15:34.243Z",
+  "updated": "2026-12-01T22:42:47.328Z",
   "items": [
     {
-      "title": "Alors qu'OpenAI et Anthropic annoncent de plus en plus de percées mathématiques, des experts se demandent si ces laboratoires d'IA ne cachent pas des découvertes capables de briser le chiffrement",
-      "link": "https://intelligence-artificielle.developpez.com/actu/389623/Alors-qu-OpenAI-et-Anthropic-annoncent-de-plus-en-plus-de-percees-mathematiques-des-experts-se-demandent-si-ces-laboratoires-d-IA-ne-cachent-pas-des-decouvertes-capables-de-briser-le-chiffrement/",
+      "title": "« Cette époque est révolue. Désormais, on décrit les applis à une IA en langue naturelle » : un haut responsable de Microsoft estime que lire et écrire le code n'est plus nécessaire à l'instar de l'assembleur",
+      "link": "https://intelligence-artificielle.developpez.com/actu/389667/-Cette-epoque-est-revolue-Desormais-on-decrit-les-applis-a-une-IA-en-langue-naturelle-un-haut-responsable-de-Microsoft-estime-que-lire-et-ecrire-le-code-n-est-plus-necessaire-a-l-instar-de-l-assembleur/",
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-11-30T22:34:00.000Z"
+      "date": "2026-12-01T21:33:00.000Z"
     },
     {
-      "title": "Éric Bothorel, bloqué en ADSL, proposé à la présidence de l’Arcep",
-      "link": "https://next.ink/271063/eric-bothorel-bloque-en-adsl-propose-a-la-presidence-de-larcep/",
+      "title": "☕️ Shadow toujours à l’arrêt après des attaques",
+      "link": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-11-30T18:54:13.000Z"
+      "date": "2026-12-01T20:53:31.000Z"
     },
     {
-      "title": "ONLYOFFICE Apps : huit nouveaux exemples pour les SDK Embed et Plugins, du workflow d'approbation aux plugins",
-      "link": "https://onlyoffice.developpez.com/actu/389616/ONLYOFFICE-Apps-huit-nouveaux-exemples-pour-les-SDK-Embed-et-Plugins-du-workflow-d-approbation-aux-plugins/",
+      "title": "Donald Trump veut imposer l'usage du terme « superintelligence » face à son adoption timide, y compris par ses propres alliés. Le président ne dispose toutefois d'aucun pouvoir légal en la matière",
+      "link": "https://intelligence-artificielle.developpez.com/actu/389663/Donald-Trump-veut-imposer-l-usage-du-terme-superintelligence-face-a-son-adoption-timide-y-compris-par-ses-propres-allies-Le-president-ne-dispose-toutefois-d-aucun-pouvoir-legal-en-la-matiere/",
       "source": "Developpez.com",
-      "site": "onlyoffice.developpez.com",
-      "date": "2026-11-30T17:10:00.000Z"
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-01T17:55:00.000Z"
     },
     {
-      "title": "Revue de presse de l’April pour la semaine 48 de l’année 2026",
-      "link": "https://linuxfr.org/news/revue-de-presse-de-l-april-pour-la-semaine-48-de-l-annee-2026",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-11-30T17:07:20.000Z"
-    },
-    {
-      "title": "☕️ Flock : partenariat de Stockholm entre presse et IA",
-      "link": "https://next.ink/brief-article/flock-partenariat-de-stockholm-entre-presse-et-ia/",
+      "title": "Quatre ans d’IA générative : d’une « démo maladroite » à l’omniprésence",
+      "link": "https://next.ink/271372/quatre-ans-dia-generative-dune-demo-maladroite-a-lomnipresence/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-11-30T16:55:21.000Z"
+      "date": "2026-12-01T17:04:05.000Z"
     },
     {
-      "title": "☕️ Fuites de données : au tour du CHU de Bordeaux",
-      "link": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/",
+      "title": "Ce que je fais avec Claude : ma généalogie ·",
+      "link": "https://cedric.dkmp.be/ce-que-je-fais-avec-claude-ma-genealogie.html",
+      "source": "Journal du hacker",
+      "site": "cedric.dkmp.be",
+      "date": "2026-12-01T16:41:13.000Z"
+    },
+    {
+      "title": "Évolution de l’IA : OpenAI veut de l’auto-régulation, Anthropic milite pour une loi",
+      "link": "https://next.ink/271385/evolution-de-lia-openai-veut-de-lauto-regulation-anthropic-milite-pour-une-loi/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-11-30T16:31:20.000Z"
+      "date": "2026-12-01T16:10:15.000Z"
     },
     {
-      "title": "JetBrains annonce la disponibilité de la version 2026.3 de Qodana, son outil d'analyse de la qualité du code, avec l'intégration des projets Dart et Flutter, et des améliorations en matière de sécurité",
-      "link": "https://jetbrains.developpez.com/actu/389608/JetBrains-annonce-la-disponibilite-de-la-version-2026-3-de-Qodana-son-outil-d-analyse-de-la-qualite-du-code-avec-l-integration-des-projets-Dart-et-Flutter-et-des-ameliorations-en-matiere-de-securite/",
+      "title": "JetBrains annonce YouTrack 2026.3, la dernière version de son logiciel de suivi des bogues, de gestion des tickets et de gestion de projet, avec l'IA selon vos conditions",
+      "link": "https://jetbrains.developpez.com/actu/389657/JetBrains-annonce-YouTrack-2026-3-la-derniere-version-de-son-logiciel-de-suivi-des-bogues-de-gestion-des-tickets-et-de-gestion-de-projet-avec-l-IA-selon-vos-conditions/",
       "source": "Developpez.com",
       "site": "jetbrains.developpez.com",
-      "date": "2026-11-30T16:31:00.000Z"
+      "date": "2026-12-01T15:53:00.000Z"
     },
     {
-      "title": "Win4Wine - Le menu Démarrer de XP revient sous Linux",
-      "link": "https://korben.info/debian-skin-windows-xp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "Test de l'improbable coussin chauffant Mellow de chez Duux",
+      "link": "https://korben.info/test-de-limprobable-coussin-chauffant-mellow-de-chez-duux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-11-30T16:09:57.000Z"
+      "date": "2026-12-01T15:32:52.000Z"
     },
     {
-      "title": "SimCity 2000 en natif sur Mac Silicon, sans Rosetta",
-      "link": "https://korben.info/jeux-dos-gog-mac-dosbox.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-11-30T13:11:13.000Z"
-    },
-    {
-      "title": "Thermal Master P3 Lite - la caméra thermique pour smartphone qui va à l'essentiel",
-      "link": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-11-30T09:55:56.000Z"
-    },
-    {
-      "title": "Liens intéressants Journal du hacker semaine #48",
-      "link": "https://blog.journalduhacker.net/index.php?article615/liens-interessants-journal-du-hacker-semaine-48-2026",
+      "title": "Framasuite : 18 outils pour coopérer, sans être enfermé⋅e",
+      "link": "https://framablog.org/2026/12/01/framasuite-18-outils-pour-cooperer/",
       "source": "Journal du hacker",
-      "site": "blog.journalduhacker.net",
-      "date": "2026-11-30T05:10:09.000Z"
+      "site": "framablog.org",
+      "date": "2026-12-01T10:05:17.000Z"
     },
     {
-      "title": "Venez nous retrouver à Open Source Experience les 9 et 10 décembre #OSXP2026",
-      "link": "https://linuxfr.org/news/venez-nous-retrouver-a-open-source-experience-les-9-et-10-decembre-osxp2026",
+      "title": "Chiens-robots - La Chine passe leur export sous licence",
+      "link": "https://korben.info/chine-export-robotique-actionneurs.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-01T09:49:22.000Z"
+    },
+    {
+      "title": "L'application Korben officielle débarque sur iPhone, iPad et Android",
+      "link": "https://korben.info/application-korben-ios-android.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-01T09:30:00.000Z"
+    },
+    {
+      "title": "SpeedCrunch 1.2 la calculette ergonomique rapide",
+      "link": "https://linuxfr.org/news/speedcrunch-1-2-la-calculette-ergonomique-rapide",
       "source": "LinuxFr.org",
       "site": "linuxfr.org",
-      "date": "2026-11-29T20:21:25.000Z"
+      "date": "2026-12-01T08:44:23.000Z"
     }
   ]
 };

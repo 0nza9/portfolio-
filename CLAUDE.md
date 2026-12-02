@@ -13,7 +13,7 @@ All site content is in **French**; keep new copy in French with proper typograph
 - Fonts from Google Fonts in each page `<head>`: Fraunces (headings), Inter (body), JetBrains Mono (labels/badges), Caveat (about-page sticky notes).
 
 ## Pages
-- `index.html` – home "dashboard": hero, "En bref", project slider (2 slides), sidebar (statut + CV, Discord live widget, skills), footer "Tech talk" RSS marquee.
+- `index.html` – home "dashboard": hero, "En bref", project slider (3 slides: RustianLife, Sound React, Desktop Widgets → GitHub repo), sidebar (statut + CV, Discord live widget, skills), footer "Tech talk" RSS marquee.
 All pages sit at the repo root so Netlify serves them at clean URLs (`/about`, `/rustianlife`…).
 - `about.html` – "Mon tableau": draggable sticky notes + polaroid board (desktop only), `#contact`.
 - `parcours.html` – "Mon parcours": vertical timeline (`.parcours` in `input.css`; `li.is-current` = filled dot, dashed line to `li.is-next`). Université Gustave Eiffel, licence informatique-mathématiques 2023–2025 (L1–L2) → BTS SIO SLAM 2025–2027 (2e année) → objectif licence/bachelor puis master en alternance.

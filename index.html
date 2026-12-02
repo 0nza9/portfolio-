@@ -118,7 +118,7 @@
       <div id="projects" class="reveal flex flex-col gap-3 scroll-mt-6" data-slider>
       <div class="flex items-end justify-between gap-4 px-1">
         <h2 class="text-3xl md:text-4xl font-light leading-tight drop-shadow-lg">Mes <span class="text-primary">projets</span></h2>
-        <p class="font-mono text-xs uppercase tracking-widest text-primary drop-shadow-lg pb-1">2 réalisations</p>
+        <p class="font-mono text-xs uppercase tracking-widest text-primary drop-shadow-lg pb-1">3 réalisations</p>
       </div>
       <div class="relative overflow-hidden rounded-box">
         <div class="flex transition-transform duration-500 ease-out" data-slider-track>
@@ -194,6 +194,56 @@
                 Python : analyse audio, génération du réseau et sauvegarde des réglages dans le code.
               </p>
               <span class="font-mono text-sm text-primary group-hover:underline">→ voir le projet</span>
+            </div>
+          </a>
+
+          <!-- small project: no page of its own, the card opens the GitHub repo -->
+          <a href="https://github.com/0nza9/desktop-widgets" target="_blank" rel="noopener" class="card glass group sm:flex-row overflow-hidden w-full shrink-0" data-slide>
+            <figure class="sm:w-2/5 shrink-0 aspect-480/207 sm:aspect-auto bg-linear-to-br from-[#455561] via-[#3A435E] to-[#313E50] relative overflow-hidden flex items-center justify-center p-6">
+              <!-- illustration: a mini desktop with three of the app's widgets (decorative) -->
+              <div class="absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgb(142_170_227/0.25),transparent_60%)]"></div>
+              <div class="relative w-full h-full min-h-28" aria-hidden="true">
+                <!-- photo frame -->
+                <div class="absolute left-[4%] top-[8%] h-[80%] aspect-4/5 rounded-lg border-4 border-[#E6E8EE] shadow-xl overflow-hidden -rotate-3 transition-transform duration-500 group-hover:rotate-0 group-hover:scale-105">
+                  <img src="src/img/guitare-herbe.webp" alt="" loading="lazy" class="w-full h-full object-cover" />
+                </div>
+                <!-- weather -->
+                <div class="absolute right-[4%] top-[8%] flex items-center gap-2 rounded-xl bg-base-100/60 border border-white/15 shadow-lg px-3 py-1.5 backdrop-blur-sm">
+                  <svg viewBox="0 0 24 24" class="w-6 h-6 text-[#F6AA1C]" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <circle cx="12" cy="12" r="4" fill="currentColor" />
+                    <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+                  </svg>
+                  <span class="font-serif text-2xl leading-none">12°</span>
+                </div>
+                <!-- locked note -->
+                <div class="absolute right-[6%] bottom-[8%] w-[46%] rounded-xl bg-[#F1E7C5] text-[#313E50] shadow-lg px-3 py-2 rotate-2 transition-transform duration-500 group-hover:rotate-0">
+                  <p class="flex items-center gap-1.5 font-mono text-[0.65rem] uppercase tracking-wider">
+                    <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                    </svg>
+                    Note verrouillée
+                  </p>
+                  <span class="hidden sm:block h-1.5 w-full rounded-full bg-[#313E50]/20 mt-2"></span>
+                  <span class="hidden sm:block h-1.5 w-2/3 rounded-full bg-[#313E50]/20 mt-1.5"></span>
+                </div>
+              </div>
+            </figure>
+            <div class="card-body p-6 pb-16 sm:pb-6">
+              <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+                <p class="font-mono text-xs uppercase tracking-widest text-primary">Petit projet</p>
+                <span class="tech-chips">
+                  <span class="tooltip tooltip-bottom" data-tip="C#"><img src="src/img/skills/csharp.svg" alt="C#" /></span>
+                  <span class="tooltip tooltip-bottom" data-tip=".NET Framework / WPF"><img src="src/img/skills/dotnet.svg" alt=".NET Framework / WPF" /></span>
+                  <span class="tooltip tooltip-left" data-tip="Windows Hello / DPAPI"><img src="src/img/skills/windows.svg" alt="Windows Hello / DPAPI" /></span>
+                </span>
+              </div>
+              <h2 class="card-title text-2xl font-normal">Desktop Widgets — le bureau Windows, en mieux</h2>
+              <p>
+                Une petite app C# / WPF qui pose sur le bureau des cadres photo, des stickers détourés
+                automatiquement, la météo (API Open-Meteo) et une note verrouillée par Windows Hello,
+                chiffrée avec DPAPI.
+              </p>
+              <span class="font-mono text-sm text-primary group-hover:underline">→ voir sur GitHub ↗</span>
             </div>
           </a>
 

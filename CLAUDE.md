@@ -29,6 +29,19 @@ All pages sit at the repo root so Netlify serves them at clean URLs (`/about`, `
 - Link preview: `og:image` = absolute URL `https://enguehardnathan.netlify.app/src/img/og-image.png` (1200×630) + `twitter:card` summary_large_image.
   The PNG is rendered from `scripts/og-image.html` with headless Edge (command in that file's header comment). Update it when the status changes (e.g. alternance trouvée).
 
+## SEO
+- Canonical domain: `https://enguehardnathan.netlify.app`, clean URLs with no `.html` (`/`, `/about`,
+  `/rustianlife-serveur`...). Every page carries `<link rel="canonical">` + `og:url` on that form --
+  Netlify serves both `/about` and `/about.html`, so the canonical keeps them from counting twice.
+- Each page also has `og:description` (mirrors `<meta name="description">`), `og:site_name` = Onza,
+  `og:locale` = fr_FR. Keep ampersands written `&amp;` inside meta `content` attributes.
+- Structured data (JSON-LD, before `</head>`): `Person` on `index.html`, `BreadcrumbList` on the
+  7 project pages. It is raw text inside `<script>`, so `&` stays a bare `&` there -- never `&amp;`.
+- `robots.txt` + `sitemap.xml` live at the repo root; **add every new page to `sitemap.xml`**.
+- One `<h1>` per page, first heading in the document. On the project pages the hero heading is an
+  `<h1 class="... page-title">`: `page-title` exists only to hold the old `h2` size on phones, because
+  the <=640px heading rules in `input.css` are unlayered and so beat Tailwind's `text-5xl`.
+
 ## Design system
 - Active theme on every page: `data-theme="ardoise"` (dark slate: base #313E50 / #3A435E / #455561, text #E6E8EE, primary #8EAAE3). In ardoise, bold text is auto-colored primary.
 - Alternate theme `boheme` (light cream + "Ember" palette: #220901, #621708, #941B0C, #BC3908, #F6AA1C) still defined in `input.css`.
@@ -56,3 +69,5 @@ All pages sit at the repo root so Netlify serves them at clean URLs (`/about`, `
 - `src/img/CapCut_..._installer.exe` is committed by mistake (not used by the site).
 - `src/img/sound-react-showcase.mp4` is ~25 MB; heavy for a static site.
 - `.claude/settings.json` has permissions pointing at an old machine (`C:\Users\rayen`, `/f/portfolio`).
+- `node_modules/` isn't installed in this checkout, so `src/css/output.css` was last edited by hand
+  (the `h1.page-title` rule). Run `npm install` then `npm run dev` before adding a new utility class.

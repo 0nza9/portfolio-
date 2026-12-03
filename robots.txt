@@ -1,0 +1,6 @@
+# Portfolio de Nathan (Onza)
+User-agent: *
+Allow: /
+
+# the old src/html/* URLs are 301'd in _redirects; nothing here is private
+Sitemap: https://enguehardnathan.netlify.app/sitemap.xml

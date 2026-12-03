@@ -3378,6 +3378,10 @@ html.intro body > footer {
     font-size: 2.5rem;
     line-height: 1.1;
   }
+  h1.page-title {
+    font-size: 2rem;
+    line-height: 1.2;
+  }
   h2 {
     font-size: 2rem;
     line-height: 1.2;

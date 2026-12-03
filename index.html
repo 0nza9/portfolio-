@@ -5,10 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portfolio – Onza</title>
 
-  <meta name="description" content="Portfolio de Nathan, étudiant en BTS SIO — développement front & back, administration serveur et réseau." />
+  <meta name="description" content="Portfolio de Nathan, étudiant en BTS SIO — développement front &amp; back, administration serveur et réseau." />
+  <link rel="canonical" href="https://enguehardnathan.netlify.app/" />
   <meta property="og:title" content="Portfolio – Onza" />
-  <meta property="og:description" content="Développeur front & back, admin serveur et réseau — étudiant en BTS SIO." />
+  <meta property="og:description" content="Développeur front &amp; back, admin serveur et réseau — étudiant en BTS SIO." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://enguehardnathan.netlify.app/" />
+  <meta property="og:site_name" content="Onza" />
+  <meta property="og:locale" content="fr_FR" />
   <link rel="icon" href="src/img/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="src/img/apple-touch-icon.png" />
   <meta property="og:image" content="https://enguehardnathan.netlify.app/src/img/og-image.png" />
@@ -33,6 +37,43 @@
         document.documentElement.classList.add("intro");
       }
     } catch (e) {}
+  </script>
+
+  <!-- SEO: structured data so search engines read the identity, not just the words. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nathan Enguehard",
+    "alternateName": "Onza",
+    "url": "https://enguehardnathan.netlify.app/",
+    "image": "https://enguehardnathan.netlify.app/src/img/og-image.png",
+    "jobTitle": "Étudiant en BTS SIO, option SLAM",
+    "description": "Étudiant en BTS SIO option SLAM, développeur front & back et administrateur système, à la recherche d’une alternance.",
+    "knowsLanguage": ["fr", "en"],
+    "knowsAbout": [
+      "Développement web",
+      "JavaScript",
+      "Node.js",
+      "Rust",
+      "PostgreSQL",
+      "Docker",
+      "Administration serveur",
+      "Réseau"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Université Gustave Eiffel"
+    },
+    "seeks": {
+      "@type": "Demand",
+      "name": "Alternance en développement informatique"
+    },
+    "sameAs": [
+      "https://github.com/0nza9",
+      "https://www.linkedin.com/in/nathan-enguehard-275170304/"
+    ]
+  }
   </script>
 </head>
 

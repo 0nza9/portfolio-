@@ -6,8 +6,13 @@
   <title>RustianLife – Wipes automatisés – Onza</title>
 
   <meta name="description" content="Automatisation des wipes d'un serveur Rust via l'API Pelican et mode Hardcore Finale — portfolio de Nathan (BTS SIO)." />
+  <link rel="canonical" href="https://enguehardnathan.netlify.app/rustianlife-wipes" />
   <meta property="og:title" content="RustianLife – Wipes automatisés – Onza" />
+  <meta property="og:description" content="Automatisation des wipes d'un serveur Rust via l'API Pelican et mode Hardcore Finale — portfolio de Nathan (BTS SIO)." />
   <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://enguehardnathan.netlify.app/rustianlife-wipes" />
+  <meta property="og:site_name" content="Onza" />
+  <meta property="og:locale" content="fr_FR" />
   <link rel="icon" href="src/img/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="src/img/apple-touch-icon.png" />
   <meta property="og:image" content="https://enguehardnathan.netlify.app/src/img/og-image.png" />
@@ -21,6 +26,34 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" />
   <link rel="stylesheet" href="src/css/output.css" />
+
+  <!-- SEO: breadcrumb trail for search results. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://enguehardnathan.netlify.app/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "RustianLife",
+        "item": "https://enguehardnathan.netlify.app/rustianlife"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Wipes automatisés",
+        "item": "https://enguehardnathan.netlify.app/rustianlife-wipes"
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body class="bg-hero relative font-sans overflow-x-clip">
@@ -60,9 +93,9 @@
   <section class="px-8 pb-12 max-w-5xl mx-auto relative z-10">
     <div class="card glass reveal reveal-top">
       <div class="card-body p-10 text-center">
-        <h2 class="text-5xl font-light leading-tight mb-8">
+        <h1 class="text-5xl font-light leading-tight mb-8 page-title">
           Des wipes entièrement automatisés
-        </h2>
+        </h1>
         <p class="text-lg leading-relaxed mb-4">
           Sur un serveur Rust, la carte est régulièrement remise à zéro : c’est le
           <strong class="font-semibold">wipe</strong>. Toute la communauté repart de rien sur une

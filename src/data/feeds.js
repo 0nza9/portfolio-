@@ -1,13 +1,48 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-04T13:54:09.019Z",
+  "updated": "2026-12-04T23:17:43.826Z",
   "items": [
     {
-      "title": "Goldman Sachs constate les premiers signes de la suppression d'emplois aux USA due à l'IA, le taux de chômage des jeunes travailleurs du secteur technologique dépasse celui de l'ensemble ce secteur",
-      "link": "https://emploi.developpez.com/actu/389790/Goldman-Sachs-constate-les-premiers-signes-de-la-suppression-d-emplois-aux-USA-due-a-l-IA-le-taux-de-chomage-des-jeunes-travailleurs-du-secteur-technologique-depasse-celui-de-l-ensemble-ce-secteur/",
+      "title": "La bulle de l'IA a-t-elle éclaté ? OpenAI peine à lever des fonds et accuse un manque à gagner de près de 20 % sur ses prévisions de recettes internes, la demande pour GPT-6.2 s'étant avérée décevante",
+      "link": "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/",
       "source": "Developpez.com",
-      "site": "emploi.developpez.com",
-      "date": "2026-12-04T13:37:00.000Z"
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-04T19:04:00.000Z"
+    },
+    {
+      "title": "☕️ [MàJ] 4 millions de patients concernés par une fuite de données au CHU de Bordeaux",
+      "link": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-04T18:17:53.000Z"
+    },
+    {
+      "title": "Données personnelles : Free met à jour ses conditions relatives à l’entraînement d’IA",
+      "link": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-04T16:58:00.000Z"
+    },
+    {
+      "title": "Wikipédia lance son opération « Noël sans IA »",
+      "link": "https://next.ink/271989/wikipedia-lance-son-operation-noel-sans-ia/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-04T16:40:00.000Z"
+    },
+    {
+      "title": "Le modèle d'IA à poids ouvert Alibaba Qwen4-35B-A3B est disponible et peut être exécuté localement sur un PC avec seulement 18 Go de RAM, grâce à une technique de stockage des paramètres sur SSD",
+      "link": "https://intelligence-artificielle.developpez.com/actu/389793/Le-modele-d-IA-a-poids-ouvert-Alibaba-Qwen4-35B-A3B-est-disponible-et-peut-etre-execute-localement-sur-un-PC-avec-seulement-18-Go-de-RAM-grace-a-une-technique-de-stockage-des-parametres-sur-SSD/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-04T15:07:00.000Z"
+    },
+    {
+      "title": "Donald Trump tente de défendre le PDG de Nvidia, Jensen Huang, après que ce dernier se soit compromis dans ses réponses douteuses lors d'une audition houleuse au Sénat concernant ses ventes en Chine",
+      "link": "https://hardware.developpez.com/actu/389773/Donald-Trump-tente-de-defendre-le-PDG-de-Nvidia-Jensen-Huang-apres-que-ce-dernier-se-soit-compromis-dans-ses-reponses-douteuses-lors-d-une-audition-houleuse-au-Senat-concernant-ses-ventes-en-Chine/",
+      "source": "Developpez.com",
+      "site": "hardware.developpez.com",
+      "date": "2026-12-04T15:05:00.000Z"
     },
     {
       "title": "SliTaz 5.1-RC1 : un bureau complet en moins de 100 Mo, en 32 et 64 bits",
@@ -17,39 +52,11 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-04T13:03:05.000Z"
     },
     {
-      "title": "Le Bitcoin s'effondre sur fond de craintes que l'IA ne mette fin à la cryptomonnaie, tombant à son plus bas niveau depuis deux ans, après une alerte des entreprises technologiques sur le chiffrement",
-      "link": "https://crypto.developpez.com/actu/389767/Le-Bitcoin-s-effondre-sur-fond-de-craintes-que-l-IA-ne-mette-fin-a-la-cryptomonnaie-tombant-a-son-plus-bas-niveau-depuis-deux-ans-apres-une-alerte-des-entreprises-technologiques-sur-le-chiffrement/",
-      "source": "Developpez.com",
-      "site": "crypto.developpez.com",
-      "date": "2026-12-04T12:38:00.000Z"
-    },
-    {
-      "title": "Le développeur du portage non autorisé de Leonida Legacy pour GTA 6 sur PC aurait été arrêté pour avoir exploité une faille de Claude, afin d'obtenir plus de 600 000 $ en jetons pratiquement illimités",
-      "link": "https://droit.developpez.com/actu/389766/Le-developpeur-du-portage-non-autorise-de-Leonida-Legacy-pour-GTA-6-sur-PC-aurait-ete-arrete-pour-avoir-exploite-une-faille-de-Claude-afin-d-obtenir-plus-de-600-000-en-jetons-pratiquement-illimites/",
-      "source": "Developpez.com",
-      "site": "droit.developpez.com",
-      "date": "2026-12-04T12:36:00.000Z"
-    },
-    {
-      "title": "☕️ Cybersécurité : sept mois après l’annonce, l’État précise la répartition des 200 millions",
-      "link": "https://next.ink/brief-article/cybersecurite-sept-mois-apres-lannonce-letat-precise-la-repartition-des-200-millions/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-04T12:30:30.000Z"
-    },
-    {
       "title": "Veille 85 - 28 actus qu'il ne fallait pas rater cette semaine",
       "link": "https://www.camilleroux.com/laravel-rust-unkernel-zram-veille-85/",
       "source": "Journal du hacker",
       "site": "camilleroux.com",
       "date": "2026-12-04T10:39:01.000Z"
-    },
-    {
-      "title": "Qwen4-35B-A3B : 35 milliards de paramètres et une architecture hybride à poids ouverts",
-      "link": "https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-04T10:01:54.000Z"
     },
     {
       "title": "La NSA pousse le post-quantique, c'est le moment de vérifier vos serveurs",
@@ -64,13 +71,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Korben",
       "site": "korben.info",
       "date": "2026-12-04T08:28:54.000Z"
-    },
-    {
-      "title": "Bruxelles reproche à Meta de laisser passer trop de pubs frauduleuses",
-      "link": "https://next.ink/272134/bruxelles-reproche-a-meta-de-laisser-passer-trop-de-pubs-frauduleuses/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-04T07:45:02.000Z"
     },
     {
       "title": "L'IA trouve les failles, et elle en fabrique - QDNLD #193",

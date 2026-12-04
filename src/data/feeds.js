@@ -1,7 +1,77 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-04T01:09:13.571Z",
+  "updated": "2026-12-04T13:54:09.019Z",
   "items": [
+    {
+      "title": "Goldman Sachs constate les premiers signes de la suppression d'emplois aux USA due à l'IA, le taux de chômage des jeunes travailleurs du secteur technologique dépasse celui de l'ensemble ce secteur",
+      "link": "https://emploi.developpez.com/actu/389790/Goldman-Sachs-constate-les-premiers-signes-de-la-suppression-d-emplois-aux-USA-due-a-l-IA-le-taux-de-chomage-des-jeunes-travailleurs-du-secteur-technologique-depasse-celui-de-l-ensemble-ce-secteur/",
+      "source": "Developpez.com",
+      "site": "emploi.developpez.com",
+      "date": "2026-12-04T13:37:00.000Z"
+    },
+    {
+      "title": "SliTaz 5.1-RC1 : un bureau complet en moins de 100 Mo, en 32 et 64 bits",
+      "link": "https://linuxfr.org/news/slitaz-5-1-rc1-un-bureau-complet-en-moins-de-100-mo-en-32-et-64-bits",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-04T13:03:05.000Z"
+    },
+    {
+      "title": "Le Bitcoin s'effondre sur fond de craintes que l'IA ne mette fin à la cryptomonnaie, tombant à son plus bas niveau depuis deux ans, après une alerte des entreprises technologiques sur le chiffrement",
+      "link": "https://crypto.developpez.com/actu/389767/Le-Bitcoin-s-effondre-sur-fond-de-craintes-que-l-IA-ne-mette-fin-a-la-cryptomonnaie-tombant-a-son-plus-bas-niveau-depuis-deux-ans-apres-une-alerte-des-entreprises-technologiques-sur-le-chiffrement/",
+      "source": "Developpez.com",
+      "site": "crypto.developpez.com",
+      "date": "2026-12-04T12:38:00.000Z"
+    },
+    {
+      "title": "Le développeur du portage non autorisé de Leonida Legacy pour GTA 6 sur PC aurait été arrêté pour avoir exploité une faille de Claude, afin d'obtenir plus de 600 000 $ en jetons pratiquement illimités",
+      "link": "https://droit.developpez.com/actu/389766/Le-developpeur-du-portage-non-autorise-de-Leonida-Legacy-pour-GTA-6-sur-PC-aurait-ete-arrete-pour-avoir-exploite-une-faille-de-Claude-afin-d-obtenir-plus-de-600-000-en-jetons-pratiquement-illimites/",
+      "source": "Developpez.com",
+      "site": "droit.developpez.com",
+      "date": "2026-12-04T12:36:00.000Z"
+    },
+    {
+      "title": "☕️ Cybersécurité : sept mois après l’annonce, l’État précise la répartition des 200 millions",
+      "link": "https://next.ink/brief-article/cybersecurite-sept-mois-apres-lannonce-letat-precise-la-repartition-des-200-millions/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-04T12:30:30.000Z"
+    },
+    {
+      "title": "Veille 85 - 28 actus qu'il ne fallait pas rater cette semaine",
+      "link": "https://www.camilleroux.com/laravel-rust-unkernel-zram-veille-85/",
+      "source": "Journal du hacker",
+      "site": "camilleroux.com",
+      "date": "2026-12-04T10:39:01.000Z"
+    },
+    {
+      "title": "Qwen4-35B-A3B : 35 milliards de paramètres et une architecture hybride à poids ouverts",
+      "link": "https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-04T10:01:54.000Z"
+    },
+    {
+      "title": "La NSA pousse le post-quantique, c'est le moment de vérifier vos serveurs",
+      "link": "https://korben.info/chiffrement-post-quantique-nsa-ia-ml-kem.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-04T09:12:41.000Z"
+    },
+    {
+      "title": "Wireshark 5 - Démasquer ce logiciel qui cause un peu trop sur votre réseau",
+      "link": "https://korben.info/wireshark-5-capture-processus.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-04T08:28:54.000Z"
+    },
+    {
+      "title": "Bruxelles reproche à Meta de laisser passer trop de pubs frauduleuses",
+      "link": "https://next.ink/272134/bruxelles-reproche-a-meta-de-laisser-passer-trop-de-pubs-frauduleuses/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-04T07:45:02.000Z"
+    },
     {
       "title": "L'IA trouve les failles, et elle en fabrique - QDNLD #193",
       "link": "https://go.itanea.fr/nl193",
@@ -15,76 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "omitech.fr",
       "date": "2026-12-03T17:17:47.000Z"
-    },
-    {
-      "title": "XWiki et CryptPad : la gestion des identifiants CVE passe sous l'égide de l'ENISA",
-      "link": "https://linuxfr.org/news/xwiki-et-cryptpad-la-gestion-des-identifiants-cve-passe-sous-l-egide-de-l-enisa",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-03T17:10:47.000Z"
-    },
-    {
-      "title": "Les géants de la tech et la NSA appellent à refondre le chiffrement après des découvertes non divulguées liées à l'IA, les chercheurs ayant laissé à l'industrie le temps d'agir",
-      "link": "https://intelligence-artificielle.developpez.com/actu/389757/Les-geants-de-la-tech-et-la-NSA-appellent-a-refondre-le-chiffrement-apres-des-decouvertes-non-divulguees-liees-a-l-IA-les-chercheurs-ayant-laisse-a-l-industrie-le-temps-d-agir/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-03T17:10:00.000Z"
-    },
-    {
-      "title": "En Moldavie, l’ingérence russe passe aussi par les IPTV et les VPN",
-      "link": "https://next.ink/270680/en-moldavie-lingerence-russe-passe-aussi-par-les-iptv-et-les-vpn/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-03T16:29:00.000Z"
-    },
-    {
-      "title": "☕️ [MàJ] Retour à la normale pour Shadow après plusieurs jours de panne",
-      "link": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-03T16:02:42.000Z"
-    },
-    {
-      "title": "KIDS Act : le Sénat veut durcir les règles pour toutes les plateformes",
-      "link": "https://next.ink/272098/kids-act-le-senat-veut-durcir-les-regles-pour-toutes-les-plateformes/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-03T16:01:24.000Z"
-    },
-    {
-      "title": "La cryptographie est-elle cassée ? Entre fantasme et réalité à l'ère de l'IA",
-      "link": "https://loud-technology.com/insight/cryptographie-cassee-ia-fantasme-realite-post-quantique/",
-      "source": "Journal du hacker",
-      "site": "loud-technology.com",
-      "date": "2026-12-03T15:02:37.000Z"
-    },
-    {
-      "title": "InvisiSpeech - Pour parler à une IA sans bruit",
-      "link": "https://korben.info/invisispeech-puce-dentaire-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-03T13:46:41.000Z"
-    },
-    {
-      "title": "PeerTube v9 - Activez plusieurs nœuds pour tenir la charge",
-      "link": "https://korben.info/peertube-v9.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-03T13:28:39.000Z"
-    },
-    {
-      "title": "Un escroc du phishing trahi par son propre logiciel cracké",
-      "link": "https://korben.info/operateur-phishing-infecte-son-propre-pc.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-03T13:14:43.000Z"
-    },
-    {
-      "title": "API d'ONLYOFFICE Docs : deux nouveaux exemples pour ouvrir l'éditeur dans une boîte de dialogue et modifier le filigrane en temps réel",
-      "link": "https://onlyoffice.developpez.com/actu/389731/API-d-ONLYOFFICE-Docs-deux-nouveaux-exemples-pour-ouvrir-l-editeur-dans-une-boite-de-dialogue-et-modifier-le-filigrane-en-temps-reel/",
-      "source": "Developpez.com",
-      "site": "onlyoffice.developpez.com",
-      "date": "2026-12-03T12:15:00.000Z"
     }
   ]
 };

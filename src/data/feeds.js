@@ -1,20 +1,48 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-05T07:53:17.996Z",
+  "updated": "2026-12-05T17:15:31.170Z",
   "items": [
     {
-      "title": "La version 16.5 de Next.js, le célèbre framework React, arrive avec des builds Turbopack nettement plus rapides et une prise en charge expérimentale de Go, se distinguant par des gains de performances",
-      "link": "https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/",
+      "title": "Jensen Huang a menti au Congrès et devrait être poursuivi, après que des processeurs Nvidia de pointe sont parvenus à des acheteurs chinois malgré les restrictions, selon Elizabeth Warren",
+      "link": "https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/",
       "source": "Developpez.com",
-      "site": "javascript.developpez.com",
-      "date": "2026-12-04T23:12:00.000Z"
+      "site": "droit.developpez.com",
+      "date": "2026-12-05T16:05:00.000Z"
     },
     {
-      "title": "La bulle de l'IA a-t-elle éclaté ? OpenAI peine à lever des fonds et accuse un manque à gagner de près de 20 % sur ses prévisions de recettes internes, la demande pour GPT-6.2 s'étant avérée décevante",
-      "link": "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/",
+      "title": "Les résultats de notre concours et la liste des 15 gagnants… alors heureux ?",
+      "link": "https://next.ink/266061/les-resultats-de-notre-concours-et-la-liste-des-15-gagnants-alors-heureux/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-05T15:49:00.000Z"
+    },
+    {
+      "title": "Amazon signe le plus gros contrat de lancement de fusées de l'histoire avec Blue Origin de Jeff Bezos : 120 vols « New Glenn » qui déploieront plus de 5 000 satellites haut débit Amazon Leo",
+      "link": "https://reseau.developpez.com/actu/389803/Amazon-signe-le-plus-gros-contrat-de-lancement-de-fusees-de-l-histoire-avec-Blue-Origin-de-Jeff-Bezos-120-vols-New-Glenn-qui-deploieront-plus-de-5-000-satellites-haut-debit-Amazon-Leo/",
       "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-04T19:04:00.000Z"
+      "site": "reseau.developpez.com",
+      "date": "2026-12-05T15:46:00.000Z"
+    },
+    {
+      "title": "Un développeur japonais crée un site web délibérément vulnérable, contenant 600 millions d'enregistrements générés par IA, pour duper les pirates et rendre les données réellement volées sans valeur",
+      "link": "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/",
+      "source": "Developpez.com",
+      "site": "securite.developpez.com",
+      "date": "2026-12-05T15:45:00.000Z"
+    },
+    {
+      "title": "Chrome bloquera les autorités en P-256",
+      "link": "https://korben.info/chrome-certificats-p256.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-05T14:09:25.000Z"
+    },
+    {
+      "title": "Flock : Buzz cut !",
+      "link": "https://next.ink/272422/flock-buzz-cut/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-05T12:37:00.000Z"
     },
     {
       "title": "☕️ [MàJ] 4 millions de patients concernés par une fuite de données au CHU de Bordeaux",
@@ -22,27 +50,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Next",
       "site": "next.ink",
       "date": "2026-12-04T18:17:53.000Z"
-    },
-    {
-      "title": "Données personnelles : Free met à jour ses conditions relatives à l’entraînement d’IA",
-      "link": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-04T16:58:00.000Z"
-    },
-    {
-      "title": "Wikipédia lance son opération « Noël sans IA »",
-      "link": "https://next.ink/271989/wikipedia-lance-son-operation-noel-sans-ia/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-04T16:40:00.000Z"
-    },
-    {
-      "title": "Le modèle d'IA à poids ouvert Alibaba Qwen4-35B-A3B est disponible et peut être exécuté localement sur un PC avec seulement 18 Go de RAM, grâce à une technique de stockage des paramètres sur SSD",
-      "link": "https://intelligence-artificielle.developpez.com/actu/389793/Le-modele-d-IA-a-poids-ouvert-Alibaba-Qwen4-35B-A3B-est-disponible-et-peut-etre-execute-localement-sur-un-PC-avec-seulement-18-Go-de-RAM-grace-a-une-technique-de-stockage-des-parametres-sur-SSD/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-04T15:07:00.000Z"
     },
     {
       "title": "SliTaz 5.1-RC1 : un bureau complet en moins de 100 Mo, en 32 et 64 bits",
@@ -78,13 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "blog.nicolasgros.com",
       "date": "2026-12-04T08:16:05.000Z"
-    },
-    {
-      "title": "L'IA trouve les failles, et elle en fabrique - QDNLD #193",
-      "link": "https://go.itanea.fr/nl193",
-      "source": "Journal du hacker",
-      "site": "go.itanea.fr",
-      "date": "2026-12-03T21:31:52.000Z"
     }
   ]
 };

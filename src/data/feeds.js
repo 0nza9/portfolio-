@@ -1,7 +1,14 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-04T23:17:43.826Z",
+  "updated": "2026-12-05T07:53:17.996Z",
   "items": [
+    {
+      "title": "La version 16.5 de Next.js, le célèbre framework React, arrive avec des builds Turbopack nettement plus rapides et une prise en charge expérimentale de Go, se distinguant par des gains de performances",
+      "link": "https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/",
+      "source": "Developpez.com",
+      "site": "javascript.developpez.com",
+      "date": "2026-12-04T23:12:00.000Z"
+    },
     {
       "title": "La bulle de l'IA a-t-elle éclaté ? OpenAI peine à lever des fonds et accuse un manque à gagner de près de 20 % sur ses prévisions de recettes internes, la demande pour GPT-6.2 s'étant avérée décevante",
       "link": "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/",
@@ -38,13 +45,6 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-04T15:07:00.000Z"
     },
     {
-      "title": "Donald Trump tente de défendre le PDG de Nvidia, Jensen Huang, après que ce dernier se soit compromis dans ses réponses douteuses lors d'une audition houleuse au Sénat concernant ses ventes en Chine",
-      "link": "https://hardware.developpez.com/actu/389773/Donald-Trump-tente-de-defendre-le-PDG-de-Nvidia-Jensen-Huang-apres-que-ce-dernier-se-soit-compromis-dans-ses-reponses-douteuses-lors-d-une-audition-houleuse-au-Senat-concernant-ses-ventes-en-Chine/",
-      "source": "Developpez.com",
-      "site": "hardware.developpez.com",
-      "date": "2026-12-04T15:05:00.000Z"
-    },
-    {
       "title": "SliTaz 5.1-RC1 : un bureau complet en moins de 100 Mo, en 32 et 64 bits",
       "link": "https://linuxfr.org/news/slitaz-5-1-rc1-un-bureau-complet-en-moins-de-100-mo-en-32-et-64-bits",
       "source": "LinuxFr.org",
@@ -73,18 +73,18 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-04T08:28:54.000Z"
     },
     {
+      "title": "Kouiz'in : l'architecture d'un quiz multijoueur temps réel en Kotlin Multiplatform",
+      "link": "https://blog.nicolasgros.com/kotlin-multiplatform-quiz-multijoueur-temps-reel",
+      "source": "Journal du hacker",
+      "site": "blog.nicolasgros.com",
+      "date": "2026-12-04T08:16:05.000Z"
+    },
+    {
       "title": "L'IA trouve les failles, et elle en fabrique - QDNLD #193",
       "link": "https://go.itanea.fr/nl193",
       "source": "Journal du hacker",
       "site": "go.itanea.fr",
       "date": "2026-12-03T21:31:52.000Z"
-    },
-    {
-      "title": "Cluster Proxmox à deux nœuds avec Ansible : QDevice, ZFS et HA",
-      "link": "https://omitech.fr/articles/cluster-proxmox-deux-noeuds-qdevice/",
-      "source": "Journal du hacker",
-      "site": "omitech.fr",
-      "date": "2026-12-03T17:17:47.000Z"
     }
   ]
 };

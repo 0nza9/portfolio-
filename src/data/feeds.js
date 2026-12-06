@@ -1,6 +1,6 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-06T13:34:54.582Z",
+  "updated": "2026-12-06T22:48:00.221Z",
   "items": [
     {
       "title": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
@@ -22,6 +22,13 @@ window.TECH_TALK_FEEDS = {
       "source": "Korben",
       "site": "korben.info",
       "date": "2026-12-06T08:46:42.000Z"
+    },
+    {
+      "title": "Wireshark 5.0 : la capture associe enfin chaque paquet au programme qui l'a envoyé",
+      "link": "https://jurojin.net/wireshark-5/",
+      "source": "Journal du hacker",
+      "site": "jurojin.net",
+      "date": "2026-12-05T18:50:26.000Z"
     },
     {
       "title": "Jensen Huang a menti au Congrès et devrait être poursuivi, après que des processeurs Nvidia de pointe sont parvenus à des acheteurs chinois malgré les restrictions, selon Elizabeth Warren",
@@ -52,6 +59,13 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-05T15:45:00.000Z"
     },
     {
+      "title": "OpenWRT : Réussir sa Migration Routeur",
+      "link": "https://it-log.fr.eu.org/fr/sys/openwrt/reussir-migration-routeur/",
+      "source": "Journal du hacker",
+      "site": "it-log.fr.eu.org",
+      "date": "2026-12-05T13:04:05.000Z"
+    },
+    {
       "title": "Flock : Buzz cut !",
       "link": "https://next.ink/272422/flock-buzz-cut/",
       "source": "Next",
@@ -59,32 +73,18 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-05T12:37:00.000Z"
     },
     {
+      "title": "Alerte de la NSA sur le chiffrement : ce qui est grave ou non, et comment passer ses infrastructures au post-quantique",
+      "link": "https://www.abyssproject.net/2026/12/alerte-de-la-nsa-sur-le-chiffrement-ce-qui-est-grave-ou-non-et-comment-passer-ses-infrastructures-au-post-quantique/",
+      "source": "Journal du hacker",
+      "site": "abyssproject.net",
+      "date": "2026-12-05T08:55:52.000Z"
+    },
+    {
       "title": "☕️ [MàJ] 4 millions de patients concernés par une fuite de données au CHU de Bordeaux",
       "link": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/",
       "source": "Next",
       "site": "next.ink",
       "date": "2026-12-04T18:17:53.000Z"
-    },
-    {
-      "title": "SliTaz 5.1-RC1 : un bureau complet en moins de 100 Mo, en 32 et 64 bits",
-      "link": "https://linuxfr.org/news/slitaz-5-1-rc1-un-bureau-complet-en-moins-de-100-mo-en-32-et-64-bits",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-04T13:03:05.000Z"
-    },
-    {
-      "title": "Veille 85 - 28 actus qu'il ne fallait pas rater cette semaine",
-      "link": "https://www.camilleroux.com/laravel-rust-unkernel-zram-veille-85/",
-      "source": "Journal du hacker",
-      "site": "camilleroux.com",
-      "date": "2026-12-04T10:39:01.000Z"
-    },
-    {
-      "title": "Kouiz'in : l'architecture d'un quiz multijoueur temps réel en Kotlin Multiplatform",
-      "link": "https://blog.nicolasgros.com/kotlin-multiplatform-quiz-multijoueur-temps-reel",
-      "source": "Journal du hacker",
-      "site": "blog.nicolasgros.com",
-      "date": "2026-12-04T08:16:05.000Z"
     }
   ]
 };

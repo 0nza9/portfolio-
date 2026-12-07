@@ -1,7 +1,35 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-06T22:48:00.221Z",
+  "updated": "2026-12-07T08:20:34.787Z",
   "items": [
+    {
+      "title": "☕️ Bruxelles pourrait enquêter sur OpenAI et Anthropic après les attaques de leurs agents IA",
+      "link": "https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-07T07:42:33.000Z"
+    },
+    {
+      "title": "SQLite 3.54.1 sera la dernière version écrite à 100 % par des humains, selon son créateur qui annonce l'intégration de l'IA dans le processus de développenent suite à une explosion des rapports de bogue",
+      "link": "https://sgbd.developpez.com/actu/389815/SQLite-3-54-1-sera-la-derniere-version-ecrite-a-100-pourcent-par-des-humains-selon-son-createur-qui-annonce-l-integration-de-l-IA-dans-le-processus-de-developpenent-suite-a-une-explosion-des-rapports-de-bogue/",
+      "source": "Developpez.com",
+      "site": "sgbd.developpez.com",
+      "date": "2026-12-07T07:37:00.000Z"
+    },
+    {
+      "title": "AMD décline la puce du Steam Deck pour les PC portables",
+      "link": "https://next.ink/272428/amd-decline-la-puce-du-steam-deck-pour-les-pc-portables/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-07T07:18:00.000Z"
+    },
+    {
+      "title": "☕️ WhatsApp active les discussions de groupe avec les messageries tierces dans l’UE",
+      "link": "https://next.ink/brief-article/whatsapp-active-les-discussions-de-groupe-avec-les-messageries-tierces-dans-lue/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-07T06:46:17.000Z"
+    },
     {
       "title": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
       "link": "https://korben.info/opend2k-dune-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -38,25 +66,11 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-05T16:05:00.000Z"
     },
     {
-      "title": "Les résultats de notre concours et la liste des 15 gagnants… alors heureux ?",
-      "link": "https://next.ink/266061/les-resultats-de-notre-concours-et-la-liste-des-15-gagnants-alors-heureux/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-05T15:49:00.000Z"
-    },
-    {
       "title": "Amazon signe le plus gros contrat de lancement de fusées de l'histoire avec Blue Origin de Jeff Bezos : 120 vols « New Glenn » qui déploieront plus de 5 000 satellites haut débit Amazon Leo",
       "link": "https://reseau.developpez.com/actu/389803/Amazon-signe-le-plus-gros-contrat-de-lancement-de-fusees-de-l-histoire-avec-Blue-Origin-de-Jeff-Bezos-120-vols-New-Glenn-qui-deploieront-plus-de-5-000-satellites-haut-debit-Amazon-Leo/",
       "source": "Developpez.com",
       "site": "reseau.developpez.com",
       "date": "2026-12-05T15:46:00.000Z"
-    },
-    {
-      "title": "Un développeur japonais crée un site web délibérément vulnérable, contenant 600 millions d'enregistrements générés par IA, pour duper les pirates et rendre les données réellement volées sans valeur",
-      "link": "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/",
-      "source": "Developpez.com",
-      "site": "securite.developpez.com",
-      "date": "2026-12-05T15:45:00.000Z"
     },
     {
       "title": "OpenWRT : Réussir sa Migration Routeur",
@@ -66,25 +80,11 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-05T13:04:05.000Z"
     },
     {
-      "title": "Flock : Buzz cut !",
-      "link": "https://next.ink/272422/flock-buzz-cut/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-05T12:37:00.000Z"
-    },
-    {
       "title": "Alerte de la NSA sur le chiffrement : ce qui est grave ou non, et comment passer ses infrastructures au post-quantique",
       "link": "https://www.abyssproject.net/2026/12/alerte-de-la-nsa-sur-le-chiffrement-ce-qui-est-grave-ou-non-et-comment-passer-ses-infrastructures-au-post-quantique/",
       "source": "Journal du hacker",
       "site": "abyssproject.net",
       "date": "2026-12-05T08:55:52.000Z"
-    },
-    {
-      "title": "☕️ [MàJ] 4 millions de patients concernés par une fuite de données au CHU de Bordeaux",
-      "link": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-04T18:17:53.000Z"
     }
   ]
 };

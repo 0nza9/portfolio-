@@ -1,48 +1,69 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-08T15:33:29.462Z",
+  "updated": "2026-12-09T01:53:04.549Z",
   "items": [
     {
-      "title": "Le gouvernement officialise huit nouveaux réacteurs nucléaires EPR2 et quatre sites",
-      "link": "https://next.ink/272948/le-gouvernement-officialise-huit-nouveaux-reacteurs-nucleaires-epr2-et-quatre-sites/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-08T15:28:36.000Z"
-    },
-    {
-      "title": "JetBrains annonce TeamCity 2026.3, la dernière version de son serveur de gestion des builds et d'intégration CI/CD, avec l'IA dans les builds, des caches multinuds, et des améliorations des pipelines",
-      "link": "https://jetbrains.developpez.com/actu/389860/JetBrains-annonce-TeamCity-2026-3-la-derniere-version-de-son-serveur-de-gestion-des-builds-et-d-integration-CI-CD-avec-l-IA-dans-les-builds-des-caches-multinoeuds-et-des-ameliorations-des-pipelines/",
+      "title": "LibreOffice bat des records : il atteint 6 millions de téléchargements mensuels et plus de 22 000 donateurs, porté par la version 26.8 « sans IA » et le rejet croissant des technologies américaines",
+      "link": "https://solutions-entreprise.developpez.com/actu/389894/LibreOffice-bat-des-records-il-atteint-6-millions-de-telechargements-mensuels-et-plus-de-22-000-donateurs-porte-par-la-version-26-8-sans-IA-et-le-rejet-croissant-des-technologies-americaines/",
       "source": "Developpez.com",
-      "site": "jetbrains.developpez.com",
-      "date": "2026-12-08T14:45:00.000Z"
+      "site": "solutions-entreprise.developpez.com",
+      "date": "2026-12-08T19:29:00.000Z"
     },
     {
-      "title": "Comment Next teste les IA qui génèrent du code : scripts, Rust piégé, assembleur, debug…",
-      "link": "https://next.ink/272438/comment-next-teste-les-ia-qui-generent-du-code-script-rust-piege-assembleur-debug/",
+      "title": "Grammalecte Android : un correcteur grammatical libre et hors ligne pour Android",
+      "link": "https://linuxfr.org/news/grammalecte-android-un-correcteur-grammatical-libre-et-hors-ligne-pour-android",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-08T17:35:01.000Z"
+    },
+    {
+      "title": "Test du HOTO SNAPBLOQ I-A06, le fer à souder sans fil portable qui chauffe vraiment vite",
+      "link": "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-08T17:19:00.000Z"
+    },
+    {
+      "title": "Nouveautés de décembre 2026 de la communauté Scenari",
+      "link": "https://linuxfr.org/news/nouveautes-de-decembre-2026-de-la-communaute-scenari",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-08T17:17:08.000Z"
+    },
+    {
+      "title": "☕️ OpenAI, Microsoft, NVIDIA et Notion veulent rendre le contexte des agents interopérable",
+      "link": "https://next.ink/brief-article/openai-microsoft-nvidia-et-notion-veulent-rendre-le-contexte-des-agents-interoperable/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-08T14:44:33.000Z"
+      "date": "2026-12-08T16:32:00.000Z"
     },
     {
-      "title": "Le créateur de l'outil de dé-censure de l'IA Heretic a été retrouvé mort, son outil automatisait la méthode d'« ablitération » pour supprimer les garde-fous des LLM et autoriser les prompts sensibles",
-      "link": "https://intelligence-artificielle.developpez.com/actu/389877/Le-createur-de-l-outil-de-de-censure-de-l-IA-Heretic-a-ete-retrouve-mort-son-outil-automatisait-la-methode-d-abliteration-pour-supprimer-les-garde-fous-des-LLM-et-autoriser-les-prompts-sensibles/",
+      "title": "IA générative et télétravail : le remake de Rayman cache un message contre Ubisoft",
+      "link": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-08T16:01:00.000Z"
+    },
+    {
+      "title": "Copyright : le New York Times attaque SpaceX pour l’entrainement de Grok",
+      "link": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-08T15:44:15.000Z"
+    },
+    {
+      "title": "La bulle de l'IA repose sur un vaste système de financements circulaires, dont l'opacité et l'ampleur croissante suscitent l'inquiétude des institutions financières. L'argent quitte Nvidia pour y revenir",
+      "link": "https://intelligence-artificielle.developpez.com/actu/389891/La-bulle-de-l-IA-repose-sur-un-vaste-systeme-de-financements-circulaires-dont-l-opacite-et-l-ampleur-croissante-suscitent-l-inquietude-des-institutions-financieres-L-argent-quitte-Nvidia-pour-y-revenir/",
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-08T14:41:00.000Z"
+      "date": "2026-12-08T15:42:00.000Z"
     },
     {
-      "title": "☕️ Suno veut étiqueter la musique IA contenant une dose de créativité humaine",
-      "link": "https://next.ink/brief-article/suno-veut-etiqueter-la-musique-ia-contenant-une-dose-de-creativite-humaine/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-08T14:22:47.000Z"
-    },
-    {
-      "title": "Le bitcoin plonge à son plus bas niveau depuis 3 ans, la cryptomonnaie étant qualifiée de « Ponzi » par certains et de « mirage » et de « mort au rat » par Warren Buffett",
-      "link": "https://crypto.developpez.com/actu/389853/Le-bitcoin-plonge-a-son-plus-bas-niveau-depuis-3-ans-la-cryptomonnaie-etant-qualifiee-de-Ponzi-par-certains-et-de-mirage-et-de-mort-au-rat-par-Warren-Buffett/",
+      "title": "Donald Trump a secrètement utilisé les 300 millions $ issus de l'accord avec TikTok pour financer une salle de bal et un arc de triomphe, très controversés, il fait face à une levée de boucliers au Congrès",
+      "link": "https://droit.developpez.com/actu/389872/Donald-Trump-a-secretement-utilise-les-300-millions-issus-de-l-accord-avec-TikTok-pour-financer-une-salle-de-bal-et-un-arc-de-triomphe-tres-controverses-il-fait-face-a-une-levee-de-boucliers-au-Congres/",
       "source": "Developpez.com",
-      "site": "crypto.developpez.com",
-      "date": "2026-12-08T14:22:00.000Z"
+      "site": "droit.developpez.com",
+      "date": "2026-12-08T15:33:00.000Z"
     },
     {
       "title": "2FAuth - Vos codes 2FA servis par votre propre serveur",
@@ -64,27 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "microlinux.fr",
       "date": "2026-12-08T09:09:46.000Z"
-    },
-    {
-      "title": "Le Raspberry Pi 5 apprend enfin à faire dodo",
-      "link": "https://korben.info/raspberry-pi-5-suspend-to-ram.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-08T09:01:13.000Z"
-    },
-    {
-      "title": "Revue de presse de l’April pour la semaine 49 de l’année 2026",
-      "link": "https://linuxfr.org/news/revue-de-presse-de-l-april-pour-la-semaine-49-de-l-annee-2026",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-07T10:26:32.000Z"
-    },
-    {
-      "title": "Liens intéressants Journal du hacker semaine #49",
-      "link": "https://blog.journalduhacker.net/index.php?article616/liens-interessants-journal-du-hacker-semaine-49-2026",
-      "source": "Journal du hacker",
-      "site": "blog.journalduhacker.net",
-      "date": "2026-12-07T05:21:35.000Z"
     }
   ]
 };

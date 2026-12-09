@@ -1,90 +1,90 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-09T01:53:04.549Z",
+  "updated": "2026-12-09T17:57:58.432Z",
   "items": [
     {
-      "title": "LibreOffice bat des records : il atteint 6 millions de téléchargements mensuels et plus de 22 000 donateurs, porté par la version 26.8 « sans IA » et le rejet croissant des technologies américaines",
-      "link": "https://solutions-entreprise.developpez.com/actu/389894/LibreOffice-bat-des-records-il-atteint-6-millions-de-telechargements-mensuels-et-plus-de-22-000-donateurs-porte-par-la-version-26-8-sans-IA-et-le-rejet-croissant-des-technologies-americaines/",
-      "source": "Developpez.com",
-      "site": "solutions-entreprise.developpez.com",
-      "date": "2026-12-08T19:29:00.000Z"
-    },
-    {
-      "title": "Grammalecte Android : un correcteur grammatical libre et hors ligne pour Android",
-      "link": "https://linuxfr.org/news/grammalecte-android-un-correcteur-grammatical-libre-et-hors-ligne-pour-android",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-08T17:35:01.000Z"
-    },
-    {
-      "title": "Test du HOTO SNAPBLOQ I-A06, le fer à souder sans fil portable qui chauffe vraiment vite",
-      "link": "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-08T17:19:00.000Z"
-    },
-    {
-      "title": "Nouveautés de décembre 2026 de la communauté Scenari",
-      "link": "https://linuxfr.org/news/nouveautes-de-decembre-2026-de-la-communaute-scenari",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-08T17:17:08.000Z"
-    },
-    {
-      "title": "☕️ OpenAI, Microsoft, NVIDIA et Notion veulent rendre le contexte des agents interopérable",
-      "link": "https://next.ink/brief-article/openai-microsoft-nvidia-et-notion-veulent-rendre-le-contexte-des-agents-interoperable/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-08T16:32:00.000Z"
-    },
-    {
-      "title": "IA générative et télétravail : le remake de Rayman cache un message contre Ubisoft",
-      "link": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-08T16:01:00.000Z"
-    },
-    {
-      "title": "Copyright : le New York Times attaque SpaceX pour l’entrainement de Grok",
-      "link": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-08T15:44:15.000Z"
-    },
-    {
-      "title": "La bulle de l'IA repose sur un vaste système de financements circulaires, dont l'opacité et l'ampleur croissante suscitent l'inquiétude des institutions financières. L'argent quitte Nvidia pour y revenir",
-      "link": "https://intelligence-artificielle.developpez.com/actu/389891/La-bulle-de-l-IA-repose-sur-un-vaste-systeme-de-financements-circulaires-dont-l-opacite-et-l-ampleur-croissante-suscitent-l-inquietude-des-institutions-financieres-L-argent-quitte-Nvidia-pour-y-revenir/",
+      "title": "La CIA partage des renseignements économiques confidentiels avec les principales entreprises d'IA pour préserver l'avance des USA dans les technologies essentielles à la sécurité nationale",
+      "link": "https://intelligence-artificielle.developpez.com/actu/389932/La-CIA-partage-des-renseignements-economiques-confidentiels-avec-les-principales-entreprises-d-IA-pour-preserver-l-avance-des-USA-dans-les-technologies-essentielles-a-la-securite-nationale/",
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-08T15:42:00.000Z"
+      "date": "2026-12-09T16:45:00.000Z"
     },
     {
-      "title": "Donald Trump a secrètement utilisé les 300 millions $ issus de l'accord avec TikTok pour financer une salle de bal et un arc de triomphe, très controversés, il fait face à une levée de boucliers au Congrès",
-      "link": "https://droit.developpez.com/actu/389872/Donald-Trump-a-secretement-utilise-les-300-millions-issus-de-l-accord-avec-TikTok-pour-financer-une-salle-de-bal-et-un-arc-de-triomphe-tres-controverses-il-fait-face-a-une-levee-de-boucliers-au-Congres/",
+      "title": "☕️ Flock : Thermostat Ikea tout feu tout flamme",
+      "link": "https://next.ink/brief-article/thermostat-ikea-tout-feu-tout-flamme/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-09T16:28:00.000Z"
+    },
+    {
+      "title": "On a testé le thermostat connecté d’Ikea à 20 euros, une bonne surprise !",
+      "link": "https://next.ink/273008/on-a-teste-le-thermostat-connecte-dikea-a-20-euros-une-bonne-surprise/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-09T16:05:33.000Z"
+    },
+    {
+      "title": "☕️ Les Pixel 6 et 6 Pro ont reçu leur dernier lot de correctifs",
+      "link": "https://next.ink/brief-article/les-pixel-6-et-6-pro-ont-recu-leur-dernier-lot-de-correctifs/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-09T16:00:53.000Z"
+    },
+    {
+      "title": "ChatGPT a déclaré à l'auteure de la fusillade de l'école de Tumbler Ridge, au Canada, qu'elle serait vénérée si elle tuait suffisamment de personnes, selon une plainte",
+      "link": "https://intelligence-artificielle.developpez.com/actu/389937/ChatGPT-a-declare-a-l-auteure-de-la-fusillade-de-l-ecole-de-Tumbler-Ridge-au-Canada-qu-elle-serait-veneree-si-elle-tuait-suffisamment-de-personnes-selon-une-plainte/",
       "source": "Developpez.com",
-      "site": "droit.developpez.com",
-      "date": "2026-12-08T15:33:00.000Z"
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-09T15:27:00.000Z"
     },
     {
-      "title": "2FAuth - Vos codes 2FA servis par votre propre serveur",
-      "link": "https://korben.info/2fauth.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "Compose Multiplatform 1.13.0 est disponible, la dernière version du framework d'interface utilisateur open source utilisant Kotlin, avec le redimensionnement basé sur le contenu dans SwiftUI et UIKit",
+      "link": "https://jetbrains.developpez.com/actu/389893/Compose-Multiplatform-1-13-0-est-disponible-la-derniere-version-du-framework-d-interface-utilisateur-open-source-utilisant-Kotlin-avec-le-redimensionnement-base-sur-le-contenu-dans-SwiftUI-et-UIKit/",
+      "source": "Developpez.com",
+      "site": "jetbrains.developpez.com",
+      "date": "2026-12-09T15:00:00.000Z"
+    },
+    {
+      "title": "Dons aux associations, épisode 15",
+      "link": "https://linuxfr.org/news/dons-aux-associations-episode-15",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-09T13:27:35.000Z"
+    },
+    {
+      "title": "Carte live - Où poser vos relais Meshtastic et MeshCore",
+      "link": "https://korben.info/live-mesh-map-meshtastic-meshcore.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-08T09:35:00.000Z"
+      "date": "2026-12-09T11:21:09.000Z"
     },
     {
-      "title": "Prelude 9B - Un LLM européen ouvert jusqu'aux logs",
-      "link": "https://korben.info/openeurollm-prelude-9b.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "FRITZ!Box 4690 - Le routeur qui donne des ailes à votre box #sponso",
+      "link": "https://korben.info/fritz-box-4690-test.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-08T09:16:07.000Z"
+      "date": "2026-12-09T11:12:08.000Z"
     },
     {
-      "title": "La télémaintenance avec RustDesk",
-      "link": "https://www.microlinux.fr/blog/rustdesk/",
+      "title": "Diffusez et éditez vos vidéos avec l’application mobile PeerTube v3 !",
+      "link": "https://framablog.org/2026/12/09/diffusez-et-editez-vos-videos-avec-lapplication-mobile-peertube-v3/",
       "source": "Journal du hacker",
-      "site": "microlinux.fr",
-      "date": "2026-12-08T09:09:46.000Z"
+      "site": "framablog.org",
+      "date": "2026-12-09T10:04:03.000Z"
+    },
+    {
+      "title": "PeerTube.org : découvrez l’écosystème PeerTube et rejoignez les pairs dans le forum !",
+      "link": "https://framablog.org/2026/12/09/peertube-org-decouvrez-lecosysteme-peertube-et-rejoignez-les-pairs-dans-le-forum/",
+      "source": "Journal du hacker",
+      "site": "framablog.org",
+      "date": "2026-12-09T10:03:35.000Z"
+    },
+    {
+      "title": "NFS III - Les courses-poursuites de 1998 sur PS3, Vita et PC récent",
+      "link": "https://korben.info/nfs3-hot-pursuit-recompile-natif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-09T08:00:00.000Z"
     }
   ]
 };

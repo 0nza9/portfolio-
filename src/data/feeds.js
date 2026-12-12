@@ -1,90 +1,90 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-11T05:54:54.113Z",
+  "updated": "2026-12-12T01:34:10.103Z",
   "items": [
     {
-      "title": "Anneal, un vérificateur formel pour Rust, a été conçu pour étendre l'aphorisme « Si ça compile, ça marche. » au-delà du Rust « sûr » au Rust « non sûr » et au-delà de la sécurité mémoire",
-      "link": "https://rust.developpez.com/actu/389994/Anneal-un-verificateur-formel-pour-Rust-a-ete-concu-pour-etendre-l-aphorisme-Si-ca-compile-ca-marche-au-dela-du-Rust-sur-au-Rust-non-sur-et-au-dela-de-la-securite-memoire/",
-      "source": "Developpez.com",
-      "site": "rust.developpez.com",
-      "date": "2026-12-11T03:24:00.000Z"
-    },
-    {
-      "title": "Nvidia admet des erreurs dans ses dépôts auprès de la SEC concernant le montage fiscal de Jensen Huang, évalué à 26 milliards de dollars. L'entreprise est confrontée à plusieurs lacunes internes",
-      "link": "https://hardware.developpez.com/actu/390000/Nvidia-admet-des-erreurs-dans-ses-depots-aupres-de-la-SEC-concernant-le-montage-fiscal-de-Jensen-Huang-evalue-a-26-milliards-de-dollars-L-entreprise-est-confrontee-a-plusieurs-lacunes-internes/",
-      "source": "Developpez.com",
-      "site": "hardware.developpez.com",
-      "date": "2026-12-11T02:14:00.000Z"
-    },
-    {
-      "title": "Cloudflare cessera de fournir son résolveur DNS public 1.1.1.1 en Belgique à partir du 2 janvier 2027 à la suite d'une décision de justice visant à lutter contre le piratage et les violations du droit d'auteur",
-      "link": "https://droit.developpez.com/actu/389997/Cloudflare-cessera-de-fournir-son-resolveur-DNS-public-1-1-1-1-en-Belgique-a-partir-du-2-janvier-2027-a-la-suite-d-une-decision-de-justice-visant-a-lutter-contre-le-piratage-et-les-violations-du-droit-d-auteur/",
+      "title": "Dario Amodei, PDG d'Anthropic, chercherait à interdire les modèles d'IA à poids ouverts par le biais de la loi controversée « TRACE », un ultime pari pour empêcher l'éclatement de la bulle de l'IA",
+      "link": "https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/",
       "source": "Developpez.com",
       "site": "droit.developpez.com",
-      "date": "2026-12-10T19:53:00.000Z"
+      "date": "2026-12-12T01:14:00.000Z"
     },
     {
-      "title": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
-      "link": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
+      "title": "Le Solitaire était gratuit de Windows 3.0 à Windows 7. Désormais, il affiche des pubs pour matelas sous Windows 11 et demande 19,99 dollars par an pour supprimer ces publicités sur un seul PC",
+      "link": "https://windows.developpez.com/actu/390046/Le-Solitaire-etait-gratuit-de-Windows-3-0-a-Windows-7-Desormais-il-affiche-des-pubs-pour-matelas-sous-Windows-11-et-demande-19-99-dollars-par-an-pour-supprimer-ces-publicites-sur-un-seul-PC/",
+      "source": "Developpez.com",
+      "site": "windows.developpez.com",
+      "date": "2026-12-11T20:56:00.000Z"
+    },
+    {
+      "title": "« Palestine libre » : le studio de Big Walk appelle au boycott de Xbox aux Game Awards",
+      "link": "https://next.ink/273820/palestine-libre-le-studio-de-big-walk-appelle-au-boycott-de-xbox-aux-game-awards/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-10T17:09:20.000Z"
+      "date": "2026-12-11T17:19:43.000Z"
     },
     {
-      "title": "☕️ La Commission européenne ne veut pas d’une IA qui vire les travailleurs",
-      "link": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
+      "title": "Human Coders News #790 : PHP en ZTS, Claude Code en TDD sur Symfony, PostgreSQL vs MySQL…",
+      "link": "https://news.humancoders.com/newsletter/790",
+      "source": "Journal du hacker",
+      "site": "news.humancoders.com",
+      "date": "2026-12-11T17:05:31.000Z"
+    },
+    {
+      "title": "L’IA générative en entreprise : une utilisation pour des tâches superficielles",
+      "link": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-10T15:48:00.000Z"
+      "date": "2026-12-11T16:16:00.000Z"
     },
     {
-      "title": "Cloudflare annonce le retrait de son résolveur DNS 1.1.1.1 de Belgique",
-      "link": "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/",
+      "title": "Vibe coding et codage agentique : Quelles similitudes ? Quelles différences ? Quelle approche convient le mieux aux prototypes, aux fonctionnalités de production et aux modifications de code complexes ?",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390025/Vibe-coding-et-codage-agentique-Quelles-similitudes-Quelles-differences-Quelle-approche-convient-le-mieux-aux-prototypes-aux-fonctionnalites-de-production-et-aux-modifications-de-code-complexes/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-11T16:10:00.000Z"
+    },
+    {
+      "title": "OpenAI s’installe à Shanghai pour préparer ses appareils IA",
+      "link": "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-10T15:30:48.000Z"
+      "date": "2026-12-11T15:51:07.000Z"
     },
     {
-      "title": "videolighting : lire les vraies couleurs d'une vidéo, sur ses bords, dans un worker",
-      "link": "https://linuxfr.org/news/videolighting-lire-les-vraies-couleurs-d-une-video-sur-ses-bords-dans-un-worker",
+      "title": "Piratage de GitHub - On connaît enfin les détails",
+      "link": "https://korben.info/github-incident-mai-depots-internes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-11T12:14:02.000Z"
+    },
+    {
+      "title": "Une belle fuite dans HDCP 2.x mais pas de quoi enregistrer Netflix pour autant",
+      "link": "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-11T11:55:34.000Z"
+    },
+    {
+      "title": "Veille 86 - 28 actus qu'il ne fallait pas rater cette semaine",
+      "link": "https://www.camilleroux.com/anthropic-openai-crypto-forma-veille-86/",
+      "source": "Journal du hacker",
+      "site": "camilleroux.com",
+      "date": "2026-12-11T11:53:59.000Z"
+    },
+    {
+      "title": "Luciole - Le LLM ouvert qui cause français",
+      "link": "https://korben.info/openllm-france-luciole-llm.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-11T10:00:00.000Z"
+    },
+    {
+      "title": "🪶 Les journaux LinuxFr.org les mieux notés de novembre 2026",
+      "link": "https://linuxfr.org/news/les-journaux-linuxfr-org-les-mieux-notes-de-novembre-2026",
       "source": "LinuxFr.org",
       "site": "linuxfr.org",
-      "date": "2026-12-10T15:21:51.000Z"
-    },
-    {
-      "title": "Korben News Tab - Ne ratez plus jamais un seul de mes articles",
-      "link": "https://korben.info/extension-firefox-actualites-korben-nouvel-onglet.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-10T13:28:19.000Z"
-    },
-    {
-      "title": "Le foot pirate prive les Belges du DNS 1.1.1.1",
-      "link": "https://korben.info/cloudflare-1111-belgique.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-10T13:02:54.000Z"
-    },
-    {
-      "title": "Actualité Cybersécurité de la semaine du 07/12/2026",
-      "link": "https://newsletter.erreur403.fr/p/erreur-403-105-vulnerabilites-microsoft-exploitees-et-alerte-crypto-de-la-nsa",
-      "source": "Journal du hacker",
-      "site": "newsletter.erreur403.fr",
-      "date": "2026-12-10T12:10:13.000Z"
-    },
-    {
-      "title": "Retour DevFest Lyon 2026 2/2",
-      "link": "https://blog.hoppr.tech/blogs/2026-12-09-retour-devfest-lyon-2026-22",
-      "source": "Journal du hacker",
-      "site": "blog.hoppr.tech",
-      "date": "2026-12-10T10:07:01.000Z"
-    },
-    {
-      "title": "Trojan Simulator - Pour revivre les heures de gloire de SubSeven, BackOrifice et NetBus",
-      "link": "https://korben.info/trojan-simulator-subseven-netbus-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-10T09:51:50.000Z"
+      "date": "2026-12-11T09:18:23.000Z"
     }
   ]
 };

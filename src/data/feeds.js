@@ -1,7 +1,56 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-12T01:34:10.103Z",
+  "updated": "2026-12-12T19:43:57.525Z",
   "items": [
+    {
+      "title": "☕️ Cyberattaque à la direction générale du Trésor",
+      "link": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-12T18:04:59.000Z"
+    },
+    {
+      "title": "Faille Ledger - Certains comptes Taproot doivent déménager",
+      "link": "https://korben.info/ledger-faille-signature-applis-crypto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-12T17:39:22.000Z"
+    },
+    {
+      "title": "Reticulating Splines - Rejouer à SimCity 2000 sans le jeu",
+      "link": "https://korben.info/reticulating-splines-simcity-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-12T17:13:57.000Z"
+    },
+    {
+      "title": "Flock : en attendant l’iapocalypse",
+      "link": "https://next.ink/273832/flock-en-attendant-liapocalypse/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-12T12:37:00.000Z"
+    },
+    {
+      "title": "Gitlab injecte des prompts sur chaque instance. Le service en ligne justifie la manuvre sujette à controverse par la nécessité d'orienter le comportement des agents d'intelligence artificielle",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-12T12:15:00.000Z"
+    },
+    {
+      "title": "Sortie du noyau Linux 7.3",
+      "link": "https://linuxfr.org/news/sortie-du-noyau-linux-7-3",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-12T09:57:40.000Z"
+    },
+    {
+      "title": "Neuromancer - Le roman culte des hackers enfin adapté en série",
+      "link": "https://korben.info/neuromancer-serie-apple-tv.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-12T09:30:24.000Z"
+    },
     {
       "title": "Dario Amodei, PDG d'Anthropic, chercherait à interdire les modèles d'IA à poids ouverts par le biais de la loi controversée « TRACE », un ultime pari pour empêcher l'éclatement de la bulle de l'IA",
       "link": "https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/",
@@ -31,60 +80,11 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-11T17:05:31.000Z"
     },
     {
-      "title": "L’IA générative en entreprise : une utilisation pour des tâches superficielles",
-      "link": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-11T16:16:00.000Z"
-    },
-    {
-      "title": "Vibe coding et codage agentique : Quelles similitudes ? Quelles différences ? Quelle approche convient le mieux aux prototypes, aux fonctionnalités de production et aux modifications de code complexes ?",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390025/Vibe-coding-et-codage-agentique-Quelles-similitudes-Quelles-differences-Quelle-approche-convient-le-mieux-aux-prototypes-aux-fonctionnalites-de-production-et-aux-modifications-de-code-complexes/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-11T16:10:00.000Z"
-    },
-    {
-      "title": "OpenAI s’installe à Shanghai pour préparer ses appareils IA",
-      "link": "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-11T15:51:07.000Z"
-    },
-    {
-      "title": "Piratage de GitHub - On connaît enfin les détails",
-      "link": "https://korben.info/github-incident-mai-depots-internes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-11T12:14:02.000Z"
-    },
-    {
-      "title": "Une belle fuite dans HDCP 2.x mais pas de quoi enregistrer Netflix pour autant",
-      "link": "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-11T11:55:34.000Z"
-    },
-    {
       "title": "Veille 86 - 28 actus qu'il ne fallait pas rater cette semaine",
       "link": "https://www.camilleroux.com/anthropic-openai-crypto-forma-veille-86/",
       "source": "Journal du hacker",
       "site": "camilleroux.com",
       "date": "2026-12-11T11:53:59.000Z"
-    },
-    {
-      "title": "Luciole - Le LLM ouvert qui cause français",
-      "link": "https://korben.info/openllm-france-luciole-llm.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-11T10:00:00.000Z"
-    },
-    {
-      "title": "🪶 Les journaux LinuxFr.org les mieux notés de novembre 2026",
-      "link": "https://linuxfr.org/news/les-journaux-linuxfr-org-les-mieux-notes-de-novembre-2026",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-11T09:18:23.000Z"
     }
   ]
 };

@@ -1,7 +1,14 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-12T19:43:57.525Z",
+  "updated": "2026-12-13T08:38:06.546Z",
   "items": [
+    {
+      "title": "Je soutiens l'April, j'adopte un lama !",
+      "link": "https://linuxfr.org/news/je-soutiens-l-april-j-adopte-un-lama",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-12T20:01:37.000Z"
+    },
     {
       "title": "☕️ Cyberattaque à la direction générale du Trésor",
       "link": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
@@ -78,13 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "news.humancoders.com",
       "date": "2026-12-11T17:05:31.000Z"
-    },
-    {
-      "title": "Veille 86 - 28 actus qu'il ne fallait pas rater cette semaine",
-      "link": "https://www.camilleroux.com/anthropic-openai-crypto-forma-veille-86/",
-      "source": "Journal du hacker",
-      "site": "camilleroux.com",
-      "date": "2026-12-11T11:53:59.000Z"
     }
   ]
 };

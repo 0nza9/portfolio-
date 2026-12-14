@@ -37,7 +37,7 @@ All pages sit at the repo root so Netlify serves them at clean URLs (`/about`, `
 - Each page also has `og:description` (mirrors `<meta name="description">`), `og:site_name` = Onza,
   `og:locale` = fr_FR. Keep ampersands written `&amp;` inside meta `content` attributes.
 - Structured data (JSON-LD, before `</head>`): `Person` on `index.html`, `BreadcrumbList` on the
-  7 project pages. It is raw text inside `<script>`, so `&` stays a bare `&` there -- never `&amp;`.
+  8 project pages. It is raw text inside `<script>`, so `&` stays a bare `&` there -- never `&amp;`.
 - `robots.txt` + `sitemap.xml` live at the repo root; **add every new page to `sitemap.xml`**.
 - One `<h1>` per page, first heading in the document. On the project pages the hero heading is an
   `<h1 class="... page-title">`: `page-title` exists only to hold the old `h2` size on phones, because

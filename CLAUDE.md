@@ -13,7 +13,7 @@ All site content is in **French**; keep new copy in French with proper typograph
 - Fonts from Google Fonts in each page `<head>`: Fraunces (headings), Inter (body), JetBrains Mono (labels/badges), Caveat (about-page sticky notes).
 
 ## Pages
-- `index.html` – home "dashboard": hero, "En bref", project slider (3 slides: RustianLife, Sound React, Desktop Widgets → GitHub repo), sidebar (statut + CV, Discord live widget, skills), footer "Tech talk" RSS marquee.
+- `index.html` – home "dashboard": hero, "En bref", project slider (4 slides: RustianLife, Sound React, Point Particle, Desktop Widgets → GitHub repo), sidebar (statut + CV, Discord live widget, skills), footer "Tech talk" RSS marquee.
 All pages sit at the repo root so Netlify serves them at clean URLs (`/about`, `/rustianlife`…).
 - `about.html` – "Mon tableau": draggable sticky notes + polaroid board (desktop only), `#contact`.
 - `parcours.html` – "Mon parcours": vertical timeline (`.parcours` in `input.css`; `li.is-current` = filled dot, dashed line to `li.is-next`). Université Gustave Eiffel, licence informatique-mathématiques 2023–2025 (L1–L2) → BTS SIO SLAM 2025–2027 (2e année) → objectif licence/bachelor puis master en alternance.
@@ -21,6 +21,7 @@ All pages sit at the repo root so Netlify serves them at clean URLs (`/about`, `
 - RustianLife project (featured, Rust game server + Node.js/Prisma dashboard + Discord bots, 300+ member community), 5 pages linked by a sub-nav:
   `rustianlife.html` (vue d’ensemble) → `rustianlife-serveur.html` (serveur & infra) → `rustianlife-plateforme.html` (plateforme & bots) → `rustianlife-wipes.html` (wipes automatisés) → `rustianlife-bilan.html` (bilan).
 - Sound React (TouchDesigner GPU audio-reactive particles, built by Python scripts): `sound-react.html` → `sound-react-detail.html` (dans le détail).
+- Point Particle (TouchDesigner + MediaPipe, hand-controlled point cloud): `point-particle.html`. Demo at the top: `point-particle-demo.mp4` (silent, cropped from a TouchDesigner screen recording). Its three `src/img/point-particle-*.svg` are drawn illustrations, not captures of the project.
 - Every page uses the same relative paths (`src/img/...`, `src/css/output.css`, `src/js/main.js`) and links to others by file name (`about.html`), so `file://` still works.
 - `_redirects` (Netlify) 301s the old `src/html/*` URLs to the new ones. Keep pages at the root: moving one into a folder changes its relative paths.
 

@@ -1,20 +1,76 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-16T09:12:58.970Z",
+  "updated": "2026-12-16T21:07:39.027Z",
   "items": [
     {
-      "title": "Frustré, un chercheur publie les détails d’une faille iOS qu’Apple n’a pas corrigée",
-      "link": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee/",
+      "title": "☕️ Linxo et Floa victimes de deux fuites de données aux origines bien différentes",
+      "link": "https://next.ink/brief-article/linxo-et-floa-victimes-de-deux-fuites-de-donnees-aux-origines-bien-differentes/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-16T09:00:33.000Z"
+      "date": "2026-12-16T20:52:53.000Z"
     },
     {
-      "title": "Un agent d'intelligence artificielle obtient l'équivalent d'un DEUG au nom d'un étudiant et jette le doute sur les titres universitaires obtenus via des des examens en ligne",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390170/Un-agent-d-intelligence-artificielle-obtient-l-equivalent-d-un-DEUG-au-nom-d-un-etudiant-et-jette-le-doute-sur-les-titres-universitaires-obtenus-via-des-des-examens-en-ligne/",
+      "title": "L'action Nvidia a perdu près de 50 % en deux mois, effaçant 2 900 milliards de dollars de capitalisation boursière, sur fond de scandale visant le PDG Jensen Huang et d'inquiétudes liées à la bulle de l'IA",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390210/L-action-Nvidia-a-perdu-pres-de-50-pourcent-en-deux-mois-effacant-2-900-milliards-de-dollars-de-capitalisation-boursiere-sur-fond-de-scandale-visant-le-PDG-Jensen-Huang-et-d-inquietudes-liees-a-la-bulle-de-l-IA/",
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-16T08:34:00.000Z"
+      "date": "2026-12-16T18:46:00.000Z"
+    },
+    {
+      "title": "Apple reporte les fonctions de sa Watch qui écoutent aussi les voisins",
+      "link": "https://korben.info/apple-reporte-les-fonctions-de-sa-watch-qui-ecoutent-aussi-les-voisins.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-16T16:36:56.000Z"
+    },
+    {
+      "title": "Apple s’offre pour 8,5 milliards de dollars de mémoire « made in USA »",
+      "link": "https://next.ink/274288/apple-soffre-pour-85-milliards-de-dollars-de-memoire-made-in-usa/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-16T16:28:37.000Z"
+    },
+    {
+      "title": "llama.cpp - Deux options pour faire tenir plus de contexte",
+      "link": "https://korben.info/llama-cpp-contexte-double-gpu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-16T16:27:52.000Z"
+    },
+    {
+      "title": "Les dirigeants mondiaux mettent en garde contre une catastrophe liée à l'IA pouvant survenir d'ici quelques semaines, Friedrich Merz la compare à l'attaque surprise de Pearl Harbor",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390207/Les-dirigeants-mondiaux-mettent-en-garde-contre-une-catastrophe-liee-a-l-IA-pouvant-survenir-d-ici-quelques-semaines-Friedrich-Merz-la-compare-a-l-attaque-surprise-de-Pearl-Harbor/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-16T16:20:00.000Z"
+    },
+    {
+      "title": "Donkey Kong Bananza recompilé pour PC",
+      "link": "https://korben.info/donkey-kong-bananza-portage-pc.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-16T16:09:01.000Z"
+    },
+    {
+      "title": "L’Assurance Maladie promet un vrai chatbot IA spécialisé en santé pour le printemps 2027",
+      "link": "https://next.ink/274242/lassurance-maladie-promet-un-vrai-chatbot-ia-specialise-en-sante-pour-le-printemps-2027/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-16T15:56:28.000Z"
+    },
+    {
+      "title": "Plustek OpticBook 4800 : un pilote libre pour Linux et une application de numérisation de livres",
+      "link": "https://linuxfr.org/news/plustek-opticbook-4800-un-pilote-libre-pour-linux-et-une-application-de-numerisation-de-livres",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-16T15:52:23.000Z"
+    },
+    {
+      "title": "Nvidia rejoint le nombre croissant d'entreprises tech qui lancent un modèle de décision : Nvidia Nemotron 3.5 Decision, un modèle IA à poids ouvert, personnalisable, avec 8 milliards de paramètres",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390204/Nvidia-rejoint-le-nombre-croissant-d-entreprises-tech-qui-lancent-un-modele-de-decision-Nvidia-Nemotron-3-5-Decision-un-modele-IA-a-poids-ouvert-personnalisable-avec-8-milliards-de-parametres/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-16T14:56:00.000Z"
     },
     {
       "title": "L’app mobile Framasoft : des services libres au creux de la main",
@@ -29,62 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "blog.nicolasgros.com",
       "date": "2026-12-16T08:06:21.000Z"
-    },
-    {
-      "title": "☕️ Copilot va beaucoup mieux, selon Microsoft",
-      "link": "https://next.ink/brief-article/copilot-va-beaucoup-mieux-selon-microsoft/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-16T07:49:00.000Z"
-    },
-    {
-      "title": "VirtualBox - Bientôt la fin ?",
-      "link": "https://korben.info/virtualbox-oracle-fin.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-16T07:30:00.000Z"
-    },
-    {
-      "title": "Proton VPN dénonce une décision « kafkaïenne » de la justice espagnole",
-      "link": "https://next.ink/274166/proton-vpn-denonce-une-decision-kafkaienne-de-la-justice-espagnole/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-16T07:22:15.000Z"
-    },
-    {
-      "title": "Les responsables d'Epic Games suscitent la polémique en affirmant que l'intelligence artificielle pourrait créer un jeu comme GTA 6 en quelques mois",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390167/Les-responsables-d-Epic-Games-suscitent-la-polemique-en-affirmant-que-l-intelligence-artificielle-pourrait-creer-un-jeu-comme-GTA-6-en-quelques-mois/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-16T06:56:00.000Z"
-    },
-    {
-      "title": "Des médecins gagnent 500 $ de l'heure pour former des répliques IA d'eux-mêmes que les laboratoires pharmaceutiques peuvent interroger sur les choix thérapeutiques et l'efficacité des médicaments",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390161/Des-medecins-gagnent-500-de-l-heure-pour-former-des-repliques-IA-d-eux-memes-que-les-laboratoires-pharmaceutiques-peuvent-interroger-sur-les-choix-therapeutiques-et-l-efficacite-des-medicaments/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-16T04:31:00.000Z"
-    },
-    {
-      "title": "s&box devient gratuit et revient aux sources de Garry's Mod",
-      "link": "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-15T22:09:41.000Z"
-    },
-    {
-      "title": "Tesla - La conduite autonome a son feu vert mais faudra encore attendre un peu",
-      "link": "https://korben.info/tesla-conduite-assistee-ue.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-15T22:02:19.000Z"
-    },
-    {
-      "title": "🏆 Meilleures contributions LinuxFr.org : les primées de novembre 2026",
-      "link": "https://linuxfr.org/news/meilleures-contributions-linuxfr-org-les-primees-de-novembre-2026",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-15T17:52:38.000Z"
     }
   ]
 };

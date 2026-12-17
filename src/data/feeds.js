@@ -1,7 +1,21 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-16T21:07:39.027Z",
+  "updated": "2026-12-17T05:57:18.230Z",
   "items": [
+    {
+      "title": "C'est du vol : Des documents judiciaires révèlent le plan de Meta visant à numériser et à détruire des millions de livres pour entraîner son intelligence artificielle",
+      "link": "https://droit.developpez.com/actu/390216/C-est-du-vol-Des-documents-judiciaires-revelent-le-plan-de-Meta-visant-a-numeriser-et-a-detruire-des-millions-de-livres-pour-entrainer-son-intelligence-artificielle/",
+      "source": "Developpez.com",
+      "site": "droit.developpez.com",
+      "date": "2026-12-17T03:44:00.000Z"
+    },
+    {
+      "title": "État de l'IA en 2026 : ce que révèlent 3 100 000 milliards de jetons sur l'utilisation de l'IA dans le monde cette année, un rapport d'openrouter.ai",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390209/Etat-de-l-IA-en-2026-ce-que-revelent-3-100-000-milliards-de-jetons-sur-l-utilisation-de-l-IA-dans-le-monde-cette-annee-un-rapport-d-openrouter-ai/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-17T02:21:00.000Z"
+    },
     {
       "title": "☕️ Linxo et Floa victimes de deux fuites de données aux origines bien différentes",
       "link": "https://next.ink/brief-article/linxo-et-floa-victimes-de-deux-fuites-de-donnees-aux-origines-bien-differentes/",
@@ -38,13 +52,6 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-16T16:27:52.000Z"
     },
     {
-      "title": "Les dirigeants mondiaux mettent en garde contre une catastrophe liée à l'IA pouvant survenir d'ici quelques semaines, Friedrich Merz la compare à l'attaque surprise de Pearl Harbor",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390207/Les-dirigeants-mondiaux-mettent-en-garde-contre-une-catastrophe-liee-a-l-IA-pouvant-survenir-d-ici-quelques-semaines-Friedrich-Merz-la-compare-a-l-attaque-surprise-de-Pearl-Harbor/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-16T16:20:00.000Z"
-    },
-    {
       "title": "Donkey Kong Bananza recompilé pour PC",
       "link": "https://korben.info/donkey-kong-bananza-portage-pc.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
@@ -66,11 +73,11 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-16T15:52:23.000Z"
     },
     {
-      "title": "Nvidia rejoint le nombre croissant d'entreprises tech qui lancent un modèle de décision : Nvidia Nemotron 3.5 Decision, un modèle IA à poids ouvert, personnalisable, avec 8 milliards de paramètres",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390204/Nvidia-rejoint-le-nombre-croissant-d-entreprises-tech-qui-lancent-un-modele-de-decision-Nvidia-Nemotron-3-5-Decision-un-modele-IA-a-poids-ouvert-personnalisable-avec-8-milliards-de-parametres/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-16T14:56:00.000Z"
+      "title": "Qui était Jon Postel, l'un des pères d'Internet ?",
+      "link": "https://blog.shevarezo.fr/post/2026/12/16/qui-etait-jon-postel-un-des-peres-internet",
+      "source": "Journal du hacker",
+      "site": "blog.shevarezo.fr",
+      "date": "2026-12-16T12:59:10.000Z"
     },
     {
       "title": "L’app mobile Framasoft : des services libres au creux de la main",
@@ -78,13 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "framablog.org",
       "date": "2026-12-16T08:20:32.000Z"
-    },
-    {
-      "title": "Un mini Street View en open data avec Panoramax et DuckDB",
-      "link": "https://blog.nicolasgros.com/street-view-open-data-panoramax-duckdb",
-      "source": "Journal du hacker",
-      "site": "blog.nicolasgros.com",
-      "date": "2026-12-16T08:06:21.000Z"
     }
   ]
 };

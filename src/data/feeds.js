@@ -1,27 +1,48 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-17T15:07:43.525Z",
+  "updated": "2026-12-17T20:35:54.545Z",
   "items": [
     {
-      "title": "Conquête de la fusion nucléaire : deux tokamaks, deux records du monde, zéro électricité",
-      "link": "https://next.ink/274433/conquete-de-la-fusion-nucleaire-deux-tokamaks-deux-records-du-monde-zero-electricite/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-17T15:00:50.000Z"
+      "title": "Spotify va vous permettre de streamer en privé vos propres fichiers audio",
+      "link": "https://korben.info/spotify-fichiers-audio-perso.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-17T20:18:06.000Z"
     },
     {
-      "title": "☕️ Nouveaux correctifs critiques pour PHP, des versions 8.2 à 8.6",
-      "link": "https://next.ink/brief-article/nouveaux-correctifs-critiques-pour-php-des-versions-8-2-a-8-6/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-17T14:39:37.000Z"
+      "title": "La série de lancements de modèles d'IA de Google se poursuit avec Lyria 4, un modèle de génération musicale capable de créer jusqu'à cinq minutes d'audio, que certains qualifieraient de musique",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390257/La-serie-de-lancements-de-modeles-d-IA-de-Google-se-poursuit-avec-Lyria-4-un-modele-de-generation-musicale-capable-de-creer-jusqu-a-cinq-minutes-d-audio-que-certains-qualifieraient-de-musique/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-17T16:53:00.000Z"
     },
     {
-      "title": "Calendrier serré pour le projet de loi sur l’interdiction des réseaux sociaux aux mineurs",
-      "link": "https://next.ink/274528/calendrier-serre-pour-le-projet-de-loi-sur-linterdiction-des-reseaux-sociaux-aux-mineurs/",
+      "title": "Après avoir mis de l’IA générative partout, Adobe ajoute un bouton pour la désactiver",
+      "link": "https://next.ink/274638/apres-avoir-mis-de-lia-generative-partout-adobe-ajoute-un-bouton-pour-la-desactiver/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-17T14:33:50.000Z"
+      "date": "2026-12-17T16:40:36.000Z"
+    },
+    {
+      "title": "Passer root en un clin d’œil : encore une « sale » faille dans le noyau Linux",
+      "link": "https://next.ink/274561/passer-root-en-un-clin-doeil-encore-une-sale-faille-dans-le-noyau-linux/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-17T16:13:00.000Z"
+    },
+    {
+      "title": "☕️ Le nouvel Outlook recule, la version classique supportée jusqu’en 2035",
+      "link": "https://next.ink/brief-article/le-nouvel-outlook-recule-la-version-classique-supportee-jusquen-2035/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-17T15:56:03.000Z"
+    },
+    {
+      "title": "La vulnérabilité « Dirty Wrap » de type 0-day dans le module TLS kTLS de Linux permet une élévation de privilèges sur tous les noyaux, de la version 4.20 (2018) à la version 7.4-rc6",
+      "link": "https://linux.developpez.com/actu/390253/La-vulnerabilite-Dirty-Wrap-de-type-0-day-dans-le-module-TLS-kTLS-de-Linux-permet-une-elevation-de-privileges-sur-tous-les-noyaux-de-la-version-4-20-2018-a-la-version-7-4-rc6/",
+      "source": "Developpez.com",
+      "site": "linux.developpez.com",
+      "date": "2026-12-17T15:49:00.000Z"
     },
     {
       "title": "Human Coders News #791 - 25 news partagées par la communauté",
@@ -52,32 +73,11 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-17T13:22:00.000Z"
     },
     {
-      "title": "JetBrains lance le programme d'accès anticipé à Kite, un agent IA sur Slack qui s'adapte au fonctionnement de votre équipe de développement logiciel",
-      "link": "https://jetbrains.developpez.com/actu/390215/JetBrains-lance-le-programme-d-acces-anticipe-a-Kite-un-agent-IA-sur-Slack-qui-s-adapte-au-fonctionnement-de-votre-equipe-de-developpement-logiciel/",
-      "source": "Developpez.com",
-      "site": "jetbrains.developpez.com",
-      "date": "2026-12-17T12:59:00.000Z"
-    },
-    {
-      "title": "Google DeepMind dévoile Gemini Titanium, un modèle d'IA dédié à la cybersécurité qui a détecté 100 vulnérabilités critiques inconnues dans des logiciels largement utilisés en 48 heures",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390219/Google-DeepMind-devoile-Gemini-Titanium-un-modele-d-IA-dedie-a-la-cybersecurite-qui-a-detecte-100-vulnerabilites-critiques-inconnues-dans-des-logiciels-largement-utilises-en-48-heures/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-17T12:56:00.000Z"
-    },
-    {
       "title": "AstroNav Nano - Le cerveau de fusée qui tient sur le bout du doigt",
       "link": "https://korben.info/astronav-nano.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
       "date": "2026-12-17T12:49:15.000Z"
-    },
-    {
-      "title": "Drupal - Si votre JSON:API n'est pas à jour, il faut patcher",
-      "link": "https://korben.info/drupal-jsonapi-faille-exploitee.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-17T11:58:11.000Z"
     },
     {
       "title": "Halte à l'Obsolescence Programmée : « Libre à vous ! » du 8 décembre 2026 - Podcasts et références",

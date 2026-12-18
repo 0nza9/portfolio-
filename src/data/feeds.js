@@ -1,69 +1,69 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-18T15:03:13.784Z",
+  "updated": "2026-12-18T20:33:44.041Z",
   "items": [
+    {
+      "title": "« C'est le plus génial que j'aie jamais mis sur pied », déclare un créateur indépendant à propos de son projet de transformation d'Amazon Echo en robot animatronique dénommé Alexatron",
+      "link": "https://embarque.developpez.com/actu/390301/-C-est-le-plus-genial-que-j-aie-jamais-mis-sur-pied-declare-un-createur-independant-a-propos-de-son-projet-de-transformation-d-Amazon-Echo-en-robot-animatronique-denomme-Alexatron/",
+      "source": "Developpez.com",
+      "site": "embarque.developpez.com",
+      "date": "2026-12-18T18:09:00.000Z"
+    },
+    {
+      "title": "Comparatif géant d’une centaine d’IA pour coder en local : les petits modèles jusqu’à 5B",
+      "link": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-18T16:24:37.000Z"
+    },
+    {
+      "title": "☕️ Mozilla permet d’installer la version que l’on souhaite de Firefox sur Linux",
+      "link": "https://next.ink/brief-article/mozilla-permet-dinstaller-la-version-que-lon-souhaite-de-firefox-sur-linux/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-18T16:17:00.000Z"
+    },
+    {
+      "title": "Aurevoir Electron : Opencode Desktop passe à une architecture native en Rust propulsée par le moteur graphique Rune",
+      "link": "https://rust.developpez.com/actu/390299/Aurevoir-Electron-Opencode-Desktop-passe-a-une-architecture-native-en-Rust-propulsee-par-le-moteur-graphique-Rune/",
+      "source": "Developpez.com",
+      "site": "rust.developpez.com",
+      "date": "2026-12-18T16:15:00.000Z"
+    },
+    {
+      "title": "Les derniers chiffres d'OpenAI sur l'eau et l'électricité sont partiels : ils omettent l'énergie nécessaire à la fabrication des puces et à l'entraînement des modèles d'IA, et occultent le stress hydrique",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390296/Les-derniers-chiffres-d-OpenAI-sur-l-eau-et-l-electricite-sont-partiels-ils-omettent-l-energie-necessaire-a-la-fabrication-des-puces-et-a-l-entrainement-des-modeles-d-IA-et-occultent-le-stress-hydrique/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-18T16:03:00.000Z"
+    },
+    {
+      "title": "☕️ Google lance un modèle à poids ouverts en biomédecine",
+      "link": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-18T16:02:00.000Z"
+    },
+    {
+      "title": "hotd0g - Une faille iPhone ouvre vos photos aux apps piégées",
+      "link": "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-18T15:31:27.000Z"
+    },
+    {
+      "title": "TableTop-Beamer - Pour animer vos jeux de plateau",
+      "link": "https://korben.info/tabletop-beamer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-18T15:04:25.000Z"
+    },
     {
       "title": "Enshittification Index - Quand les services web empirent",
       "link": "https://korben.info/everything-is-shit-now-enshittification.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
       "date": "2026-12-18T14:49:21.000Z"
-    },
-    {
-      "title": "Affaire NVIDIA : le ministre américain du Commerce sur le grill du Sénat",
-      "link": "https://next.ink/274836/affaire-nvidia-le-ministre-americain-du-commerce-sur-le-grill-du-senat/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-18T14:41:37.000Z"
-    },
-    {
-      "title": "Les internautes font le buzz en transformant Astra GPT-6.3 en un outil de surveillance, mais des enquêtes révèlent une exagération des performances du modèle",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390293/Les-internautes-font-le-buzz-en-transformant-Astra-GPT-6-3-en-un-outil-de-surveillance-mais-des-enquetes-revelent-une-exageration-des-performances-du-modele/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-18T14:26:00.000Z"
-    },
-    {
-      "title": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
-      "link": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-18T14:24:19.000Z"
-    },
-    {
-      "title": "Anthropic promet des millions aux biologistes pour prouver les hypothèses de Claude",
-      "link": "https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-18T14:18:35.000Z"
-    },
-    {
-      "title": "Test du SanDisk Extreme PRO V3, 2 To en USB4 pour les gros transferts",
-      "link": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-18T13:58:06.000Z"
-    },
-    {
-      "title": "Redéfinir l'EDI, l'intelligence accessible partout : JetBrains dévoile sa stratégie pour le cycle de vie du développement logiciel agentique",
-      "link": "https://jetbrains.developpez.com/actu/390260/Redefinir-l-EDI-l-intelligence-accessible-partout-JetBrains-devoile-sa-strategie-pour-le-cycle-de-vie-du-developpement-logiciel-agentique/",
-      "source": "Developpez.com",
-      "site": "jetbrains.developpez.com",
-      "date": "2026-12-18T13:57:00.000Z"
-    },
-    {
-      "title": "[MàJ] Linux Mint 27 disponible : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
-      "link": "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-18T13:54:38.000Z"
-    },
-    {
-      "title": "La start-up française spécialisée dans l'IA Mistral présente ses modèles 5 Nano et Flash, plus performants et 1/11 à 2/5 plus petits que ses précédents modèles phares, Nano tournant sur un seul GPU",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390273/La-start-up-francaise-specialisee-dans-l-IA-Mistral-presente-ses-modeles-5-Nano-et-Flash-plus-performants-et-1-11-a-2-5-plus-petits-que-ses-precedents-modeles-phares-Nano-tournant-sur-un-seul-GPU/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-18T13:34:00.000Z"
     },
     {
       "title": "Veille 87 - 22 actus qu'il ne fallait pas rater cette semaine",

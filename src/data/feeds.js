@@ -1,62 +1,83 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-18T05:28:42.521Z",
+  "updated": "2026-12-18T15:03:13.784Z",
   "items": [
     {
-      "title": "Alice Huang, impliquée dans le scandale Nvidia, devrait très bientôt être mise en examen, selon le secrétaire au Commerce Lutnick lors d'une audition au Sénat",
-      "link": "https://droit.developpez.com/actu/390267/Alice-Huang-impliquee-dans-le-scandale-Nvidia-devrait-tres-bientot-etre-mise-en-examen-selon-le-secretaire-au-Commerce-Lutnick-lors-d-une-audition-au-Senat/",
-      "source": "Developpez.com",
-      "site": "droit.developpez.com",
-      "date": "2026-12-18T05:03:00.000Z"
+      "title": "Enshittification Index - Quand les services web empirent",
+      "link": "https://korben.info/everything-is-shit-now-enshittification.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-18T14:49:21.000Z"
     },
     {
-      "title": "Microsoft prévient que la prochaine version de Windows 11, disponible à partir de janvier, ne prendra plus en charge l'ancien BIOS et ne prendra en charge que le micrologiciel UEFI",
-      "link": "https://windows.developpez.com/actu/390259/Microsoft-previent-que-la-prochaine-version-de-Windows-11-disponible-a-partir-de-janvier-ne-prendra-plus-en-charge-l-ancien-BIOS-et-ne-prendra-en-charge-que-le-micrologiciel-UEFI/",
-      "source": "Developpez.com",
-      "site": "windows.developpez.com",
-      "date": "2026-12-18T02:34:00.000Z"
+      "title": "Affaire NVIDIA : le ministre américain du Commerce sur le grill du Sénat",
+      "link": "https://next.ink/274836/affaire-nvidia-le-ministre-americain-du-commerce-sur-le-grill-du-senat/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-18T14:41:37.000Z"
     },
     {
-      "title": "D'anciens chercheurs d'OpenAI et d'Anthropic affirment que les deux entreprises ont contourné leurs normes de sécurité internes afin de rester compétitives, remettant en cause leur capacité d'autorégulation",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390261/D-anciens-chercheurs-d-OpenAI-et-d-Anthropic-affirment-que-les-deux-entreprises-ont-contourne-leurs-normes-de-securite-internes-afin-de-rester-competitives-remettant-en-cause-leur-capacite-d-autoregulation/",
+      "title": "Les internautes font le buzz en transformant Astra GPT-6.3 en un outil de surveillance, mais des enquêtes révèlent une exagération des performances du modèle",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390293/Les-internautes-font-le-buzz-en-transformant-Astra-GPT-6-3-en-un-outil-de-surveillance-mais-des-enquetes-revelent-une-exageration-des-performances-du-modele/",
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-17T22:57:00.000Z"
+      "date": "2026-12-18T14:26:00.000Z"
     },
     {
-      "title": "Booking.com - Les data des pièces d'identité vérifiées ont fuité",
-      "link": "https://korben.info/booking-com-fuite-prestataire-verification-identite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
+      "link": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-17T22:52:20.000Z"
+      "date": "2026-12-18T14:24:19.000Z"
     },
     {
-      "title": "Spotify va vous permettre de streamer en privé vos propres fichiers audio",
-      "link": "https://korben.info/spotify-fichiers-audio-perso.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "Anthropic promet des millions aux biologistes pour prouver les hypothèses de Claude",
+      "link": "https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-18T14:18:35.000Z"
+    },
+    {
+      "title": "Test du SanDisk Extreme PRO V3, 2 To en USB4 pour les gros transferts",
+      "link": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-17T20:18:06.000Z"
+      "date": "2026-12-18T13:58:06.000Z"
     },
     {
-      "title": "Après avoir mis de l’IA générative partout, Adobe ajoute un bouton pour la désactiver",
-      "link": "https://next.ink/274638/apres-avoir-mis-de-lia-generative-partout-adobe-ajoute-un-bouton-pour-la-desactiver/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-17T16:40:36.000Z"
+      "title": "Redéfinir l'EDI, l'intelligence accessible partout : JetBrains dévoile sa stratégie pour le cycle de vie du développement logiciel agentique",
+      "link": "https://jetbrains.developpez.com/actu/390260/Redefinir-l-EDI-l-intelligence-accessible-partout-JetBrains-devoile-sa-strategie-pour-le-cycle-de-vie-du-developpement-logiciel-agentique/",
+      "source": "Developpez.com",
+      "site": "jetbrains.developpez.com",
+      "date": "2026-12-18T13:57:00.000Z"
     },
     {
-      "title": "Passer root en un clin d’œil : encore une « sale » faille dans le noyau Linux",
-      "link": "https://next.ink/274561/passer-root-en-un-clin-doeil-encore-une-sale-faille-dans-le-noyau-linux/",
+      "title": "[MàJ] Linux Mint 27 disponible : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
+      "link": "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-17T16:13:00.000Z"
+      "date": "2026-12-18T13:54:38.000Z"
     },
     {
-      "title": "☕️ Le nouvel Outlook recule, la version classique supportée jusqu’en 2035",
-      "link": "https://next.ink/brief-article/le-nouvel-outlook-recule-la-version-classique-supportee-jusquen-2035/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-17T15:56:03.000Z"
+      "title": "La start-up française spécialisée dans l'IA Mistral présente ses modèles 5 Nano et Flash, plus performants et 1/11 à 2/5 plus petits que ses précédents modèles phares, Nano tournant sur un seul GPU",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390273/La-start-up-francaise-specialisee-dans-l-IA-Mistral-presente-ses-modeles-5-Nano-et-Flash-plus-performants-et-1-11-a-2-5-plus-petits-que-ses-precedents-modeles-phares-Nano-tournant-sur-un-seul-GPU/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-18T13:34:00.000Z"
+    },
+    {
+      "title": "Veille 87 - 22 actus qu'il ne fallait pas rater cette semaine",
+      "link": "https://www.camilleroux.com/shopify-ruby-rust-ai-act-grad-veille-87/",
+      "source": "Journal du hacker",
+      "site": "camilleroux.com",
+      "date": "2026-12-18T12:34:29.000Z"
+    },
+    {
+      "title": "OpenProfalux : piloter ses volets roulants radio en local depuis Home Assistant, avec un ESP32 et un CC1101",
+      "link": "https://linuxfr.org/news/openprofalux-piloter-ses-volets-roulants-radio-en-local-depuis-home-assistant-avec-un-esp32-et-un-cc1101",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-18T11:08:25.000Z"
     },
     {
       "title": "Human Coders News #791 - 25 news partagées par la communauté",
@@ -64,27 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "news.humancoders.com",
       "date": "2026-12-17T14:14:41.000Z"
-    },
-    {
-      "title": "openpilot 1.0 - L'IA de comma passe la vitesse supérieure",
-      "link": "https://korben.info/openpilot-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-17T14:12:07.000Z"
-    },
-    {
-      "title": "Entraînement des IA : peut-on interdire l'usage de ses œuvres ?",
-      "link": "https://ostraca.fr/blog/affaire-laion-bgh-fouille-de-textes-entrainement-ia-2026/",
-      "source": "Journal du hacker",
-      "site": "ostraca.fr",
-      "date": "2026-12-17T13:26:03.000Z"
-    },
-    {
-      "title": "Halte à l'Obsolescence Programmée : « Libre à vous ! » du 8 décembre 2026 - Podcasts et références",
-      "link": "https://linuxfr.org/news/halte-a-l-obsolescence-programmee-libre-a-vous-du-8-decembre-2026-podcasts-et-references",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-17T09:27:56.000Z"
     }
   ]
 };

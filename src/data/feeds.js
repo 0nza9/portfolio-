@@ -1,7 +1,21 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-18T20:33:44.041Z",
+  "updated": "2026-12-19T05:18:28.624Z",
   "items": [
+    {
+      "title": "La distribution Linux Mint 27, basée sur Ubuntu 26.04 LTS et intégrant intègre le noyau Linux 7.0, est disponible avec Cinnamon sous Wayland et un programme d'installation en mode Live",
+      "link": "https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-integre-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/",
+      "source": "Developpez.com",
+      "site": "linux.developpez.com",
+      "date": "2026-12-19T00:44:00.000Z"
+    },
+    {
+      "title": "Anthropic offre 100 millions $ pour tester des centaines d'idées en biologie découvertes par des agents IA Claude, le catalogue \"Claude Conjectures\" repose sur des preuves, mais n'a pas encore été testé",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-19T00:43:00.000Z"
+    },
     {
       "title": "« C'est le plus génial que j'aie jamais mis sur pied », déclare un créateur indépendant à propos de son projet de transformation d'Amazon Echo en robot animatronique dénommé Alexatron",
       "link": "https://embarque.developpez.com/actu/390301/-C-est-le-plus-genial-que-j-aie-jamais-mis-sur-pied-declare-un-createur-independant-a-propos-de-son-projet-de-transformation-d-Amazon-Echo-en-robot-animatronique-denomme-Alexatron/",
@@ -22,20 +36,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Next",
       "site": "next.ink",
       "date": "2026-12-18T16:17:00.000Z"
-    },
-    {
-      "title": "Aurevoir Electron : Opencode Desktop passe à une architecture native en Rust propulsée par le moteur graphique Rune",
-      "link": "https://rust.developpez.com/actu/390299/Aurevoir-Electron-Opencode-Desktop-passe-a-une-architecture-native-en-Rust-propulsee-par-le-moteur-graphique-Rune/",
-      "source": "Developpez.com",
-      "site": "rust.developpez.com",
-      "date": "2026-12-18T16:15:00.000Z"
-    },
-    {
-      "title": "Les derniers chiffres d'OpenAI sur l'eau et l'électricité sont partiels : ils omettent l'énergie nécessaire à la fabrication des puces et à l'entraînement des modèles d'IA, et occultent le stress hydrique",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390296/Les-derniers-chiffres-d-OpenAI-sur-l-eau-et-l-electricite-sont-partiels-ils-omettent-l-energie-necessaire-a-la-fabrication-des-puces-et-a-l-entrainement-des-modeles-d-IA-et-occultent-le-stress-hydrique/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-18T16:03:00.000Z"
     },
     {
       "title": "☕️ Google lance un modèle à poids ouverts en biomédecine",

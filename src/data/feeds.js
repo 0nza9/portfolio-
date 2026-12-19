@@ -1,20 +1,41 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-19T14:15:02.458Z",
+  "updated": "2026-12-19T19:51:40.504Z",
   "items": [
+    {
+      "title": "Livres piratés - Meta rattrapé par son client BitTorrent",
+      "link": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-19T18:13:40.000Z"
+    },
+    {
+      "title": "Le gestionnaire de mots de passe 1Password remplit automatiquement votre nom, e-mail et une partie de numéro de carte bancaire sur les pages Web visitées, lorsque votre coffre-fort était déverrouillé",
+      "link": "https://securite.developpez.com/actu/390306/Le-gestionnaire-de-mots-de-passe-1Password-remplit-automatiquement-votre-nom-e-mail-et-une-partie-de-numero-de-carte-bancaire-sur-les-pages-Web-visitees-lorsque-votre-coffre-fort-etait-deverrouille/",
+      "source": "Developpez.com",
+      "site": "securite.developpez.com",
+      "date": "2026-12-19T15:20:00.000Z"
+    },
+    {
+      "title": "La version alpha du navigateur web Ladybird, développé en Rust, prend désormais en charge les extensions, ainsi que les service workers et le DNS sur HTTPS",
+      "link": "https://web.developpez.com/actu/390310/La-version-alpha-du-navigateur-web-Ladybird-developpe-en-Rust-prend-desormais-en-charge-les-extensions-ainsi-que-les-service-workers-et-le-DNS-sur-HTTPS/",
+      "source": "Developpez.com",
+      "site": "web.developpez.com",
+      "date": "2026-12-19T15:19:00.000Z"
+    },
+    {
+      "title": "Google lance Gemini Live 1 et Duplex 1, une IA vocale en temps réel capable de voir, d'entendre et de parler simultanément, avec plus de 70 langues et un mode duplex intégral",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-19T15:18:00.000Z"
+    },
     {
       "title": "Flock : au pied l’IA !",
       "link": "https://next.ink/274925/flock-au-pied-lia/",
       "source": "Next",
       "site": "next.ink",
       "date": "2026-12-19T12:37:00.000Z"
-    },
-    {
-      "title": "Quels sont selon vous les métiers d'avenir ? Des internautes ironisent en citant des métiers absurdes de l'ère de l'intelligence artificielle comme « psychologue pour serveurs en surchauffe »",
-      "link": "https://emploi.developpez.com/actu/390307/Quels-sont-selon-vous-les-metiers-d-avenir-Des-internautes-ironisent-en-citant-des-metiers-absurdes-de-l-ere-de-l-intelligence-artificielle-comme-psychologue-pour-serveurs-en-surchauffe/",
-      "source": "Developpez.com",
-      "site": "emploi.developpez.com",
-      "date": "2026-12-19T11:53:00.000Z"
     },
     {
       "title": "FADAcore, Local First Software",
@@ -45,20 +66,6 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-19T07:11:47.000Z"
     },
     {
-      "title": "La distribution Linux Mint 27, basée sur Ubuntu 26.04 LTS et intégrant le noyau Linux 7.0, est disponible avec Cinnamon sous Wayland et un programme d'installation en mode Live",
-      "link": "https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/",
-      "source": "Developpez.com",
-      "site": "linux.developpez.com",
-      "date": "2026-12-19T00:44:00.000Z"
-    },
-    {
-      "title": "Anthropic offre 100 millions $ pour tester des centaines d'idées en biologie découvertes par des agents IA Claude, le catalogue \"Claude Conjectures\" repose sur des preuves, mais n'a pas encore été testé",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-19T00:43:00.000Z"
-    },
-    {
       "title": "Comparatif géant d’une centaine d’IA pour coder en local : les petits modèles jusqu’à 5B",
       "link": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/",
       "source": "Next",
@@ -71,13 +78,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Korben",
       "site": "korben.info",
       "date": "2026-12-18T15:31:27.000Z"
-    },
-    {
-      "title": "TableTop-Beamer - Pour animer vos jeux de plateau",
-      "link": "https://korben.info/tabletop-beamer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-18T15:04:25.000Z"
     },
     {
       "title": "Veille 87 - 22 actus qu'il ne fallait pas rater cette semaine",

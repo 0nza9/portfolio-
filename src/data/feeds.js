@@ -1,7 +1,28 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-19T19:51:40.504Z",
+  "updated": "2026-12-20T14:35:27.766Z",
   "items": [
+    {
+      "title": "Mortal Kombat Platinum - Reptile enfin jouable dans le MK de 92",
+      "link": "https://korben.info/mortal-kombat-platinum-remaster-fan.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-20T11:40:06.000Z"
+    },
+    {
+      "title": "1Password - Un réglage pour ne pas faire fuiter vos adresses e-mails",
+      "link": "https://korben.info/1password-extension-emails-sites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-20T11:21:30.000Z"
+    },
+    {
+      "title": "Agenda du Libre pour la semaine 52 de l'année 2026",
+      "link": "https://linuxfr.org/news/agenda-du-libre-pour-la-semaine-52-de-l-annee-2026-308fec10-ec81-4c2f-b5f6-4f4eeaefa3e0",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-20T11:01:46.000Z"
+    },
     {
       "title": "Livres piratés - Meta rattrapé par son client BitTorrent",
       "link": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -52,13 +73,6 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-19T09:07:37.000Z"
     },
     {
-      "title": "Origami Studio est libre, mais pas encore dispo ailleurs que sous Mac",
-      "link": "https://korben.info/origami-studio-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-19T07:30:08.000Z"
-    },
-    {
       "title": "MEM Courrier 26.10 : double authentification, module RGPD et IA sur site",
       "link": "https://linuxfr.org/news/mem-courrier-26-10-double-authentification-module-rgpd-et-ia-sur-site",
       "source": "LinuxFr.org",
@@ -71,20 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Next",
       "site": "next.ink",
       "date": "2026-12-18T16:24:37.000Z"
-    },
-    {
-      "title": "hotd0g - Une faille iPhone ouvre vos photos aux apps piégées",
-      "link": "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-18T15:31:27.000Z"
-    },
-    {
-      "title": "Veille 87 - 22 actus qu'il ne fallait pas rater cette semaine",
-      "link": "https://www.camilleroux.com/shopify-ruby-rust-ai-act-grad-veille-87/",
-      "source": "Journal du hacker",
-      "site": "camilleroux.com",
-      "date": "2026-12-18T12:34:29.000Z"
     }
   ]
 };

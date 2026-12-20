@@ -1,20 +1,41 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-20T14:35:27.766Z",
+  "updated": "2026-12-20T20:07:50.039Z",
   "items": [
     {
-      "title": "Mortal Kombat Platinum - Reptile enfin jouable dans le MK de 92",
-      "link": "https://korben.info/mortal-kombat-platinum-remaster-fan.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "Qu'est-ce que je fais en ce moment ?",
+      "link": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-20T11:40:06.000Z"
+      "date": "2026-12-20T19:25:22.000Z"
     },
     {
-      "title": "1Password - Un réglage pour ne pas faire fuiter vos adresses e-mails",
-      "link": "https://korben.info/1password-extension-emails-sites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "TikTok s'est vu infliger une amende de 1,9 milliard Euro par la Commission européenne pour des fonctionnalités « créant une dépendance », enfreignant la DSA, et doit modifier son application",
+      "link": "https://droit.developpez.com/actu/390316/TikTok-s-est-vu-infliger-une-amende-de-1-9-milliard-par-la-Commission-europeenne-pour-des-fonctionnalites-creant-une-dependance-enfreignant-la-DSA-et-doit-modifier-son-application/",
+      "source": "Developpez.com",
+      "site": "droit.developpez.com",
+      "date": "2026-12-20T18:05:00.000Z"
+    },
+    {
+      "title": "Un patch pour détecter la nourriture avariée mieux que ne le ferait votre nez",
+      "link": "https://korben.info/capteur-aliments-avaries.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-20T11:21:30.000Z"
+      "date": "2026-12-20T16:57:58.000Z"
+    },
+    {
+      "title": "Yuri's Revenge - Le jeu refait à l'octet près grâce à l'IA",
+      "link": "https://korben.info/yuris-revenge-code-source-reconstruit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-20T16:32:40.000Z"
+    },
+    {
+      "title": "AdGuard Home et Unbound : j’héberge désormais mon DNS",
+      "link": "https://badraxas.com/adguard-home-unbound-heberger-dns/",
+      "source": "Journal du hacker",
+      "site": "badraxas.com",
+      "date": "2026-12-20T15:45:57.000Z"
     },
     {
       "title": "Agenda du Libre pour la semaine 52 de l'année 2026",
@@ -22,13 +43,6 @@ window.TECH_TALK_FEEDS = {
       "source": "LinuxFr.org",
       "site": "linuxfr.org",
       "date": "2026-12-20T11:01:46.000Z"
-    },
-    {
-      "title": "Livres piratés - Meta rattrapé par son client BitTorrent",
-      "link": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-19T18:13:40.000Z"
     },
     {
       "title": "Le gestionnaire de mots de passe 1Password remplit automatiquement votre nom, e-mail et une partie de numéro de carte bancaire sur les pages Web visitées, lorsque votre coffre-fort était déverrouillé",
@@ -43,13 +57,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Developpez.com",
       "site": "web.developpez.com",
       "date": "2026-12-19T15:19:00.000Z"
-    },
-    {
-      "title": "Google lance Gemini Live 1 et Duplex 1, une IA vocale en temps réel capable de voir, d'entendre et de parler simultanément, avec plus de 70 langues et un mode duplex intégral",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-19T15:18:00.000Z"
     },
     {
       "title": "Flock : au pied l’IA !",
@@ -78,13 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "LinuxFr.org",
       "site": "linuxfr.org",
       "date": "2026-12-19T07:11:47.000Z"
-    },
-    {
-      "title": "Comparatif géant d’une centaine d’IA pour coder en local : les petits modèles jusqu’à 5B",
-      "link": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-18T16:24:37.000Z"
     }
   ]
 };

@@ -1,90 +1,90 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-20T20:07:50.039Z",
+  "updated": "2026-12-21T17:56:38.029Z",
   "items": [
     {
-      "title": "Qu'est-ce que je fais en ce moment ?",
-      "link": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-20T19:25:22.000Z"
-    },
-    {
-      "title": "TikTok s'est vu infliger une amende de 1,9 milliard Euro par la Commission européenne pour des fonctionnalités « créant une dépendance », enfreignant la DSA, et doit modifier son application",
-      "link": "https://droit.developpez.com/actu/390316/TikTok-s-est-vu-infliger-une-amende-de-1-9-milliard-par-la-Commission-europeenne-pour-des-fonctionnalites-creant-une-dependance-enfreignant-la-DSA-et-doit-modifier-son-application/",
+      "title": "Intelligence artificielle : Un développeur indépendant décide de quitter l'industrie du jeu vidéo suite au clonage en 20 minutes d'un de ses titres développé pendant 5 ans et à sa mise en ligne gratuite",
+      "link": "https://jeux.developpez.com/actu/390358/Intelligence-artificielle-Un-developpeur-independant-decide-de-quitter-l-industrie-du-jeu-video-suite-au-clonage-en-20-minutes-d-un-de-ses-titres-developpe-pendant-5-ans-et-a-sa-mise-en-ligne-gratuite/",
       "source": "Developpez.com",
-      "site": "droit.developpez.com",
-      "date": "2026-12-20T18:05:00.000Z"
+      "site": "jeux.developpez.com",
+      "date": "2026-12-21T17:06:00.000Z"
     },
     {
-      "title": "Un patch pour détecter la nourriture avariée mieux que ne le ferait votre nez",
-      "link": "https://korben.info/capteur-aliments-avaries.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "Carte de presse - Une fuite expose adresses et pseudos de journalistes",
+      "link": "https://korben.info/fuite-ccijp-carte-de-presse.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-20T16:57:58.000Z"
+      "date": "2026-12-21T17:04:29.000Z"
     },
     {
-      "title": "Yuri's Revenge - Le jeu refait à l'octet près grâce à l'IA",
-      "link": "https://korben.info/yuris-revenge-code-source-reconstruit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "Interdiction des réseaux sociaux aux mineurs : l’avis mitigé du Conseil d’État",
+      "link": "https://next.ink/275088/interdiction-des-reseaux-sociaux-aux-mineurs-lavis-mitige-du-conseil-detat/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-21T16:04:00.000Z"
+    },
+    {
+      "title": "Entre 10 et 15 % des PC de l’Éducation nationale reposent sur un OS Linux ou macOS",
+      "link": "https://next.ink/275047/entre-10-et-15-des-pc-de-leducation-nationale-reposent-sur-un-os-linux-ou-macos/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-21T15:12:19.000Z"
+    },
+    {
+      "title": "☕️ Meta met son agent IA Muse au service de la publicité ciblée",
+      "link": "https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-21T14:25:08.000Z"
+    },
+    {
+      "title": "KORBEN DNS - Plus d'intermédiaire, résolvez vos DNS vous-même",
+      "link": "https://korben.info/dns-local-unbound.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-20T16:32:40.000Z"
+      "date": "2026-12-21T13:54:23.000Z"
     },
     {
-      "title": "AdGuard Home et Unbound : j’héberge désormais mon DNS",
-      "link": "https://badraxas.com/adguard-home-unbound-heberger-dns/",
+      "title": "Play Integrity et GrapheneOS : pourquoi des applis le refusent",
+      "link": "https://maelgangloff.fr/blog/fr/google-play-integrity-grapheneos/",
       "source": "Journal du hacker",
-      "site": "badraxas.com",
-      "date": "2026-12-20T15:45:57.000Z"
+      "site": "maelgangloff.fr",
+      "date": "2026-12-21T12:03:26.000Z"
     },
     {
-      "title": "Agenda du Libre pour la semaine 52 de l'année 2026",
-      "link": "https://linuxfr.org/news/agenda-du-libre-pour-la-semaine-52-de-l-annee-2026-308fec10-ec81-4c2f-b5f6-4f4eeaefa3e0",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-20T11:01:46.000Z"
-    },
-    {
-      "title": "Le gestionnaire de mots de passe 1Password remplit automatiquement votre nom, e-mail et une partie de numéro de carte bancaire sur les pages Web visitées, lorsque votre coffre-fort était déverrouillé",
-      "link": "https://securite.developpez.com/actu/390306/Le-gestionnaire-de-mots-de-passe-1Password-remplit-automatiquement-votre-nom-e-mail-et-une-partie-de-numero-de-carte-bancaire-sur-les-pages-Web-visitees-lorsque-votre-coffre-fort-etait-deverrouille/",
+      "title": "Gemini Helium est désormais disponible et remplace Gemini 4 Hydrogen, lancé il y a un mois, utilisant plus de 40 % de jetons de sortie en moins tout en réduisant certains coûts de codage jusqu'à 30 %",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390324/Gemini-Helium-est-desormais-disponible-et-remplace-Gemini-4-Hydrogen-lance-il-y-a-un-mois-utilisant-plus-de-40-pourcent-de-jetons-de-sortie-en-moins-tout-en-reduisant-certains-couts-de-codage-jusqu-a-30-pourcent/",
       "source": "Developpez.com",
-      "site": "securite.developpez.com",
-      "date": "2026-12-19T15:20:00.000Z"
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-21T11:42:00.000Z"
     },
     {
-      "title": "La version alpha du navigateur web Ladybird, développé en Rust, prend désormais en charge les extensions, ainsi que les service workers et le DNS sur HTTPS",
-      "link": "https://web.developpez.com/actu/390310/La-version-alpha-du-navigateur-web-Ladybird-developpe-en-Rust-prend-desormais-en-charge-les-extensions-ainsi-que-les-service-workers-et-le-DNS-sur-HTTPS/",
+      "title": "Un deuxième ingénieur de haut niveau de Google démissionne et lance un avertissement inquiétant sur un « Tchernobyl de l'IA », estimant que la technologie évolue « trop vite »",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390319/Un-deuxieme-ingenieur-de-haut-niveau-de-Google-demissionne-et-lance-un-avertissement-inquietant-sur-un-Tchernobyl-de-l-IA-estimant-que-la-technologie-evolue-trop-vite/",
       "source": "Developpez.com",
-      "site": "web.developpez.com",
-      "date": "2026-12-19T15:19:00.000Z"
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-21T11:40:00.000Z"
     },
     {
-      "title": "Flock : au pied l’IA !",
-      "link": "https://next.ink/274925/flock-au-pied-lia/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-19T12:37:00.000Z"
+      "title": "Framasoft en chiffres, édition 2026",
+      "link": "https://framablog.org/2026/12/21/framasoft-en-chiffres-edition-2026/",
+      "source": "Journal du hacker",
+      "site": "framablog.org",
+      "date": "2026-12-21T11:33:36.000Z"
     },
     {
-      "title": "FADAcore, Local First Software",
-      "link": "https://linuxfr.org/news/fadacore-local-first-software",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-19T09:32:46.000Z"
+      "title": "Mes recommandations de talks #2",
+      "link": "https://blog.kimi.ovh/p/my-recommendations-2/",
+      "source": "Journal du hacker",
+      "site": "blog.kimi.ovh",
+      "date": "2026-12-21T09:25:33.000Z"
     },
     {
-      "title": "Rachat de SFR : engagements signés, y compris avec les syndicats",
-      "link": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-19T09:07:37.000Z"
-    },
-    {
-      "title": "MEM Courrier 26.10 : double authentification, module RGPD et IA sur site",
-      "link": "https://linuxfr.org/news/mem-courrier-26-10-double-authentification-module-rgpd-et-ia-sur-site",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-19T07:11:47.000Z"
+      "title": "Saarbar - Le chien de garde de vos dépendances, chez vous",
+      "link": "https://korben.info/saarbar-veille-vulnerabilites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-21T08:00:00.000Z"
     }
   ]
 };

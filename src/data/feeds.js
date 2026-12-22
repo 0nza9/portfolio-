@@ -1,62 +1,83 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-22T02:10:46.042Z",
+  "updated": "2026-12-22T11:40:39.984Z",
   "items": [
     {
-      "title": "Le Sénat américain adopte des mesures de contrôle des exportations de puces dans le sillage du scandale Nvidia, ces projets de loi conféreraient le pouvoir de réguler les exportations de puces de pointe",
-      "link": "https://droit.developpez.com/actu/390360/Le-Senat-americain-adopte-des-mesures-de-controle-des-exportations-de-puces-dans-le-sillage-du-scandale-Nvidia-ces-projets-de-loi-confereraient-le-pouvoir-de-reguler-les-exportations-de-puces-de-pointe/",
-      "source": "Developpez.com",
-      "site": "droit.developpez.com",
-      "date": "2026-12-22T02:09:00.000Z"
+      "title": "La genèse du 64 bits et de la chaîne de compilation moderne au sein de SliTaz",
+      "link": "https://linuxfr.org/news/la-genese-du-64-bits-et-de-la-chaine-de-compilation-moderne-au-sein-de-slitaz",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-22T11:20:17.000Z"
     },
     {
-      "title": "Google Search exige désormais une connexion pour l'accès aux résultats au-delà de la page 3 sur PC, limitant les utilisateurs à environ 30 résultats par requête, pour lutter contre le scraping automatisé",
-      "link": "https://web.developpez.com/actu/390361/Google-Search-exige-desormais-une-connexion-pour-l-acces-aux-resultats-au-dela-de-la-page-3-sur-PC-limitant-les-utilisateurs-a-environ-30-resultats-par-requete-pour-lutter-contre-le-scraping-automatise/",
-      "source": "Developpez.com",
-      "site": "web.developpez.com",
-      "date": "2026-12-22T02:08:00.000Z"
-    },
-    {
-      "title": "Cyberattaques en série contre des médias et la Commission de la carte de presse",
-      "link": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/",
+      "title": "Les « mesures élémentaires » pour se parer des cyberattaques d’essaims d’agents IA",
+      "link": "https://next.ink/275216/les-mesures-elementaires-pour-se-parer-des-cyberattaques-dessaims-dagents-ia/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-21T18:01:51.000Z"
+      "date": "2026-12-22T11:13:49.000Z"
     },
     {
-      "title": "Intelligence artificielle : Un développeur indépendant décide de quitter l'industrie du jeu vidéo suite au clonage en 20 minutes d'un de ses titres développé pendant 5 ans et à sa mise en ligne gratuite",
-      "link": "https://jeux.developpez.com/actu/390358/Intelligence-artificielle-Un-developpeur-independant-decide-de-quitter-l-industrie-du-jeu-video-suite-au-clonage-en-20-minutes-d-un-de-ses-titres-developpe-pendant-5-ans-et-a-sa-mise-en-ligne-gratuite/",
-      "source": "Developpez.com",
-      "site": "jeux.developpez.com",
-      "date": "2026-12-21T17:06:00.000Z"
+      "title": "Les US adoptent la loi sur le contrôle des puces à l’export, l’Europe et ASML grincent des dents",
+      "link": "https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-22T10:06:29.000Z"
     },
     {
-      "title": "Carte de presse - Une fuite expose adresses et pseudos de journalistes",
-      "link": "https://korben.info/fuite-ccijp-carte-de-presse.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "Le lecteur AVI de Windows NT 4.0 cachait un secret",
+      "link": "https://korben.info/easter-egg-windows-nt4-pilote-avi.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-21T17:04:29.000Z"
+      "date": "2026-12-22T09:49:11.000Z"
     },
     {
-      "title": "Interdiction des réseaux sociaux aux mineurs : l’avis mitigé du Conseil d’État",
-      "link": "https://next.ink/275088/interdiction-des-reseaux-sociaux-aux-mineurs-lavis-mitige-du-conseil-detat/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-21T16:04:00.000Z"
-    },
-    {
-      "title": "Entre 10 et 15 % des PC de l’Éducation nationale reposent sur un OS Linux ou macOS",
-      "link": "https://next.ink/275047/entre-10-et-15-des-pc-de-leducation-nationale-reposent-sur-un-os-linux-ou-macos/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-21T15:12:19.000Z"
-    },
-    {
-      "title": "KORBEN DNS - Plus d'intermédiaire, résolvez vos DNS vous-même",
-      "link": "https://korben.info/dns-local-unbound.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "GPT-6.2 Cyber retrouve les failles corrigées",
+      "link": "https://korben.info/openai-gpt-6-2-cyber-binaires.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-21T13:54:23.000Z"
+      "date": "2026-12-22T09:30:55.000Z"
+    },
+    {
+      "title": "Une balade virtuelle dans les vieux bureaux d'Apple",
+      "link": "https://korben.info/apple-premiers-bureaux-3d.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-22T09:11:36.000Z"
+    },
+    {
+      "title": "Une cyberattaque dévastatrice a permis aux pirates de dérober plus de 100 millions d'euros à la banque française Crédit Mutuel Arkéa, le parquet de Paris juge incertain un préjudice initial de 220 millions",
+      "link": "https://securite.developpez.com/actu/390379/Une-cyberattaque-devastatrice-a-permis-aux-pirates-de-derober-plus-de-100-millions-d-euros-a-la-banque-francaise-Credit-Mutuel-Arkea-le-parquet-de-Paris-juge-incertain-un-prejudice-initial-de-220-millions/",
+      "source": "Developpez.com",
+      "site": "securite.developpez.com",
+      "date": "2026-12-22T09:09:00.000Z"
+    },
+    {
+      "title": "Passer de Windows à Linux Mint : ce que la version 27 change quand on accompagne des débutants",
+      "link": "https://linuxfr.org/news/passer-de-windows-a-linux-mint-ce-que-la-version-27-change-quand-on-accompagne-des-debutants",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-22T08:36:22.000Z"
+    },
+    {
+      "title": "Google contredit Google sur les conséquences des aperçus IA pour le trafic web",
+      "link": "https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-22T08:09:00.000Z"
+    },
+    {
+      "title": "L'IA peut éroder la capacité de réflexion des travailleurs et écoliers, selon une mise en garde d'Anthropic basée sur une évaluation d'une cinquantaine de développeurs soumis à des tests de programmation",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390373/L-IA-peut-eroder-la-capacite-de-reflexion-des-travailleurs-et-ecoliers-selon-une-mise-en-garde-d-Anthropic-basee-sur-une-evaluation-d-une-cinquantaine-de-developpeurs-soumis-a-des-tests-de-programmation/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-22T06:18:00.000Z"
+    },
+    {
+      "title": "Mustafa Suleyman, patron de Microsoft AI, estime que les suppressions d'emplois liées à l'IA nécessiteront une hausse des impôts et une redistribution des richesses, pour éviter de creuser les inégalités",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390370/Mustafa-Suleyman-patron-de-Microsoft-AI-estime-que-les-suppressions-d-emplois-liees-a-l-IA-necessiteront-une-hausse-des-impots-et-une-redistribution-des-richesses-pour-eviter-de-creuser-les-inegalites/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-22T05:52:00.000Z"
     },
     {
       "title": "Play Integrity et GrapheneOS : pourquoi des applis le refusent",
@@ -64,27 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "maelgangloff.fr",
       "date": "2026-12-21T12:03:26.000Z"
-    },
-    {
-      "title": "Framasoft en chiffres, édition 2026",
-      "link": "https://framablog.org/2026/12/21/framasoft-en-chiffres-edition-2026/",
-      "source": "Journal du hacker",
-      "site": "framablog.org",
-      "date": "2026-12-21T11:33:36.000Z"
-    },
-    {
-      "title": "Mes recommandations de talks #2",
-      "link": "https://blog.kimi.ovh/p/my-recommendations-2/",
-      "source": "Journal du hacker",
-      "site": "blog.kimi.ovh",
-      "date": "2026-12-21T09:25:33.000Z"
-    },
-    {
-      "title": "Saarbar - Le chien de garde de vos dépendances, chez vous",
-      "link": "https://korben.info/saarbar-veille-vulnerabilites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-21T08:00:00.000Z"
     }
   ]
 };

@@ -1,7 +1,28 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-21T17:56:38.029Z",
+  "updated": "2026-12-22T02:10:46.042Z",
   "items": [
+    {
+      "title": "Le Sénat américain adopte des mesures de contrôle des exportations de puces dans le sillage du scandale Nvidia, ces projets de loi conféreraient le pouvoir de réguler les exportations de puces de pointe",
+      "link": "https://droit.developpez.com/actu/390360/Le-Senat-americain-adopte-des-mesures-de-controle-des-exportations-de-puces-dans-le-sillage-du-scandale-Nvidia-ces-projets-de-loi-confereraient-le-pouvoir-de-reguler-les-exportations-de-puces-de-pointe/",
+      "source": "Developpez.com",
+      "site": "droit.developpez.com",
+      "date": "2026-12-22T02:09:00.000Z"
+    },
+    {
+      "title": "Google Search exige désormais une connexion pour l'accès aux résultats au-delà de la page 3 sur PC, limitant les utilisateurs à environ 30 résultats par requête, pour lutter contre le scraping automatisé",
+      "link": "https://web.developpez.com/actu/390361/Google-Search-exige-desormais-une-connexion-pour-l-acces-aux-resultats-au-dela-de-la-page-3-sur-PC-limitant-les-utilisateurs-a-environ-30-resultats-par-requete-pour-lutter-contre-le-scraping-automatise/",
+      "source": "Developpez.com",
+      "site": "web.developpez.com",
+      "date": "2026-12-22T02:08:00.000Z"
+    },
+    {
+      "title": "Cyberattaques en série contre des médias et la Commission de la carte de presse",
+      "link": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-21T18:01:51.000Z"
+    },
     {
       "title": "Intelligence artificielle : Un développeur indépendant décide de quitter l'industrie du jeu vidéo suite au clonage en 20 minutes d'un de ses titres développé pendant 5 ans et à sa mise en ligne gratuite",
       "link": "https://jeux.developpez.com/actu/390358/Intelligence-artificielle-Un-developpeur-independant-decide-de-quitter-l-industrie-du-jeu-video-suite-au-clonage-en-20-minutes-d-un-de-ses-titres-developpe-pendant-5-ans-et-a-sa-mise-en-ligne-gratuite/",
@@ -31,13 +52,6 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-21T15:12:19.000Z"
     },
     {
-      "title": "☕️ Meta met son agent IA Muse au service de la publicité ciblée",
-      "link": "https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-21T14:25:08.000Z"
-    },
-    {
       "title": "KORBEN DNS - Plus d'intermédiaire, résolvez vos DNS vous-même",
       "link": "https://korben.info/dns-local-unbound.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
@@ -50,20 +64,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "maelgangloff.fr",
       "date": "2026-12-21T12:03:26.000Z"
-    },
-    {
-      "title": "Gemini Helium est désormais disponible et remplace Gemini 4 Hydrogen, lancé il y a un mois, utilisant plus de 40 % de jetons de sortie en moins tout en réduisant certains coûts de codage jusqu'à 30 %",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390324/Gemini-Helium-est-desormais-disponible-et-remplace-Gemini-4-Hydrogen-lance-il-y-a-un-mois-utilisant-plus-de-40-pourcent-de-jetons-de-sortie-en-moins-tout-en-reduisant-certains-couts-de-codage-jusqu-a-30-pourcent/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-21T11:42:00.000Z"
-    },
-    {
-      "title": "Un deuxième ingénieur de haut niveau de Google démissionne et lance un avertissement inquiétant sur un « Tchernobyl de l'IA », estimant que la technologie évolue « trop vite »",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390319/Un-deuxieme-ingenieur-de-haut-niveau-de-Google-demissionne-et-lance-un-avertissement-inquietant-sur-un-Tchernobyl-de-l-IA-estimant-que-la-technologie-evolue-trop-vite/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-21T11:40:00.000Z"
     },
     {
       "title": "Framasoft en chiffres, édition 2026",

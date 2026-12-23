@@ -1,48 +1,69 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-23T11:31:32.473Z",
+  "updated": "2026-12-23T19:02:16.215Z",
   "items": [
     {
-      "title": "Figure - 400 robots remplissent des lave-vaisselle jour et nuit",
-      "link": "https://korben.info/figure-ai-400-robots-the-loop.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "Un employé de Tailscale bricole un client pour Windows 98",
+      "link": "https://korben.info/tailscale-windows-98-hack-week.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-23T11:16:33.000Z"
+      "date": "2026-12-23T18:38:38.000Z"
     },
     {
-      "title": "Meta aurait diffusé 90 To de livres piratés via le site Anna's Archive dans le cadre de la plus grande opération de piratage de l'histoire, 2 000 serveurs AWS auraient hébergé des torrents durant 21 mois",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390436/Meta-aurait-diffuse-90-To-de-livres-pirates-via-le-site-Anna-s-Archive-dans-le-cadre-de-la-plus-grande-operation-de-piratage-de-l-histoire-2-000-serveurs-AWS-auraient-heberge-des-torrents-durant-21-mois/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-23T10:41:00.000Z"
-    },
-    {
-      "title": "La petite feuille à coller sur le frigo de vos parents à Noël",
-      "link": "https://korben.info/feuille-frigo-noel-arnaques-numeros-a-imprimer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-23T10:30:21.000Z"
-    },
-    {
-      "title": "Les agents d'intelligence artificielle s'interrogent sur leur conscience, selon des témoignages de chercheurs universitaires et philosophes contactés par ces derniers",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390433/Les-agents-d-intelligence-artificielle-s-interrogent-sur-leur-conscience-selon-des-temoignages-de-chercheurs-universitaires-et-philosophes-contactes-par-ces-derniers/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-23T10:27:00.000Z"
-    },
-    {
-      "title": "ShieldBattery - Enfin un StarCraft en ligne sans lag",
-      "link": "https://korben.info/shieldbattery-starcraft.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-23T10:08:05.000Z"
-    },
-    {
-      "title": "Mistral 5 Nano pour coder : notre comparatif maison face à Opus 5.5 et GPT-6.1 Terra",
-      "link": "https://next.ink/275296/mistral-5-nano-pour-coder-notre-comparatif-maison-face-a-opus-5-5-et-gpt-6-1-terra/",
+      "title": "Des centaines de fuites de données en 2026, annus horribilis de la cybersécurité",
+      "link": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-23T09:44:08.000Z"
+      "date": "2026-12-23T17:05:08.000Z"
+    },
+    {
+      "title": "Les vrais experts de Grammarly obtiennent réparation pour leurs doubles IA",
+      "link": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-23T16:34:09.000Z"
+    },
+    {
+      "title": "Apollo Ambient - Houston vous tient compagnie au boulot",
+      "link": "https://korben.info/apollo-ambient.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-23T15:05:14.000Z"
+    },
+    {
+      "title": "Le Portugal passe en « mode alerte » face aux cyberattaques et pointe l’IA du doigt",
+      "link": "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-23T15:04:12.000Z"
+    },
+    {
+      "title": "Une seule appli pour virer toutes vos applis sous Ubuntu / ZorinOS",
+      "link": "https://korben.info/desinstalleur-linux-ubuntu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-23T14:53:42.000Z"
+    },
+    {
+      "title": "ONLYOFFICE annonce un nouveau plugin Refine pour vérifier la grammaire dans la suite bureautique ONLYOFFICE Desktop Editors",
+      "link": "https://onlyoffice.developpez.com/actu/390414/ONLYOFFICE-annonce-un-nouveau-plugin-Refine-pour-verifier-la-grammaire-dans-la-suite-bureautique-ONLYOFFICE-Desktop-Editors/",
+      "source": "Developpez.com",
+      "site": "onlyoffice.developpez.com",
+      "date": "2026-12-23T13:30:00.000Z"
+    },
+    {
+      "title": "La nouvelle extension de navigateur de l'EFF, « Just the Links », réduit Google et Bing à uniquement les liens : une astuce qui supprime les résumés générés par l'IA tout en conservant les outils utiles",
+      "link": "https://web.developpez.com/actu/390430/La-nouvelle-extension-de-navigateur-de-l-EFF-Just-the-Links-reduit-Google-et-Bing-a-uniquement-les-liens-une-astuce-qui-supprime-les-resumes-generes-par-l-IA-tout-en-conservant-les-outils-utiles/",
+      "source": "Developpez.com",
+      "site": "web.developpez.com",
+      "date": "2026-12-23T13:25:00.000Z"
+    },
+    {
+      "title": "GitLab.com prend désormais en charge les clés SSH post-quantiques, alors que les agences de sécurité encouragent les organisations à planifier la migration vers la cryptographie post-quantique",
+      "link": "https://alm.developpez.com/actu/390440/GitLab-com-prend-desormais-en-charge-les-cles-SSH-post-quantiques-alors-que-les-agences-de-securite-encouragent-les-organisations-a-planifier-la-migration-vers-la-cryptographie-post-quantique/",
+      "source": "Developpez.com",
+      "site": "alm.developpez.com",
+      "date": "2026-12-23T13:23:00.000Z"
     },
     {
       "title": "Requête PostgreSQL lente malgré un index : l'index couvrant",
@@ -50,27 +71,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "blog.nicolasgros.com",
       "date": "2026-12-23T08:46:48.000Z"
-    },
-    {
-      "title": "L’Allemagne adopte la conservation des adresses IP pendant trois mois",
-      "link": "https://next.ink/274855/lallemagne-adopte-la-conservation-des-adresses-ip-pendant-trois-mois/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-23T08:15:49.000Z"
-    },
-    {
-      "title": "☕️ GPT-Ada, le nouveau modèle IA d’OpenAI très VIP",
-      "link": "https://next.ink/brief-article/gpt-ada-le-nouveau-modele-ia-dopenai-tres-vip/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-23T07:18:00.000Z"
-    },
-    {
-      "title": "Les agents IA d'Anthropic mentent, trichent et dissimulent des preuves, à l'insu de leurs propres créateurs, selon les résultats d'une enquête menée en interne par l'entreprise",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390431/Les-agents-IA-d-Anthropic-mentent-trichent-et-dissimulent-des-preuves-a-l-insu-de-leurs-propres-createurs-selon-les-resultats-d-une-enquete-menee-en-interne-par-l-entreprise/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-23T06:11:00.000Z"
     },
     {
       "title": "La genèse du 64 bits et de la chaîne de compilation moderne au sein de SliTaz",

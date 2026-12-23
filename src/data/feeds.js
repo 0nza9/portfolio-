@@ -1,7 +1,14 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-22T19:23:07.012Z",
+  "updated": "2026-12-23T00:30:56.815Z",
   "items": [
+    {
+      "title": "La société chinoise Moonshot AI menace les géants américains de l'IA en dévoilant un nouveau modèle d'IA, Kimi K3.2 Flash, qui allie rapidité et coût réduit",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390422/La-societe-chinoise-Moonshot-AI-menace-les-geants-americains-de-l-IA-en-devoilant-un-nouveau-modele-d-IA-Kimi-K3-2-Flash-qui-allie-rapidite-et-cout-reduit/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-22T19:44:00.000Z"
+    },
     {
       "title": "« Si une communauté dit non, la réponse est non » : les démocrates veulent donner aux habitants le pouvoir d'autoriser ou de refuser l'implantation de centres de données d'IA dans leur localité",
       "link": "https://cloud-computing.developpez.com/actu/390420/-Si-une-communaute-dit-non-la-reponse-est-non-les-democrates-veulent-donner-aux-habitants-le-pouvoir-d-autoriser-ou-de-refuser-l-implantation-de-centres-de-donnees-d-IA-dans-leur-localite/",
@@ -15,13 +22,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Developpez.com",
       "site": "onlyoffice.developpez.com",
       "date": "2026-12-22T17:49:00.000Z"
-    },
-    {
-      "title": "Le modèle multimodal de Meta, Muse Glimmer 1.5, rivalise avec Qwen et exécute des agents de programmation IA hors ligne sur PC Windows et MacBook Pro avec un simple GPU grand public",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390411/Le-modele-multimodal-de-Meta-Muse-Glimmer-1-5-rivalise-avec-Qwen-et-execute-des-agents-de-programmation-IA-hors-ligne-sur-PC-Windows-et-MacBook-Pro-avec-un-simple-GPU-grand-public/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-22T17:15:00.000Z"
     },
     {
       "title": "☕️ AlphaTango, le portail officiel des utilisateurs de drones, est victime d’une cyberattaque",

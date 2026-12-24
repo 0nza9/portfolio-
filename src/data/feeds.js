@@ -1,13 +1,69 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-24T11:33:08.761Z",
+  "updated": "2026-12-24T18:48:35.240Z",
   "items": [
     {
-      "title": "Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs",
-      "link": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/",
+      "title": "Next vous souhaite un joyeux réveillon de Noël !",
+      "link": "https://next.ink/275626/next-vous-souhaite-un-joyeux-reveillon-de-noel/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-24T11:26:10.000Z"
+      "date": "2026-12-24T16:17:00.000Z"
+    },
+    {
+      "title": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du cash",
+      "link": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-24T15:06:29.000Z"
+    },
+    {
+      "title": "Mistral AI lance Mistral Discovery, une équipe de recherche dont l'objectif est d'utiliser l'IA pour faire progresser la recherche scientifique, notamment des simulations en physique quantique",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390507/Mistral-AI-lance-Mistral-Discovery-une-equipe-de-recherche-dont-l-objectif-est-d-utiliser-l-IA-pour-faire-progresser-la-recherche-scientifique-notamment-des-simulations-en-physique-quantique/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-24T14:21:00.000Z"
+    },
+    {
+      "title": "La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1",
+      "link": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-24T14:15:16.000Z"
+    },
+    {
+      "title": "Mitoyen, un logiciel libre pour les syndics bénévoles de petites copropriétés",
+      "link": "https://linuxfr.org/news/mitoyen-un-logiciel-libre-pour-les-syndics-benevoles-de-petites-coproprietes",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-24T13:43:40.000Z"
+    },
+    {
+      "title": "Sortie de Tryton 8.2",
+      "link": "https://linuxfr.org/news/sortie-de-tryton-8-2",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-24T13:31:11.000Z"
+    },
+    {
+      "title": "Le fournisseur d'infrastructures Internet Cloudflare a enregistré une hausse de 3 000 % des appels liés à des cyberattaques en décembre 2026, alors que le piratage assisté par IA prend le dessus",
+      "link": "https://securite.developpez.com/actu/390487/Le-fournisseur-d-infrastructures-Internet-Cloudflare-a-enregistre-une-hausse-de-3-000-pourcent-des-appels-lies-a-des-cyberattaques-en-decembre-2026-alors-que-le-piratage-assiste-par-IA-prend-le-dessus/",
+      "source": "Developpez.com",
+      "site": "securite.developpez.com",
+      "date": "2026-12-24T13:15:00.000Z"
+    },
+    {
+      "title": "OpenAI présente GPT-Ada, un nouveau modèle puissant du programme restreint Voyager, offrant un accès anticipé à des modèles de pointe à des entreprises et organismes de recherche sélectionnés",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390483/OpenAI-presente-GPT-Ada-un-nouveau-modele-puissant-du-programme-restreint-Voyager-offrant-un-acces-anticipe-a-des-modeles-de-pointe-a-des-entreprises-et-organismes-de-recherche-selectionnes/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-24T13:14:00.000Z"
+    },
+    {
+      "title": "BiblioGenius : cataloguez et faites circuler vos livres librement",
+      "link": "https://linuxfr.org/news/bibliogenius-cataloguez-et-faites-circuler-vos-livres-librement",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-24T12:13:48.000Z"
     },
     {
       "title": "Human Coders News #792 · 10 news partagées par la communauté",
@@ -15,27 +71,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "news.humancoders.com",
       "date": "2026-12-24T11:00:49.000Z"
-    },
-    {
-      "title": "Au cœur de l'April - « Libre à vous ! » du 15 décembre 2026 - Podcasts et références",
-      "link": "https://linuxfr.org/news/au-coeur-de-l-april-libre-a-vous-du-15-decembre-2026-podcasts-et-references",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-24T09:55:11.000Z"
-    },
-    {
-      "title": "IA générative : la quantification des LLM expliquée simplement, avec Qwen4-35B-A3B",
-      "link": "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-24T09:26:05.000Z"
-    },
-    {
-      "title": "Sam Altman aménage une immense propriété d'environ 30 millions de dollars incluant un possible bunker apocalyptique, ce qui soulève des questions inquiétantes sur les risques liés à l'IA",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390484/Sam-Altman-amenage-une-immense-propriete-d-environ-30-millions-de-dollars-incluant-un-possible-bunker-apocalyptique-ce-qui-souleve-des-questions-inquietantes-sur-les-risques-lies-a-l-IA/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-24T08:55:00.000Z"
     },
     {
       "title": "Kassis 1.2 - Nouveau look et des modèles locaux plus légers",
@@ -50,41 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Korben",
       "site": "korben.info",
       "date": "2026-12-24T08:35:12.000Z"
-    },
-    {
-      "title": "Un Mac Classic passe deux ans sur un toit au Canada et il fonctionne toujours",
-      "link": "https://next.ink/275476/un-mac-classic-passe-deux-ans-sur-un-toit-au-canada-et-il-fonctionne-toujours/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-24T07:42:00.000Z"
-    },
-    {
-      "title": "Sans aucune intervention humaine, Alpha School promet de dynamiser l'éducation des enfants grâce à l'IA. Mais certains observateurs expriment des craintes de voir les apprenants plongés dans un cercle vicieux",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390481/Sans-aucune-intervention-humaine-Alpha-School-promet-de-dynamiser-l-education-des-enfants-grace-a-l-IA-Mais-certains-observateurs-expriment-des-craintes-de-voir-les-apprenants-plonges-dans-un-cercle-vicieux/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-24T07:06:00.000Z"
-    },
-    {
-      "title": "Les tarifs abordables de DeepSeek poussent Anthropic à intensifier son lobbying pour une réglementation stricte des modèles d'IA à poids ouverts, afin de consolider sa position et protéger ses revenus",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390476/Les-tarifs-abordables-de-DeepSeek-poussent-Anthropic-a-intensifier-son-lobbying-pour-une-reglementation-stricte-des-modeles-d-IA-a-poids-ouverts-afin-de-consolider-sa-position-et-proteger-ses-revenus/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-24T01:41:00.000Z"
-    },
-    {
-      "title": "Télé Noël - Entourez vos films au stylo comme avant l'an 2000",
-      "link": "https://korben.info/telenoel-magazine-tele-noel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-23T22:43:58.000Z"
-    },
-    {
-      "title": "SliTaz 5.1 : le retour d'une version stable, bureau complet en moins de 100 Mo",
-      "link": "https://linuxfr.org/news/slitaz-5-1-le-retour-d-une-version-stable-bureau-complet-en-moins-de-100-mo",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-23T19:20:05.000Z"
     }
   ]
 };

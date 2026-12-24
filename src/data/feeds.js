@@ -1,7 +1,77 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-24T00:25:48.533Z",
+  "updated": "2026-12-24T11:33:08.761Z",
   "items": [
+    {
+      "title": "Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs",
+      "link": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-24T11:26:10.000Z"
+    },
+    {
+      "title": "Human Coders News #792 · 10 news partagées par la communauté",
+      "link": "https://news.humancoders.com/newsletter/792",
+      "source": "Journal du hacker",
+      "site": "news.humancoders.com",
+      "date": "2026-12-24T11:00:49.000Z"
+    },
+    {
+      "title": "Au cœur de l'April - « Libre à vous ! » du 15 décembre 2026 - Podcasts et références",
+      "link": "https://linuxfr.org/news/au-coeur-de-l-april-libre-a-vous-du-15-decembre-2026-podcasts-et-references",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-24T09:55:11.000Z"
+    },
+    {
+      "title": "IA générative : la quantification des LLM expliquée simplement, avec Qwen4-35B-A3B",
+      "link": "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-24T09:26:05.000Z"
+    },
+    {
+      "title": "Sam Altman aménage une immense propriété d'environ 30 millions de dollars incluant un possible bunker apocalyptique, ce qui soulève des questions inquiétantes sur les risques liés à l'IA",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390484/Sam-Altman-amenage-une-immense-propriete-d-environ-30-millions-de-dollars-incluant-un-possible-bunker-apocalyptique-ce-qui-souleve-des-questions-inquietantes-sur-les-risques-lies-a-l-IA/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-24T08:55:00.000Z"
+    },
+    {
+      "title": "Kassis 1.2 - Nouveau look et des modèles locaux plus légers",
+      "link": "https://korben.info/kassis-1-2-dictee-vocale-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-24T08:50:30.000Z"
+    },
+    {
+      "title": "Tables - Un mini-tableur inspiré d'Apple Notes",
+      "link": "https://korben.info/tables-tableur-natif-macos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-24T08:35:12.000Z"
+    },
+    {
+      "title": "Un Mac Classic passe deux ans sur un toit au Canada et il fonctionne toujours",
+      "link": "https://next.ink/275476/un-mac-classic-passe-deux-ans-sur-un-toit-au-canada-et-il-fonctionne-toujours/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-24T07:42:00.000Z"
+    },
+    {
+      "title": "Sans aucune intervention humaine, Alpha School promet de dynamiser l'éducation des enfants grâce à l'IA. Mais certains observateurs expriment des craintes de voir les apprenants plongés dans un cercle vicieux",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390481/Sans-aucune-intervention-humaine-Alpha-School-promet-de-dynamiser-l-education-des-enfants-grace-a-l-IA-Mais-certains-observateurs-expriment-des-craintes-de-voir-les-apprenants-plonges-dans-un-cercle-vicieux/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-24T07:06:00.000Z"
+    },
+    {
+      "title": "Les tarifs abordables de DeepSeek poussent Anthropic à intensifier son lobbying pour une réglementation stricte des modèles d'IA à poids ouverts, afin de consolider sa position et protéger ses revenus",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390476/Les-tarifs-abordables-de-DeepSeek-poussent-Anthropic-a-intensifier-son-lobbying-pour-une-reglementation-stricte-des-modeles-d-IA-a-poids-ouverts-afin-de-consolider-sa-position-et-proteger-ses-revenus/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-24T01:41:00.000Z"
+    },
     {
       "title": "Télé Noël - Entourez vos films au stylo comme avant l'an 2000",
       "link": "https://korben.info/telenoel-magazine-tele-noel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -10,81 +80,11 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-23T22:43:58.000Z"
     },
     {
-      "title": "Une faille vieille de 8 ans dans le noyau Linux permet aux pirates d'obtenir un accès root. La vulnérabilité d'élévation locale de privilèges remonte à 2018 et affecte la plupart des distributions majeures",
-      "link": "https://linux.developpez.com/actu/390464/Une-faille-vieille-de-8-ans-dans-le-noyau-Linux-permet-aux-pirates-d-obtenir-un-acces-root-La-vulnerabilite-d-elevation-locale-de-privileges-remonte-a-2018-et-affecte-la-plupart-des-distributions-majeures/",
-      "source": "Developpez.com",
-      "site": "linux.developpez.com",
-      "date": "2026-12-23T20:36:00.000Z"
-    },
-    {
-      "title": "Une enquête a utilisé l'IA pour identifier des portefeuilles de cryptomonnaies suspects ayant transféré des centaines de millions à Trump et à ses fils, révélant de potentiels conflits d'intérêts majeurs",
-      "link": "https://crypto.developpez.com/actu/390463/Une-enquete-a-utilise-l-IA-pour-identifier-des-portefeuilles-de-cryptomonnaies-suspects-ayant-transfere-des-centaines-de-millions-a-Trump-et-a-ses-fils-revelant-de-potentiels-conflits-d-interets-majeurs/",
-      "source": "Developpez.com",
-      "site": "crypto.developpez.com",
-      "date": "2026-12-23T20:34:00.000Z"
-    },
-    {
       "title": "SliTaz 5.1 : le retour d'une version stable, bureau complet en moins de 100 Mo",
       "link": "https://linuxfr.org/news/slitaz-5-1-le-retour-d-une-version-stable-bureau-complet-en-moins-de-100-mo",
       "source": "LinuxFr.org",
       "site": "linuxfr.org",
       "date": "2026-12-23T19:20:05.000Z"
-    },
-    {
-      "title": "Un employé de Tailscale bricole un client pour Windows 98",
-      "link": "https://korben.info/tailscale-windows-98-hack-week.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-23T18:38:38.000Z"
-    },
-    {
-      "title": "Des centaines de fuites de données en 2026, annus horribilis de la cybersécurité",
-      "link": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-23T17:05:08.000Z"
-    },
-    {
-      "title": "Les vrais experts de Grammarly obtiennent réparation pour leurs doubles IA",
-      "link": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-23T16:34:09.000Z"
-    },
-    {
-      "title": "Apollo Ambient - Houston vous tient compagnie au boulot",
-      "link": "https://korben.info/apollo-ambient.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-23T15:05:14.000Z"
-    },
-    {
-      "title": "Le Portugal passe en « mode alerte » face aux cyberattaques et pointe l’IA du doigt",
-      "link": "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-23T15:04:12.000Z"
-    },
-    {
-      "title": "ONLYOFFICE annonce un nouveau plugin Refine pour vérifier la grammaire dans la suite bureautique ONLYOFFICE Desktop Editors",
-      "link": "https://onlyoffice.developpez.com/actu/390414/ONLYOFFICE-annonce-un-nouveau-plugin-Refine-pour-verifier-la-grammaire-dans-la-suite-bureautique-ONLYOFFICE-Desktop-Editors/",
-      "source": "Developpez.com",
-      "site": "onlyoffice.developpez.com",
-      "date": "2026-12-23T13:30:00.000Z"
-    },
-    {
-      "title": "Requête PostgreSQL lente malgré un index : l'index couvrant",
-      "link": "https://blog.nicolasgros.com/requete-postgresql-lente-index-couvrant",
-      "source": "Journal du hacker",
-      "site": "blog.nicolasgros.com",
-      "date": "2026-12-23T08:46:48.000Z"
-    },
-    {
-      "title": "La genèse du 64 bits et de la chaîne de compilation moderne au sein de SliTaz",
-      "link": "https://linuxfr.org/news/la-genese-du-64-bits-et-de-la-chaine-de-compilation-moderne-au-sein-de-slitaz",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-22T11:20:17.000Z"
     }
   ]
 };

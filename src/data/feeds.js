@@ -1,6 +1,6 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-24T18:48:35.240Z",
+  "updated": "2026-12-25T00:17:36.788Z",
   "items": [
     {
       "title": "Next vous souhaite un joyeux réveillon de Noël !",
@@ -15,6 +15,13 @@ window.TECH_TALK_FEEDS = {
       "source": "Next",
       "site": "next.ink",
       "date": "2026-12-24T15:06:29.000Z"
+    },
+    {
+      "title": "Ma stack Plex fonctionne. J’ai donc testé Silo Media Server.",
+      "link": "https://badraxas.com/test-silo-media-server/",
+      "source": "Journal du hacker",
+      "site": "badraxas.com",
+      "date": "2026-12-24T15:02:15.000Z"
     },
     {
       "title": "Mistral AI lance Mistral Discovery, une équipe de recherche dont l'objectif est d'utiliser l'IA pour faire progresser la recherche scientifique, notamment des simulations en physique quantique",
@@ -78,13 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Korben",
       "site": "korben.info",
       "date": "2026-12-24T08:50:30.000Z"
-    },
-    {
-      "title": "Tables - Un mini-tableur inspiré d'Apple Notes",
-      "link": "https://korben.info/tables-tableur-natif-macos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-24T08:35:12.000Z"
     }
   ]
 };

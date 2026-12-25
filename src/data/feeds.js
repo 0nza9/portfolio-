@@ -1,27 +1,34 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-25T11:35:04.008Z",
+  "updated": "2026-12-25T18:44:51.449Z",
   "items": [
     {
-      "title": "Sam Altman d'OpenAI met en garde contre le fait que les développements en matière d'intelligence artificielle ont atteint un tournant critique et appelle à un renforcement en matière de régulation",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390515/Sam-Altman-d-OpenAI-met-en-garde-contre-le-fait-que-les-developpements-en-matiere-d-intelligence-artificielle-ont-atteint-un-tournant-critique-et-appelle-a-un-renforcement-en-matiere-de-regulation/",
+      "title": "Un être humain a-t-il seulement jeté un il à votre curriculum vitae ? Les syndicats et les étudiants réclament une réglementation sur le tri par IA des candidatures",
+      "link": "https://droit.developpez.com/actu/390528/Un-etre-humain-a-t-il-seulement-jete-un-oeil-a-votre-curriculum-vitae-Les-syndicats-et-les-etudiants-reclament-une-reglementation-sur-le-tri-par-IA-des-candidatures/",
       "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-25T10:25:00.000Z"
+      "site": "droit.developpez.com",
+      "date": "2026-12-25T18:11:00.000Z"
     },
     {
-      "title": "« L'IA est aux jeux vidéo ce qu'Ozempic est aux stars d'Hollywood. Tous les studios s'en servent en coulisses, mais le nient en public », selon Cliff Bleszinski, le créateur de Gears of War",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390512/-L-IA-est-aux-jeux-video-ce-qu-Ozempic-est-aux-stars-d-Hollywood-Tous-les-studios-s-en-servent-en-coulisses-mais-le-nient-en-public-selon-Cliff-Bleszinski-le-createur-de-Gears-of-War/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-25T07:31:00.000Z"
+      "title": "Fuites de données de décembre 2026 : les causes de la vague",
+      "link": "https://ostraca.fr/blog/fuites-de-donnees-decembre-2026-causes/",
+      "source": "Journal du hacker",
+      "site": "ostraca.fr",
+      "date": "2026-12-25T18:08:50.000Z"
     },
     {
-      "title": "Microsoft annonce l'ensemble d'utilitaires système PowerToys 0.103, apportant une amélioration de la fiabilité, un menu de la barre d'état de la palette de commandes et la fonction « Coller au format JPG »",
-      "link": "https://windows.developpez.com/actu/390509/Microsoft-annonce-l-ensemble-d-utilitaires-systeme-PowerToys-0-103-apportant-une-amelioration-de-la-fiabilite-un-menu-de-la-barre-d-etat-de-la-palette-de-commandes-et-la-fonction-Coller-au-format-JPG/",
+      "title": "Jensen Huang affirme que Nvidia va désormais devenir une entreprise pionnière dans le domaine des modèles d'IA et mise sur une approche ouverte, Nvidia renforce aussi sa gouvernance interne",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390525/Jensen-Huang-affirme-que-Nvidia-va-desormais-devenir-une-entreprise-pionniere-dans-le-domaine-des-modeles-d-IA-et-mise-sur-une-approche-ouverte-Nvidia-renforce-aussi-sa-gouvernance-interne/",
       "source": "Developpez.com",
-      "site": "windows.developpez.com",
-      "date": "2026-12-25T01:40:00.000Z"
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-25T15:36:00.000Z"
+    },
+    {
+      "title": "Boris Cherny, créateur de Claude Code, affirme que nous entrons dans la « singularité logicielle », un stade où « il devient plus rapide de développer un logiciel que de le planifier »",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390514/Boris-Cherny-createur-de-Claude-Code-affirme-que-nous-entrons-dans-la-singularite-logicielle-un-stade-ou-il-devient-plus-rapide-de-developper-un-logiciel-que-de-le-planifier/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-25T13:16:00.000Z"
     },
     {
       "title": "Next vous souhaite un joyeux réveillon de Noël !",
@@ -78,13 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "news.humancoders.com",
       "date": "2026-12-24T11:00:49.000Z"
-    },
-    {
-      "title": "Actualité Cybersécurité de la semaine du 21/12/2026",
-      "link": "https://newsletter.erreur403.fr/p/erreur-403-107-le-portail-alphatango-des-utilisateurs-de-drones-et-connecteurs-bancaires-de-cegid-at",
-      "source": "Journal du hacker",
-      "site": "newsletter.erreur403.fr",
-      "date": "2026-12-24T10:20:05.000Z"
     }
   ]
 };

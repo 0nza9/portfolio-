@@ -1,7 +1,28 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-25T00:17:36.788Z",
+  "updated": "2026-12-25T11:35:04.008Z",
   "items": [
+    {
+      "title": "Sam Altman d'OpenAI met en garde contre le fait que les développements en matière d'intelligence artificielle ont atteint un tournant critique et appelle à un renforcement en matière de régulation",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390515/Sam-Altman-d-OpenAI-met-en-garde-contre-le-fait-que-les-developpements-en-matiere-d-intelligence-artificielle-ont-atteint-un-tournant-critique-et-appelle-a-un-renforcement-en-matiere-de-regulation/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-25T10:25:00.000Z"
+    },
+    {
+      "title": "« L'IA est aux jeux vidéo ce qu'Ozempic est aux stars d'Hollywood. Tous les studios s'en servent en coulisses, mais le nient en public », selon Cliff Bleszinski, le créateur de Gears of War",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390512/-L-IA-est-aux-jeux-video-ce-qu-Ozempic-est-aux-stars-d-Hollywood-Tous-les-studios-s-en-servent-en-coulisses-mais-le-nient-en-public-selon-Cliff-Bleszinski-le-createur-de-Gears-of-War/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-25T07:31:00.000Z"
+    },
+    {
+      "title": "Microsoft annonce l'ensemble d'utilitaires système PowerToys 0.103, apportant une amélioration de la fiabilité, un menu de la barre d'état de la palette de commandes et la fonction « Coller au format JPG »",
+      "link": "https://windows.developpez.com/actu/390509/Microsoft-annonce-l-ensemble-d-utilitaires-systeme-PowerToys-0-103-apportant-une-amelioration-de-la-fiabilite-un-menu-de-la-barre-d-etat-de-la-palette-de-commandes-et-la-fonction-Coller-au-format-JPG/",
+      "source": "Developpez.com",
+      "site": "windows.developpez.com",
+      "date": "2026-12-25T01:40:00.000Z"
+    },
     {
       "title": "Next vous souhaite un joyeux réveillon de Noël !",
       "link": "https://next.ink/275626/next-vous-souhaite-un-joyeux-reveillon-de-noel/",
@@ -22,13 +43,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "badraxas.com",
       "date": "2026-12-24T15:02:15.000Z"
-    },
-    {
-      "title": "Mistral AI lance Mistral Discovery, une équipe de recherche dont l'objectif est d'utiliser l'IA pour faire progresser la recherche scientifique, notamment des simulations en physique quantique",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390507/Mistral-AI-lance-Mistral-Discovery-une-equipe-de-recherche-dont-l-objectif-est-d-utiliser-l-IA-pour-faire-progresser-la-recherche-scientifique-notamment-des-simulations-en-physique-quantique/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-24T14:21:00.000Z"
     },
     {
       "title": "La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1",
@@ -52,20 +66,6 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-24T13:31:11.000Z"
     },
     {
-      "title": "Le fournisseur d'infrastructures Internet Cloudflare a enregistré une hausse de 3 000 % des appels liés à des cyberattaques en décembre 2026, alors que le piratage assisté par IA prend le dessus",
-      "link": "https://securite.developpez.com/actu/390487/Le-fournisseur-d-infrastructures-Internet-Cloudflare-a-enregistre-une-hausse-de-3-000-pourcent-des-appels-lies-a-des-cyberattaques-en-decembre-2026-alors-que-le-piratage-assiste-par-IA-prend-le-dessus/",
-      "source": "Developpez.com",
-      "site": "securite.developpez.com",
-      "date": "2026-12-24T13:15:00.000Z"
-    },
-    {
-      "title": "OpenAI présente GPT-Ada, un nouveau modèle puissant du programme restreint Voyager, offrant un accès anticipé à des modèles de pointe à des entreprises et organismes de recherche sélectionnés",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390483/OpenAI-presente-GPT-Ada-un-nouveau-modele-puissant-du-programme-restreint-Voyager-offrant-un-acces-anticipe-a-des-modeles-de-pointe-a-des-entreprises-et-organismes-de-recherche-selectionnes/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-24T13:14:00.000Z"
-    },
-    {
       "title": "BiblioGenius : cataloguez et faites circuler vos livres librement",
       "link": "https://linuxfr.org/news/bibliogenius-cataloguez-et-faites-circuler-vos-livres-librement",
       "source": "LinuxFr.org",
@@ -80,11 +80,11 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-24T11:00:49.000Z"
     },
     {
-      "title": "Kassis 1.2 - Nouveau look et des modèles locaux plus légers",
-      "link": "https://korben.info/kassis-1-2-dictee-vocale-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-24T08:50:30.000Z"
+      "title": "Actualité Cybersécurité de la semaine du 21/12/2026",
+      "link": "https://newsletter.erreur403.fr/p/erreur-403-107-le-portail-alphatango-des-utilisateurs-de-drones-et-connecteurs-bancaires-de-cegid-at",
+      "source": "Journal du hacker",
+      "site": "newsletter.erreur403.fr",
+      "date": "2026-12-24T10:20:05.000Z"
     }
   ]
 };

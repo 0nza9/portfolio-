@@ -1,7 +1,21 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-26T14:55:52.719Z",
+  "updated": "2026-12-26T20:09:50.611Z",
   "items": [
+    {
+      "title": "Fermion Research lance Neutrino-2, un modèle de raisonnement de 26,4 milliards de paramètres réduit à 4,8 Go, soit 11 fois plus petit que ses poids en 16 bits",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390527/Fermion-Research-lance-Neutrino-2-un-modele-de-raisonnement-de-26-4-milliards-de-parametres-reduit-a-4-8-Go-soit-11-fois-plus-petit-que-ses-poids-en-16-bits/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-26T16:40:00.000Z"
+    },
+    {
+      "title": "Un tribunal néerlandais a ordonné l'interdiction immédiate de la vente des lunettes Meta aux Pays-Bas, invoquant des préoccupations liées à la vie privée",
+      "link": "https://droit.developpez.com/actu/390530/Un-tribunal-neerlandais-a-ordonne-l-interdiction-immediate-de-la-vente-des-lunettes-Meta-aux-Pays-Bas-invoquant-des-preoccupations-liees-a-la-vie-privee/",
+      "source": "Developpez.com",
+      "site": "droit.developpez.com",
+      "date": "2026-12-26T16:39:00.000Z"
+    },
     {
       "title": "ChatGPT et Codex refusent de composer de la musique sous forme de code Python, de fichiers MIDI ou de partition depuis l'ajout de l'outil « Sound », suscitant la colère des développeurs et des créateurs",
       "link": "https://intelligence-artificielle.developpez.com/actu/390536/ChatGPT-et-Codex-refusent-de-composer-de-la-musique-sous-forme-de-code-Python-de-fichiers-MIDI-ou-de-partition-depuis-l-ajout-de-l-outil-Sound-suscitant-la-colere-des-developpeurs-et-des-createurs/",
@@ -38,25 +52,11 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-26T07:43:25.000Z"
     },
     {
-      "title": "Microsoft va intégrer un pilote NVMe natif à Windows 11, ce qui améliorera nettement les performances des SSD et réduira l'utilisation du processeur, l'entreprise daigne enfin répondre à un vrai besoin",
-      "link": "https://windows.developpez.com/actu/390531/Microsoft-va-integrer-un-pilote-NVMe-natif-a-Windows-11-ce-qui-ameliorera-nettement-les-performances-des-SSD-et-reduira-l-utilisation-du-processeur-l-entreprise-daigne-enfin-repondre-a-un-vrai-besoin/",
-      "source": "Developpez.com",
-      "site": "windows.developpez.com",
-      "date": "2026-12-25T23:13:00.000Z"
-    },
-    {
       "title": "Veille 88 - 35 actus qu'il ne fallait pas rater cette semaine",
       "link": "https://www.camilleroux.com/keytremor-macbook-claude-opus-5-6-veille-88/",
       "source": "Journal du hacker",
       "site": "camilleroux.com",
       "date": "2026-12-25T19:17:40.000Z"
-    },
-    {
-      "title": "Un être humain a-t-il seulement jeté un il à votre curriculum vitae ? Les syndicats et les étudiants réclament une réglementation sur le tri par IA des candidatures",
-      "link": "https://droit.developpez.com/actu/390528/Un-etre-humain-a-t-il-seulement-jete-un-oeil-a-votre-curriculum-vitae-Les-syndicats-et-les-etudiants-reclament-une-reglementation-sur-le-tri-par-IA-des-candidatures/",
-      "source": "Developpez.com",
-      "site": "droit.developpez.com",
-      "date": "2026-12-25T18:11:00.000Z"
     },
     {
       "title": "Fuites de données de décembre 2026 : les causes de la vague",

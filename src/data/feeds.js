@@ -1,7 +1,42 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-26T00:05:08.554Z",
+  "updated": "2026-12-26T14:55:52.719Z",
   "items": [
+    {
+      "title": "ChatGPT et Codex refusent de composer de la musique sous forme de code Python, de fichiers MIDI ou de partition depuis l'ajout de l'outil « Sound », suscitant la colère des développeurs et des créateurs",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390536/ChatGPT-et-Codex-refusent-de-composer-de-la-musique-sous-forme-de-code-Python-de-fichiers-MIDI-ou-de-partition-depuis-l-ajout-de-l-outil-Sound-suscitant-la-colere-des-developpeurs-et-des-createurs/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-26T14:22:00.000Z"
+    },
+    {
+      "title": "Flock : Petit Best-of Vol.1",
+      "link": "https://next.ink/274046/flock-petit-best-of-vol-1/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-26T12:37:00.000Z"
+    },
+    {
+      "title": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
+      "link": "https://korben.info/ia-idees-fausses-cinq-minutes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-26T08:40:03.000Z"
+    },
+    {
+      "title": "Distrobox - Toutes les distros Linux dans votre terminal",
+      "link": "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-26T08:25:18.000Z"
+    },
+    {
+      "title": "Pour ne plus manquer les jeux gratuits d'Epic Games, Steam, GOG et itch.io",
+      "link": "https://korben.info/page-jeux-gratuits-epic-steam-gog.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-26T07:43:25.000Z"
+    },
     {
       "title": "Microsoft va intégrer un pilote NVMe natif à Windows 11, ce qui améliorera nettement les performances des SSD et réduira l'utilisation du processeur, l'entreprise daigne enfin répondre à un vrai besoin",
       "link": "https://windows.developpez.com/actu/390531/Microsoft-va-integrer-un-pilote-NVMe-natif-a-Windows-11-ce-qui-ameliorera-nettement-les-performances-des-SSD-et-reduira-l-utilisation-du-processeur-l-entreprise-daigne-enfin-repondre-a-un-vrai-besoin/",
@@ -31,13 +66,6 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-25T18:08:50.000Z"
     },
     {
-      "title": "Jensen Huang affirme que Nvidia va désormais devenir une entreprise pionnière dans le domaine des modèles d'IA et mise sur une approche ouverte, Nvidia renforce aussi sa gouvernance interne",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390525/Jensen-Huang-affirme-que-Nvidia-va-desormais-devenir-une-entreprise-pionniere-dans-le-domaine-des-modeles-d-IA-et-mise-sur-une-approche-ouverte-Nvidia-renforce-aussi-sa-gouvernance-interne/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-25T15:36:00.000Z"
-    },
-    {
       "title": "Next vous souhaite un joyeux réveillon de Noël !",
       "link": "https://next.ink/275626/next-vous-souhaite-un-joyeux-reveillon-de-noel/",
       "source": "Next",
@@ -57,34 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "badraxas.com",
       "date": "2026-12-24T15:02:15.000Z"
-    },
-    {
-      "title": "La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1",
-      "link": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-24T14:15:16.000Z"
-    },
-    {
-      "title": "Mitoyen, un logiciel libre pour les syndics bénévoles de petites copropriétés",
-      "link": "https://linuxfr.org/news/mitoyen-un-logiciel-libre-pour-les-syndics-benevoles-de-petites-coproprietes",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-24T13:43:40.000Z"
-    },
-    {
-      "title": "Sortie de Tryton 8.2",
-      "link": "https://linuxfr.org/news/sortie-de-tryton-8-2",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-24T13:31:11.000Z"
-    },
-    {
-      "title": "BiblioGenius : cataloguez et faites circuler vos livres librement",
-      "link": "https://linuxfr.org/news/bibliogenius-cataloguez-et-faites-circuler-vos-livres-librement",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-24T12:13:48.000Z"
     }
   ]
 };

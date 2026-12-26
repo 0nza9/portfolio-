@@ -1,7 +1,21 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-25T18:44:51.449Z",
+  "updated": "2026-12-26T00:05:08.554Z",
   "items": [
+    {
+      "title": "Microsoft va intégrer un pilote NVMe natif à Windows 11, ce qui améliorera nettement les performances des SSD et réduira l'utilisation du processeur, l'entreprise daigne enfin répondre à un vrai besoin",
+      "link": "https://windows.developpez.com/actu/390531/Microsoft-va-integrer-un-pilote-NVMe-natif-a-Windows-11-ce-qui-ameliorera-nettement-les-performances-des-SSD-et-reduira-l-utilisation-du-processeur-l-entreprise-daigne-enfin-repondre-a-un-vrai-besoin/",
+      "source": "Developpez.com",
+      "site": "windows.developpez.com",
+      "date": "2026-12-25T23:13:00.000Z"
+    },
+    {
+      "title": "Veille 88 - 35 actus qu'il ne fallait pas rater cette semaine",
+      "link": "https://www.camilleroux.com/keytremor-macbook-claude-opus-5-6-veille-88/",
+      "source": "Journal du hacker",
+      "site": "camilleroux.com",
+      "date": "2026-12-25T19:17:40.000Z"
+    },
     {
       "title": "Un être humain a-t-il seulement jeté un il à votre curriculum vitae ? Les syndicats et les étudiants réclament une réglementation sur le tri par IA des candidatures",
       "link": "https://droit.developpez.com/actu/390528/Un-etre-humain-a-t-il-seulement-jete-un-oeil-a-votre-curriculum-vitae-Les-syndicats-et-les-etudiants-reclament-une-reglementation-sur-le-tri-par-IA-des-candidatures/",
@@ -22,13 +36,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
       "date": "2026-12-25T15:36:00.000Z"
-    },
-    {
-      "title": "Boris Cherny, créateur de Claude Code, affirme que nous entrons dans la « singularité logicielle », un stade où « il devient plus rapide de développer un logiciel que de le planifier »",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390514/Boris-Cherny-createur-de-Claude-Code-affirme-que-nous-entrons-dans-la-singularite-logicielle-un-stade-ou-il-devient-plus-rapide-de-developper-un-logiciel-que-de-le-planifier/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-25T13:16:00.000Z"
     },
     {
       "title": "Next vous souhaite un joyeux réveillon de Noël !",
@@ -78,13 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "LinuxFr.org",
       "site": "linuxfr.org",
       "date": "2026-12-24T12:13:48.000Z"
-    },
-    {
-      "title": "Human Coders News #792 · 10 news partagées par la communauté",
-      "link": "https://news.humancoders.com/newsletter/792",
-      "source": "Journal du hacker",
-      "site": "news.humancoders.com",
-      "date": "2026-12-24T11:00:49.000Z"
     }
   ]
 };

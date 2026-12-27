@@ -1,27 +1,41 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-27T15:23:35.141Z",
+  "updated": "2026-12-27T20:41:48.635Z",
   "items": [
+    {
+      "title": "Caviar - Censurez vos PDF sans laisser le texte dessous",
+      "link": "https://korben.info/caviar-caviardage-pdf-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-27T16:34:26.000Z"
+    },
+    {
+      "title": "Side channel attack : comment une puce trahit ses secrets sans être piratée",
+      "link": "https://dunalis.fr/blog/side-channel-attack-canal-auxiliaire",
+      "source": "Journal du hacker",
+      "site": "dunalis.fr",
+      "date": "2026-12-27T16:34:03.000Z"
+    },
+    {
+      "title": "eMule Qt - Le Low ID n'est plus une fatalité",
+      "link": "https://korben.info/emule-qt-nat-traversal.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-27T16:04:15.000Z"
+    },
+    {
+      "title": "Agenda du Libre pour la semaine 53 de l'année 2026",
+      "link": "https://linuxfr.org/news/agenda-du-libre-pour-la-semaine-53-de-l-annee-2026",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-27T15:58:07.000Z"
+    },
     {
       "title": "Steamgrator - Dark Souls III PC tourne sur une Switch 2 débridée",
       "link": "https://korben.info/steamgrator-switch-2-steam.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
       "date": "2026-12-27T11:00:00.000Z"
-    },
-    {
-      "title": "GTA San Andreas sur New 3DS - La 3D se paie en fluidité",
-      "link": "https://korben.info/gta-san-andreas-new-3ds.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-27T09:01:00.000Z"
-    },
-    {
-      "title": "EZTV piraté - Si vous téléchargez un épisode en .zip, ne l'ouvrez surtout pas",
-      "link": "https://korben.info/eztv-pirate-malware-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-27T08:46:48.000Z"
     },
     {
       "title": "Fermion Research lance Neutrino-2, un modèle de raisonnement de 26,4 milliards de paramètres réduit à 4,8 Go, soit 11 fois plus petit que ses poids en 16 bits",
@@ -66,25 +80,11 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-25T19:17:40.000Z"
     },
     {
-      "title": "Fuites de données de décembre 2026 : les causes de la vague",
-      "link": "https://ostraca.fr/blog/fuites-de-donnees-decembre-2026-causes/",
-      "source": "Journal du hacker",
-      "site": "ostraca.fr",
-      "date": "2026-12-25T18:08:50.000Z"
-    },
-    {
       "title": "Next vous souhaite un joyeux réveillon de Noël !",
       "link": "https://next.ink/275626/next-vous-souhaite-un-joyeux-reveillon-de-noel/",
       "source": "Next",
       "site": "next.ink",
       "date": "2026-12-24T16:17:00.000Z"
-    },
-    {
-      "title": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du cash",
-      "link": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-24T15:06:29.000Z"
     }
   ]
 };

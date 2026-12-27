@@ -1,7 +1,14 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-26T20:09:50.611Z",
+  "updated": "2026-12-27T05:51:22.057Z",
   "items": [
+    {
+      "title": "Bienvenue sur le nouveau Korben.info !",
+      "link": "https://korben.info/bienvenue-nouveau-korben-info.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-27T01:09:00.000Z"
+    },
     {
       "title": "Fermion Research lance Neutrino-2, un modèle de raisonnement de 26,4 milliards de paramètres réduit à 4,8 Go, soit 11 fois plus petit que ses poids en 16 bits",
       "link": "https://intelligence-artificielle.developpez.com/actu/390527/Fermion-Research-lance-Neutrino-2-un-modele-de-raisonnement-de-26-4-milliards-de-parametres-reduit-a-4-8-Go-soit-11-fois-plus-petit-que-ses-poids-en-16-bits/",
@@ -31,6 +38,13 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-26T12:37:00.000Z"
     },
     {
+      "title": "Tutoriel Traefik pas à pas, de Docker Compose à Let's Encrypt",
+      "link": "https://www.rudeops.com/guides/traefik",
+      "source": "Journal du hacker",
+      "site": "rudeops.com",
+      "date": "2026-12-26T11:36:27.000Z"
+    },
+    {
       "title": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
       "link": "https://korben.info/ia-idees-fausses-cinq-minutes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
@@ -43,13 +57,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Korben",
       "site": "korben.info",
       "date": "2026-12-26T08:25:18.000Z"
-    },
-    {
-      "title": "Pour ne plus manquer les jeux gratuits d'Epic Games, Steam, GOG et itch.io",
-      "link": "https://korben.info/page-jeux-gratuits-epic-steam-gog.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-26T07:43:25.000Z"
     },
     {
       "title": "Veille 88 - 35 actus qu'il ne fallait pas rater cette semaine",
@@ -78,13 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Next",
       "site": "next.ink",
       "date": "2026-12-24T15:06:29.000Z"
-    },
-    {
-      "title": "Ma stack Plex fonctionne. J’ai donc testé Silo Media Server.",
-      "link": "https://badraxas.com/test-silo-media-server/",
-      "source": "Journal du hacker",
-      "site": "badraxas.com",
-      "date": "2026-12-24T15:02:15.000Z"
     }
   ]
 };

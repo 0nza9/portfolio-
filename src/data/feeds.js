@@ -1,13 +1,27 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-27T05:51:22.057Z",
+  "updated": "2026-12-27T15:23:35.141Z",
   "items": [
     {
-      "title": "Bienvenue sur le nouveau Korben.info !",
-      "link": "https://korben.info/bienvenue-nouveau-korben-info.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "Steamgrator - Dark Souls III PC tourne sur une Switch 2 débridée",
+      "link": "https://korben.info/steamgrator-switch-2-steam.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-27T01:09:00.000Z"
+      "date": "2026-12-27T11:00:00.000Z"
+    },
+    {
+      "title": "GTA San Andreas sur New 3DS - La 3D se paie en fluidité",
+      "link": "https://korben.info/gta-san-andreas-new-3ds.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-27T09:01:00.000Z"
+    },
+    {
+      "title": "EZTV piraté - Si vous téléchargez un épisode en .zip, ne l'ouvrez surtout pas",
+      "link": "https://korben.info/eztv-pirate-malware-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-27T08:46:48.000Z"
     },
     {
       "title": "Fermion Research lance Neutrino-2, un modèle de raisonnement de 26,4 milliards de paramètres réduit à 4,8 Go, soit 11 fois plus petit que ses poids en 16 bits",
@@ -43,20 +57,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "rudeops.com",
       "date": "2026-12-26T11:36:27.000Z"
-    },
-    {
-      "title": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
-      "link": "https://korben.info/ia-idees-fausses-cinq-minutes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-26T08:40:03.000Z"
-    },
-    {
-      "title": "Distrobox - Toutes les distros Linux dans votre terminal",
-      "link": "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-26T08:25:18.000Z"
     },
     {
       "title": "Veille 88 - 35 actus qu'il ne fallait pas rater cette semaine",

@@ -1,7 +1,14 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-28T19:07:21.439Z",
+  "updated": "2026-12-29T02:59:39.039Z",
   "items": [
+    {
+      "title": "☕️ Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
+      "link": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-28T20:28:14.000Z"
+    },
     {
       "title": "La politique de confidentialité de PlayStation précise désormais que Sony s'autorise à utiliser vos données personnelles pour entraîner des modèles d'IA et d'apprentissage automatique, sans option de refus",
       "link": "https://intelligence-artificielle.developpez.com/actu/390605/La-politique-de-confidentialite-de-PlayStation-precise-desormais-que-Sony-s-autorise-a-utiliser-vos-donnees-personnelles-pour-entrainer-des-modeles-d-IA-et-d-apprentissage-automatique-sans-option-de-refus/",
@@ -29,13 +36,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Developpez.com",
       "site": "windows.developpez.com",
       "date": "2026-12-28T15:08:00.000Z"
-    },
-    {
-      "title": "Chez Meta, une réponse de l’IA vaut mieux qu’une « chiée de liens »",
-      "link": "https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-28T14:23:39.000Z"
     },
     {
       "title": "Mario saute et c'est l'IA qui pilote",

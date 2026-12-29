@@ -1,55 +1,83 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-29T02:59:39.039Z",
+  "updated": "2026-12-29T12:38:22.832Z",
   "items": [
     {
-      "title": "☕️ Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
-      "link": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-28T20:28:14.000Z"
+      "title": "Singapour a mis en examen la société de cloud computing Megaspeed International pour avoir transféré illégalement 576 serveurs équipés de puces IA de pointe Nvidia à une autre société singapourienne",
+      "link": "https://droit.developpez.com/actu/390613/Singapour-a-mis-en-examen-la-societe-de-cloud-computing-Megaspeed-International-pour-avoir-transfere-illegalement-576-serveurs-equipes-de-puces-IA-de-pointe-Nvidia-a-une-autre-societe-singapourienne/",
+      "source": "Developpez.com",
+      "site": "droit.developpez.com",
+      "date": "2026-12-29T12:12:00.000Z"
     },
     {
-      "title": "La politique de confidentialité de PlayStation précise désormais que Sony s'autorise à utiliser vos données personnelles pour entraîner des modèles d'IA et d'apprentissage automatique, sans option de refus",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390605/La-politique-de-confidentialite-de-PlayStation-precise-desormais-que-Sony-s-autorise-a-utiliser-vos-donnees-personnelles-pour-entrainer-des-modeles-d-IA-et-d-apprentissage-automatique-sans-option-de-refus/",
+      "title": "Combien coûte un robot ?",
+      "link": "https://korben.info/combien-coute-un-robot.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-29T11:41:00.000Z"
+    },
+    {
+      "title": "Un ingénieur d'Anthropic estime que Claude devrait être autorisé à tuer dans certains cas et compare l'autonomie létale de l'IA aux interventions des forces de l'ordre et aux actes de guerre autorisés",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390614/Un-ingenieur-d-Anthropic-estime-que-Claude-devrait-etre-autorise-a-tuer-dans-certains-cas-et-compare-l-autonomie-letale-de-l-IA-aux-interventions-des-forces-de-l-ordre-et-aux-actes-de-guerre-autorises/",
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-28T18:41:00.000Z"
+      "date": "2026-12-29T11:25:00.000Z"
     },
     {
-      "title": "Anthropic collectait des données de configuration de certains ordinateurs via Claude",
+      "title": "Anthropic volerait-il les travaux des chercheurs et bloquerait-il leurs comptes ? Des utilisateurs rapportent que leurs idées inédites partagées avec l'IA Claude ont été exploitées par le laboratoire d'IA",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390611/Anthropic-volerait-il-les-travaux-des-chercheurs-et-bloquerait-il-leurs-comptes-Des-utilisateurs-rapportent-que-leurs-idees-inedites-partagees-avec-l-IA-Claude-ont-ete-exploitees-par-le-laboratoire-d-IA/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-29T11:00:00.000Z"
+    },
+    {
+      "title": "Citrix alerte sur un piratage de son service de gestion des terminaux",
+      "link": "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-29T10:58:51.000Z"
+    },
+    {
+      "title": "Avec Codex Cloud, OpenAI permet de prototyper une app iPhone sans Xcode",
+      "link": "https://next.ink/275873/avec-codex-cloud-openai-permet-de-prototyper-une-app-iphone-sans-xcode/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-29T09:13:56.000Z"
+    },
+    {
+      "title": "Revue de presse de l’April pour la semaine 52 de l’année 2026",
+      "link": "https://linuxfr.org/news/revue-de-presse-de-l-april-pour-la-semaine-52-de-l-annee-2026",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-29T08:54:09.000Z"
+    },
+    {
+      "title": "pyinfra : votre infrastructure mérite du vrai code Python, pas de la soupe YAML",
+      "link": "https://linuxfr.org/news/pyinfra-votre-infrastructure-merite-du-vrai-code-python-pas-de-la-soupe-yaml",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-29T08:48:55.000Z"
+    },
+    {
+      "title": "Une antenne Starlink piratée en direct au 40C3",
+      "link": "https://korben.info/starlink-terminal-40c3.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-29T08:40:14.000Z"
+    },
+    {
+      "title": "Votre iPhone se remplit tout seul ? Jetez un œil à vos AirPods Pro 3",
+      "link": "https://korben.info/airpods-pro-3-bug-stockage-iphone.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-29T08:23:05.000Z"
+    },
+    {
+      "title": "[Màj] Anthropic reconnait la collecte des données de configuration d’appareils via Claude",
       "link": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-28T16:03:00.000Z"
-    },
-    {
-      "title": "☕️ Un remaster pour le fond d’écran de Windows XP, sans IA ni réunion interminable",
-      "link": "https://next.ink/brief-article/un-remaster-pour-le-fond-decran-de-windows-xp-sans-ia-ni-reunion-interminable/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-28T15:36:11.000Z"
-    },
-    {
-      "title": "Microsoft rend payants les sept outils d'IA de Notepad et celui de création d'images de Paint sous Windows 11. Les abonnements commencent à 9,99 $ par mois",
-      "link": "https://windows.developpez.com/actu/390603/Microsoft-rend-payants-les-sept-outils-d-IA-de-Notepad-et-celui-de-creation-d-images-de-Paint-sous-Windows-11-Les-abonnements-commencent-a-9-99-par-mois/",
-      "source": "Developpez.com",
-      "site": "windows.developpez.com",
-      "date": "2026-12-28T15:08:00.000Z"
-    },
-    {
-      "title": "Mario saute et c'est l'IA qui pilote",
-      "link": "https://korben.info/reseaux-neurones-super-mario-bros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-28T13:04:39.000Z"
-    },
-    {
-      "title": "Shellvetica - La police qui répond à vos commandes Unix",
-      "link": "https://korben.info/shellvetica-unix-police-truetype.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-28T12:50:21.000Z"
+      "date": "2026-12-29T07:57:01.000Z"
     },
     {
       "title": "April, mots croisés, prairie de lamas et soutien financier",
@@ -57,34 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "LinuxFr.org",
       "site": "linuxfr.org",
       "date": "2026-12-28T12:41:57.000Z"
-    },
-    {
-      "title": "Le coût de l'assurance de la dette par le biais de swaps sur défaillance de crédit a atteint des niveaux records en décembre 2026 pour les principaux emprunteurs du secteur de l'IA, tels qu'Oracle et Nvidia",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390575/Le-cout-de-l-assurance-de-la-dette-par-le-biais-de-swaps-sur-defaillance-de-credit-a-atteint-des-niveaux-records-en-decembre-2026-pour-les-principaux-emprunteurs-du-secteur-de-l-IA-tels-qu-Oracle-et-Nvidia/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-28T12:24:00.000Z"
-    },
-    {
-      "title": "Windows 3.1 - Le code source a fuité",
-      "link": "https://korben.info/windows-3-1-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-28T08:44:53.000Z"
-    },
-    {
-      "title": "Clé GPG sur YubiKey : rotation hors ligne avec Tails",
-      "link": "https://maelgangloff.fr/blog/fr/rotation-cle-gpg-ceremonie-yubikey/",
-      "source": "Journal du hacker",
-      "site": "maelgangloff.fr",
-      "date": "2026-12-28T01:32:54.000Z"
-    },
-    {
-      "title": "Side channel attack : comment une puce trahit ses secrets sans être piratée",
-      "link": "https://dunalis.fr/blog/side-channel-attack-canal-auxiliaire",
-      "source": "Journal du hacker",
-      "site": "dunalis.fr",
-      "date": "2026-12-27T16:34:03.000Z"
     }
   ]
 };

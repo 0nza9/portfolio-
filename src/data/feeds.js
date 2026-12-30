@@ -1,7 +1,14 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-30T17:04:46.340Z",
+  "updated": "2026-12-30T22:10:10.862Z",
   "items": [
+    {
+      "title": "SpaceX sollicite l'autorisation de déployer une constellation de 605 satellites baptisée « Lunarlink », qui assurerait une connectivité à la surface de la Lune et dans l'espace situé entre la Terre et la Lune",
+      "link": "https://reseau.developpez.com/actu/390685/SpaceX-sollicite-l-autorisation-de-deployer-une-constellation-de-605-satellites-baptisee-Lunarlink-qui-assurerait-une-connectivite-a-la-surface-de-la-Lune-et-dans-l-espace-situe-entre-la-Terre-et-la-Lune/",
+      "source": "Developpez.com",
+      "site": "reseau.developpez.com",
+      "date": "2026-12-30T18:14:00.000Z"
+    },
     {
       "title": "Alexandr Wang, 29 ans, responsable de l'IA chez Meta, a qualifié les humains de « stupides » et a prédit une société post-IA dans laquelle les humains ne travailleraient plus",
       "link": "https://intelligence-artificielle.developpez.com/actu/390679/Alexandr-Wang-29-ans-responsable-de-l-IA-chez-Meta-a-qualifie-les-humains-de-stupides-et-a-predit-une-societe-post-IA-dans-laquelle-les-humains-ne-travailleraient-plus/",
@@ -43,13 +50,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Korben",
       "site": "korben.info",
       "date": "2026-12-30T14:09:05.000Z"
-    },
-    {
-      "title": "Claude Opus 5.6 crée ses propres règles sans en informer les utilisateurs, Anthropic reconnaissant que l'IA Claude a tendance à imposer des restrictions inutiles et à modifier les données sans avertissement",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390661/Claude-Opus-5-6-cree-ses-propres-regles-sans-en-informer-les-utilisateurs-Anthropic-reconnaissant-que-l-IA-Claude-a-tendance-a-imposer-des-restrictions-inutiles-et-a-modifier-les-donnees-sans-avertissement/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-30T13:23:00.000Z"
     },
     {
       "title": "MOOC pour se former à l'écoconception logicielle",

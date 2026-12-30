@@ -1,20 +1,76 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-30T06:36:38.529Z",
+  "updated": "2026-12-30T17:04:46.340Z",
   "items": [
     {
-      "title": "Squarefoot - Le Tamagotchi GPS qui survivra à votre canapé",
-      "link": "https://korben.info/squarefoot-tamagotchi-explorer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-30T06:09:02.000Z"
-    },
-    {
-      "title": "« Ils pourraient débrancher la prise » : De plus en plus d'entreprises et institutions de l'UE abandonnent les solutions d'IA américaines au profit d'alternatives locales ou ouvertes",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390650/-Ils-pourraient-debrancher-la-prise-De-plus-en-plus-d-entreprises-et-institutions-de-l-UE-abandonnent-les-solutions-d-IA-americaines-au-profit-d-alternatives-locales-ou-ouvertes/",
+      "title": "Alexandr Wang, 29 ans, responsable de l'IA chez Meta, a qualifié les humains de « stupides » et a prédit une société post-IA dans laquelle les humains ne travailleraient plus",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390679/Alexandr-Wang-29-ans-responsable-de-l-IA-chez-Meta-a-qualifie-les-humains-de-stupides-et-a-predit-une-societe-post-IA-dans-laquelle-les-humains-ne-travailleraient-plus/",
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-29T23:45:00.000Z"
+      "date": "2026-12-30T16:27:00.000Z"
+    },
+    {
+      "title": "« Les altruistes efficaces ont raison sur presque tout », avance le patron de l’IA de Meta",
+      "link": "https://next.ink/276200/les-altruistes-efficaces-ont-raison-sur-presque-tout-avance-le-patron-de-lia-de-meta/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-30T16:22:00.000Z"
+    },
+    {
+      "title": "Les agents IA compliquent la vie des conseillers du service client. Ils doivent adapter leurs mesures de sécurité pour déjouer les tentatives d'hameçonnage et de contournement des obstacles bureaucratiques",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390680/Les-agents-IA-compliquent-la-vie-des-conseillers-du-service-client-Ils-doivent-adapter-leurs-mesures-de-securite-pour-dejouer-les-tentatives-d-hameconnage-et-de-contournement-des-obstacles-bureaucratiques/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-30T16:21:00.000Z"
+    },
+    {
+      "title": "Face aux cyberattaques, l’État débranche des sites et prévient que ce n’est pas fini",
+      "link": "https://next.ink/276188/face-aux-cyberattaques-letat-debranche-des-sites-et-previent-que-ce-nest-pas-fini/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-30T16:11:20.000Z"
+    },
+    {
+      "title": "SpaceX veut lancer un réseau de satellites pour les communications lunaires : LunarLink",
+      "link": "https://next.ink/276189/spacex-veut-lancer-un-reseau-de-satellites-pour-les-communications-lunaires-lunarlink/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-30T15:54:14.000Z"
+    },
+    {
+      "title": "Faille Touchpad ASUS - Faut-il jeter votre ordinateur portable ? (non)",
+      "link": "https://korben.info/asus-faille-touchpad-pilotes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-30T14:09:05.000Z"
+    },
+    {
+      "title": "Claude Opus 5.6 crée ses propres règles sans en informer les utilisateurs, Anthropic reconnaissant que l'IA Claude a tendance à imposer des restrictions inutiles et à modifier les données sans avertissement",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390661/Claude-Opus-5-6-cree-ses-propres-regles-sans-en-informer-les-utilisateurs-Anthropic-reconnaissant-que-l-IA-Claude-a-tendance-a-imposer-des-restrictions-inutiles-et-a-modifier-les-donnees-sans-avertissement/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-30T13:23:00.000Z"
+    },
+    {
+      "title": "MOOC pour se former à l'écoconception logicielle",
+      "link": "https://linuxfr.org/news/mooc-pour-se-former-a-l-ecoconception-logicielle",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-30T13:01:30.000Z"
+    },
+    {
+      "title": "WinDroid - Remettez Windows 10 Mobile au fond de votre poche",
+      "link": "https://korben.info/windroid-windows-10-mobile-android.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-30T08:32:00.000Z"
+    },
+    {
+      "title": "Neo98 - Windows 98 débarque enfin sur Mac",
+      "link": "https://korben.info/windows-98-mac-apple-silicon-neo98.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-30T08:29:42.000Z"
     },
     {
       "title": "Association LinuxFr et site LinuxFr.org en 2025/2026",
@@ -29,62 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "LinuxFr.org",
       "site": "linuxfr.org",
       "date": "2026-12-29T22:57:44.000Z"
-    },
-    {
-      "title": "Un nouveau projet de loi oblige les Américains à communiquer leur nom, leur numéro de téléphone et leur adresse IP pour télécharger une intelligence artificielle chinoise",
-      "link": "https://droit.developpez.com/actu/390645/Un-nouveau-projet-de-loi-oblige-les-Americains-a-communiquer-leur-nom-leur-numero-de-telephone-et-leur-adresse-IP-pour-telecharger-une-intelligence-artificielle-chinoise/",
-      "source": "Developpez.com",
-      "site": "droit.developpez.com",
-      "date": "2026-12-29T17:43:00.000Z"
-    },
-    {
-      "title": "Google affirme qu'un pirate a dérobé les modèles d'IA Gemini 4 Hydrogen et Carbon après s'être introduit dans un environnement de test cloud, en exploitant une faille liée aux identifiants d'un employé",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390637/Google-affirme-qu-un-pirate-a-derobe-les-modeles-d-IA-Gemini-4-Hydrogen-et-Carbon-apres-s-etre-introduit-dans-un-environnement-de-test-cloud-en-exploitant-une-faille-liee-aux-identifiants-d-un-employe/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-29T17:39:00.000Z"
-    },
-    {
-      "title": "Au 20e jour de grève chez OVH, de maigres avancées et des discussions au point mort",
-      "link": "https://next.ink/275993/au-20e-jour-de-greve-chez-ovh-de-maigres-avancees-et-des-discussions-au-point-mort/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-29T16:24:57.000Z"
-    },
-    {
-      "title": "La mémoire vive chinoise devient un peu plus fréquentable aux États-Unis",
-      "link": "https://next.ink/276022/la-memoire-vive-chinoise-devient-un-peu-plus-frequentable-aux-etats-unis/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-29T16:11:31.000Z"
-    },
-    {
-      "title": "iPhone - Les réglages de l'État allemand à copier (ou pas)",
-      "link": "https://korben.info/iphone-bund-diensthandy.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-29T15:54:33.000Z"
-    },
-    {
-      "title": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
-      "link": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-29T15:25:11.000Z"
-    },
-    {
-      "title": "Naissance de WLBR: l'association de GIMP!… en France!",
-      "link": "https://linuxfr.org/news/naissance-de-wlbr-l-association-de-gimp-en-france",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-29T15:16:55.000Z"
-    },
-    {
-      "title": "J'ai testé Stem Fission, l'IA qui vire la voix des chansons",
-      "link": "https://korben.info/stem-fission.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-29T13:39:41.000Z"
     }
   ]
 };

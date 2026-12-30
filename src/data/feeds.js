@@ -1,7 +1,35 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-29T22:14:39.845Z",
+  "updated": "2026-12-30T06:36:38.529Z",
   "items": [
+    {
+      "title": "Squarefoot - Le Tamagotchi GPS qui survivra à votre canapé",
+      "link": "https://korben.info/squarefoot-tamagotchi-explorer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "source": "Korben",
+      "site": "korben.info",
+      "date": "2026-12-30T06:09:02.000Z"
+    },
+    {
+      "title": "« Ils pourraient débrancher la prise » : De plus en plus d'entreprises et institutions de l'UE abandonnent les solutions d'IA américaines au profit d'alternatives locales ou ouvertes",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390650/-Ils-pourraient-debrancher-la-prise-De-plus-en-plus-d-entreprises-et-institutions-de-l-UE-abandonnent-les-solutions-d-IA-americaines-au-profit-d-alternatives-locales-ou-ouvertes/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-29T23:45:00.000Z"
+    },
+    {
+      "title": "Association LinuxFr et site LinuxFr.org en 2025/2026",
+      "link": "https://linuxfr.org/news/association-linuxfr-et-site-linuxfr-org-en-2025-2026",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-29T22:58:28.000Z"
+    },
+    {
+      "title": "Rétrospective 2026 du site LinuxFr et du podcast Projets Libres",
+      "link": "https://linuxfr.org/news/retrospective-2026-du-site-linuxfr-et-du-podcast-projets-libres",
+      "source": "LinuxFr.org",
+      "site": "linuxfr.org",
+      "date": "2026-12-29T22:57:44.000Z"
+    },
     {
       "title": "Un nouveau projet de loi oblige les Américains à communiquer leur nom, leur numéro de téléphone et leur adresse IP pour télécharger une intelligence artificielle chinoise",
       "link": "https://droit.developpez.com/actu/390645/Un-nouveau-projet-de-loi-oblige-les-Americains-a-communiquer-leur-nom-leur-numero-de-telephone-et-leur-adresse-IP-pour-telecharger-une-intelligence-artificielle-chinoise/",
@@ -15,13 +43,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
       "date": "2026-12-29T17:39:00.000Z"
-    },
-    {
-      "title": "Anthropic supprime une fonctionnalité de Claude qui analysait vos appareils à votre insu : le module non documenté « Umber Finch » collectait secrètement des informations sur votre ordinateur",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390638/Anthropic-supprime-une-fonctionnalite-de-Claude-qui-analysait-vos-appareils-a-votre-insu-le-module-non-documente-Umber-Finch-collectait-secretement-des-informations-sur-votre-ordinateur/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-29T17:37:00.000Z"
     },
     {
       "title": "Au 20e jour de grève chez OVH, de maigres avancées et des discussions au point mort",
@@ -64,27 +85,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Korben",
       "site": "korben.info",
       "date": "2026-12-29T13:39:41.000Z"
-    },
-    {
-      "title": "Tailscale - Limitez votre agent IA à une seule machine",
-      "link": "https://korben.info/tailscale-agents-ia-acces-reseau.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-29T13:25:21.000Z"
-    },
-    {
-      "title": "Revue de presse de l’April pour la semaine 52 de l’année 2026",
-      "link": "https://linuxfr.org/news/revue-de-presse-de-l-april-pour-la-semaine-52-de-l-annee-2026",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-29T08:54:09.000Z"
-    },
-    {
-      "title": "pyinfra : votre infrastructure mérite du vrai code Python, pas de la soupe YAML",
-      "link": "https://linuxfr.org/news/pyinfra-votre-infrastructure-merite-du-vrai-code-python-pas-de-la-soupe-yaml",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-29T08:48:55.000Z"
     }
   ]
 };

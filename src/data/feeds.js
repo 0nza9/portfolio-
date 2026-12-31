@@ -1,7 +1,14 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-30T22:10:10.862Z",
+  "updated": "2026-12-31T06:30:53.833Z",
   "items": [
+    {
+      "title": "Firefox, le petit navigateur qui a su s'imposer, fait désormais tourner une entreprise de 800 millions de dollars. Sur l'impulsion de la législation DMA, le navigateur frôle 5 % de parts de marché en Europe",
+      "link": "https://web.developpez.com/actu/390688/Firefox-le-petit-navigateur-qui-a-su-s-imposer-fait-desormais-tourner-une-entreprise-de-800-millions-de-dollars-Sur-l-impulsion-de-la-legislation-DMA-le-navigateur-frole-5-pourcent-de-parts-de-marche-en-Europe/",
+      "source": "Developpez.com",
+      "site": "web.developpez.com",
+      "date": "2026-12-31T01:01:00.000Z"
+    },
     {
       "title": "SpaceX sollicite l'autorisation de déployer une constellation de 605 satellites baptisée « Lunarlink », qui assurerait une connectivité à la surface de la Lune et dans l'espace situé entre la Terre et la Lune",
       "link": "https://reseau.developpez.com/actu/390685/SpaceX-sollicite-l-autorisation-de-deployer-une-constellation-de-605-satellites-baptisee-Lunarlink-qui-assurerait-une-connectivite-a-la-surface-de-la-Lune-et-dans-l-espace-situe-entre-la-Terre-et-la-Lune/",
@@ -22,13 +29,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Next",
       "site": "next.ink",
       "date": "2026-12-30T16:22:00.000Z"
-    },
-    {
-      "title": "Les agents IA compliquent la vie des conseillers du service client. Ils doivent adapter leurs mesures de sécurité pour déjouer les tentatives d'hameçonnage et de contournement des obstacles bureaucratiques",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390680/Les-agents-IA-compliquent-la-vie-des-conseillers-du-service-client-Ils-doivent-adapter-leurs-mesures-de-securite-pour-dejouer-les-tentatives-d-hameconnage-et-de-contournement-des-obstacles-bureaucratiques/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-30T16:21:00.000Z"
     },
     {
       "title": "Face aux cyberattaques, l’État débranche des sites et prévient que ce n’est pas fini",

@@ -1,90 +1,90 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-31T06:30:53.833Z",
+  "updated": "2026-12-31T16:28:08.710Z",
   "items": [
     {
-      "title": "Firefox, le petit navigateur qui a su s'imposer, fait désormais tourner une entreprise de 800 millions de dollars. Sur l'impulsion de la législation DMA, le navigateur frôle 5 % de parts de marché en Europe",
-      "link": "https://web.developpez.com/actu/390688/Firefox-le-petit-navigateur-qui-a-su-s-imposer-fait-desormais-tourner-une-entreprise-de-800-millions-de-dollars-Sur-l-impulsion-de-la-legislation-DMA-le-navigateur-frole-5-pourcent-de-parts-de-marche-en-Europe/",
-      "source": "Developpez.com",
-      "site": "web.developpez.com",
-      "date": "2026-12-31T01:01:00.000Z"
+      "title": "Toute l’équipe de Next vous souhaite une excellente année 2027 !",
+      "link": "https://next.ink/276099/toute-lequipe-de-next-vous-souhaite-une-excellente-annee-2027/",
+      "source": "Next",
+      "site": "next.ink",
+      "date": "2026-12-31T16:25:26.000Z"
     },
     {
-      "title": "SpaceX sollicite l'autorisation de déployer une constellation de 605 satellites baptisée « Lunarlink », qui assurerait une connectivité à la surface de la Lune et dans l'espace situé entre la Terre et la Lune",
-      "link": "https://reseau.developpez.com/actu/390685/SpaceX-sollicite-l-autorisation-de-deployer-une-constellation-de-605-satellites-baptisee-Lunarlink-qui-assurerait-une-connectivite-a-la-surface-de-la-Lune-et-dans-l-espace-situe-entre-la-Terre-et-la-Lune/",
-      "source": "Developpez.com",
-      "site": "reseau.developpez.com",
-      "date": "2026-12-30T18:14:00.000Z"
-    },
-    {
-      "title": "Alexandr Wang, 29 ans, responsable de l'IA chez Meta, a qualifié les humains de « stupides » et a prédit une société post-IA dans laquelle les humains ne travailleraient plus",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390679/Alexandr-Wang-29-ans-responsable-de-l-IA-chez-Meta-a-qualifie-les-humains-de-stupides-et-a-predit-une-societe-post-IA-dans-laquelle-les-humains-ne-travailleraient-plus/",
+      "title": "La Silicon Valley se demande si l'IA devrait nous gouverner : le secteur technologique semble convaincu qu'un « passage de relais » entre humain et IA est imminent",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390718/La-Silicon-Valley-se-demande-si-l-IA-devrait-nous-gouverner-le-secteur-technologique-semble-convaincu-qu-un-passage-de-relais-entre-humain-et-IA-est-imminent/",
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-30T16:27:00.000Z"
+      "date": "2026-12-31T16:01:00.000Z"
     },
     {
-      "title": "« Les altruistes efficaces ont raison sur presque tout », avance le patron de l’IA de Meta",
-      "link": "https://next.ink/276200/les-altruistes-efficaces-ont-raison-sur-presque-tout-avance-le-patron-de-lia-de-meta/",
+      "title": "Les États-Unis interdisent les paris sur la guerre et la mort",
+      "link": "https://next.ink/276487/les-etats-unis-interdisent-les-paris-sur-la-guerre-et-la-mort/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-30T16:22:00.000Z"
+      "date": "2026-12-31T15:44:52.000Z"
     },
     {
-      "title": "Face aux cyberattaques, l’État débranche des sites et prévient que ce n’est pas fini",
-      "link": "https://next.ink/276188/face-aux-cyberattaques-letat-debranche-des-sites-et-previent-que-ce-nest-pas-fini/",
+      "title": "Sur Spotify, les « artistes » IA ont perdu des millions d’auditeurs",
+      "link": "https://next.ink/276471/sur-spotify-les-artistes-ia-ont-perdu-des-millions-dauditeurs/",
       "source": "Next",
       "site": "next.ink",
-      "date": "2026-12-30T16:11:20.000Z"
+      "date": "2026-12-31T15:07:00.000Z"
     },
     {
-      "title": "SpaceX veut lancer un réseau de satellites pour les communications lunaires : LunarLink",
-      "link": "https://next.ink/276189/spacex-veut-lancer-un-reseau-de-satellites-pour-les-communications-lunaires-lunarlink/",
-      "source": "Next",
-      "site": "next.ink",
-      "date": "2026-12-30T15:54:14.000Z"
-    },
-    {
-      "title": "Faille Touchpad ASUS - Faut-il jeter votre ordinateur portable ? (non)",
-      "link": "https://korben.info/asus-faille-touchpad-pilotes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "PocketNT - De vrais logiciels Windows sur votre Android",
+      "link": "https://korben.info/pocketnt-windows-11-android-sans-root.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-30T14:09:05.000Z"
+      "date": "2026-12-31T14:30:00.000Z"
     },
     {
-      "title": "MOOC pour se former à l'écoconception logicielle",
-      "link": "https://linuxfr.org/news/mooc-pour-se-former-a-l-ecoconception-logicielle",
+      "title": "Le modèle d'IA Marlin-4B, un petit modèle open source gratuit ne nécessitant que 2,6 Go, atteint une performance de 115 téraflops par seconde, surpassant ainsi les modèles Mistral 24B et Gemma 12B",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390692/Le-modele-d-IA-Marlin-4B-un-petit-modele-open-source-gratuit-ne-necessitant-que-2-6-Go-atteint-une-performance-de-115-teraflops-par-seconde-surpassant-ainsi-les-modeles-Mistral-24B-et-Gemma-12B/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-31T14:04:00.000Z"
+    },
+    {
+      "title": "Mustafa Suleyman, PDG de Microsoft AI, met en garde contre une IA autosuffisante capable de générer des revenus, et prédit que l'IA finira par payer les frais de serveur et échappera au contrôle humain",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390695/Mustafa-Suleyman-PDG-de-Microsoft-AI-met-en-garde-contre-une-IA-autosuffisante-capable-de-generer-des-revenus-et-predit-que-l-IA-finira-par-payer-les-frais-de-serveur-et-echappera-au-controle-humain/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-31T14:02:00.000Z"
+    },
+    {
+      "title": "Fuite de données : le risque d'un crédit à votre nom",
+      "link": "https://ostraca.fr/blog/fuite-de-donnees-risque-credit-a-votre-nom/",
+      "source": "Journal du hacker",
+      "site": "ostraca.fr",
+      "date": "2026-12-31T12:04:12.000Z"
+    },
+    {
+      "title": "Human Coders News #793 · 12 news partagées par la communauté",
+      "link": "https://news.humancoders.com/newsletter/793",
+      "source": "Journal du hacker",
+      "site": "news.humancoders.com",
+      "date": "2026-12-31T10:24:48.000Z"
+    },
+    {
+      "title": "Actualité Cybersécurité de la semaine du 28/12/2026",
+      "link": "https://newsletter.erreur403.fr/p/erreur-403-108-vague-de-cyberattaques-contre-les-services-etatiques",
+      "source": "Journal du hacker",
+      "site": "newsletter.erreur403.fr",
+      "date": "2026-12-31T10:05:33.000Z"
+    },
+    {
+      "title": "Aux origines du second GPU, une bande de fidèles collègues de la Silicon Valley",
+      "link": "https://linuxfr.org/news/aux-origines-du-second-gpu-une-bande-de-fideles-collegues-de-la-silicon-valley",
       "source": "LinuxFr.org",
       "site": "linuxfr.org",
-      "date": "2026-12-30T13:01:30.000Z"
+      "date": "2026-12-31T08:35:47.000Z"
     },
     {
-      "title": "WinDroid - Remettez Windows 10 Mobile au fond de votre poche",
-      "link": "https://korben.info/windroid-windows-10-mobile-android.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "title": "FrostWire - Une IA aux commandes du client BitTorrent",
+      "link": "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "source": "Korben",
       "site": "korben.info",
-      "date": "2026-12-30T08:32:00.000Z"
-    },
-    {
-      "title": "Neo98 - Windows 98 débarque enfin sur Mac",
-      "link": "https://korben.info/windows-98-mac-apple-silicon-neo98.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "source": "Korben",
-      "site": "korben.info",
-      "date": "2026-12-30T08:29:42.000Z"
-    },
-    {
-      "title": "Association LinuxFr et site LinuxFr.org en 2025/2026",
-      "link": "https://linuxfr.org/news/association-linuxfr-et-site-linuxfr-org-en-2025-2026",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-29T22:58:28.000Z"
-    },
-    {
-      "title": "Rétrospective 2026 du site LinuxFr et du podcast Projets Libres",
-      "link": "https://linuxfr.org/news/retrospective-2026-du-site-linuxfr-et-du-podcast-projets-libres",
-      "source": "LinuxFr.org",
-      "site": "linuxfr.org",
-      "date": "2026-12-29T22:57:44.000Z"
+      "date": "2026-12-31T08:00:00.000Z"
     }
   ]
 };

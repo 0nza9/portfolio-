@@ -1,27 +1,34 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2027-01-01T12:53:06.089Z",
+  "updated": "2027-01-01T22:17:05.399Z",
   "items": [
+    {
+      "title": "SpaceX lance le modèle d'IA Grok 5 en version bêta, destiné à la résolution de problèmes de programmation, d'ingénierie, de mathématiques et de sciences, avec un bond en avant par rapport à son prédécesseur",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390732/SpaceX-lance-le-modele-d-IA-Grok-5-en-version-beta-destine-a-la-resolution-de-problemes-de-programmation-d-ingenierie-de-mathematiques-et-de-sciences-avec-un-bond-en-avant-par-rapport-a-son-predecesseur/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2027-01-01T18:45:00.000Z"
+    },
+    {
+      "title": "Veille 89 - 25 actus qu'il ne fallait pas rater cette semaine",
+      "link": "https://www.camilleroux.com/faille-glibc-root-linux-llm-asm-veille-89/",
+      "source": "Journal du hacker",
+      "site": "camilleroux.com",
+      "date": "2027-01-01T14:59:00.000Z"
+    },
+    {
+      "title": "Alibaba lance Qwen-Image-3.5, un modèle d'IA multimodale de génération rapide d'image, qui promet une stabilité au niveau du pixel même après des centaines de modifications",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390730/Alibaba-lance-Qwen-Image-3-5-un-modele-d-IA-multimodale-de-generation-rapide-d-image-qui-promet-une-stabilite-au-niveau-du-pixel-meme-apres-des-centaines-de-modifications/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2027-01-01T14:13:00.000Z"
+    },
     {
       "title": "Au troisième trimestre 2026, OpenAI a perdu 13,5 milliards, soit plus que les pertes cumulées de son concurrent Anthropic depuis sa création. L'entreprise prévoit de brûler au total 45 milliards en 2026",
       "link": "https://intelligence-artificielle.developpez.com/actu/390727/Au-troisieme-trimestre-2026-OpenAI-a-perdu-13-5-milliards-soit-plus-que-les-pertes-cumulees-de-son-concurrent-Anthropic-depuis-sa-creation-L-entreprise-prevoit-de-bruler-au-total-45-milliards-en-2026/",
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
       "date": "2027-01-01T11:49:00.000Z"
-    },
-    {
-      "title": "Gitea, la forge logicielle de gestion de projets Git, sort sa version majeure 29 avec des files d'attente de fusion, des suggestions de code, et une migration simplifiée depuis GitHub et Bitbucket",
-      "link": "https://alm.developpez.com/actu/390721/Gitea-la-forge-logicielle-de-gestion-de-projets-Git-sort-sa-version-majeure-29-avec-des-files-d-attente-de-fusion-des-suggestions-de-code-et-une-migration-simplifiee-depuis-GitHub-et-Bitbucket/",
-      "source": "Developpez.com",
-      "site": "alm.developpez.com",
-      "date": "2027-01-01T06:35:00.000Z"
-    },
-    {
-      "title": "Le jeu Grand Theft Auto VI (GTA 6) de Rockstar Games clôture l'année 2026 avec environ 65 millions d'exemplaires vendus et 5,4 milliards $ de chiffre d'affaires en moins d'un mois après sa sortie",
-      "link": "https://jeux.developpez.com/actu/390720/Le-jeu-Grand-Theft-Auto-VI-GTA-6-de-Rockstar-Games-cloture-l-annee-2026-avec-environ-65-millions-d-exemplaires-vendus-et-5-4-milliards-de-chiffre-d-affaires-en-moins-d-un-mois-apres-sa-sortie/",
-      "source": "Developpez.com",
-      "site": "jeux.developpez.com",
-      "date": "2027-01-01T06:25:00.000Z"
     },
     {
       "title": "Rétrospective 2026 : mon homelab, un an plus tard",
@@ -64,13 +71,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "ostraca.fr",
       "date": "2026-12-31T12:04:12.000Z"
-    },
-    {
-      "title": "Human Coders News #793 · 12 news partagées par la communauté",
-      "link": "https://news.humancoders.com/newsletter/793",
-      "source": "Journal du hacker",
-      "site": "news.humancoders.com",
-      "date": "2026-12-31T10:24:48.000Z"
     },
     {
       "title": "Aux origines du second GPU, une bande de fidèles collègues de la Silicon Valley",

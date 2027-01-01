@@ -1,13 +1,27 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2027-01-01T01:25:40.745Z",
+  "updated": "2027-01-01T12:53:06.089Z",
   "items": [
     {
-      "title": "« Artificial » : un thriller horrifique qui retrace la genèse d'OpenAI et l'avènement d'une IA apocalyptique. Il dépeint l'hubris et la froideur de Sam Altman et d'autres magnats de la tech comme Elon Musk",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390722/-Artificial-un-thriller-horrifique-qui-retrace-la-genese-d-OpenAI-et-l-avenement-d-une-IA-apocalyptique-Il-depeint-l-hubris-et-la-froideur-de-Sam-Altman-et-d-autres-magnats-de-la-tech-comme-Elon-Musk/",
+      "title": "Au troisième trimestre 2026, OpenAI a perdu 13,5 milliards, soit plus que les pertes cumulées de son concurrent Anthropic depuis sa création. L'entreprise prévoit de brûler au total 45 milliards en 2026",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390727/Au-troisieme-trimestre-2026-OpenAI-a-perdu-13-5-milliards-soit-plus-que-les-pertes-cumulees-de-son-concurrent-Anthropic-depuis-sa-creation-L-entreprise-prevoit-de-bruler-au-total-45-milliards-en-2026/",
       "source": "Developpez.com",
       "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-31T17:53:00.000Z"
+      "date": "2027-01-01T11:49:00.000Z"
+    },
+    {
+      "title": "Gitea, la forge logicielle de gestion de projets Git, sort sa version majeure 29 avec des files d'attente de fusion, des suggestions de code, et une migration simplifiée depuis GitHub et Bitbucket",
+      "link": "https://alm.developpez.com/actu/390721/Gitea-la-forge-logicielle-de-gestion-de-projets-Git-sort-sa-version-majeure-29-avec-des-files-d-attente-de-fusion-des-suggestions-de-code-et-une-migration-simplifiee-depuis-GitHub-et-Bitbucket/",
+      "source": "Developpez.com",
+      "site": "alm.developpez.com",
+      "date": "2027-01-01T06:35:00.000Z"
+    },
+    {
+      "title": "Le jeu Grand Theft Auto VI (GTA 6) de Rockstar Games clôture l'année 2026 avec environ 65 millions d'exemplaires vendus et 5,4 milliards $ de chiffre d'affaires en moins d'un mois après sa sortie",
+      "link": "https://jeux.developpez.com/actu/390720/Le-jeu-Grand-Theft-Auto-VI-GTA-6-de-Rockstar-Games-cloture-l-annee-2026-avec-environ-65-millions-d-exemplaires-vendus-et-5-4-milliards-de-chiffre-d-affaires-en-moins-d-un-mois-apres-sa-sortie/",
+      "source": "Developpez.com",
+      "site": "jeux.developpez.com",
+      "date": "2027-01-01T06:25:00.000Z"
     },
     {
       "title": "Rétrospective 2026 : mon homelab, un an plus tard",
@@ -22,13 +36,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Next",
       "site": "next.ink",
       "date": "2026-12-31T16:25:26.000Z"
-    },
-    {
-      "title": "La Silicon Valley se demande si l'IA devrait nous gouverner : le secteur technologique semble convaincu qu'un « passage de relais » entre humain et IA est imminent",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390718/La-Silicon-Valley-se-demande-si-l-IA-devrait-nous-gouverner-le-secteur-technologique-semble-convaincu-qu-un-passage-de-relais-entre-humain-et-IA-est-imminent/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-31T16:01:00.000Z"
     },
     {
       "title": "Les États-Unis interdisent les paris sur la guerre et la mort",
@@ -50,13 +57,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Korben",
       "site": "korben.info",
       "date": "2026-12-31T14:30:00.000Z"
-    },
-    {
-      "title": "Le modèle d'IA Marlin-4B, un petit modèle open source gratuit ne nécessitant que 2,6 Go, atteint une performance de 115 téraflops par seconde, surpassant ainsi les modèles Mistral 24B et Gemma 12B",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390692/Le-modele-d-IA-Marlin-4B-un-petit-modele-open-source-gratuit-ne-necessitant-que-2-6-Go-atteint-une-performance-de-115-teraflops-par-seconde-surpassant-ainsi-les-modeles-Mistral-24B-et-Gemma-12B/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-31T14:04:00.000Z"
     },
     {
       "title": "Fuite de données : le risque d'un crédit à votre nom",

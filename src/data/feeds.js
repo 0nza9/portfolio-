@@ -1,7 +1,21 @@
 // Généré automatiquement par scripts/fetch-feeds.mjs, ne pas modifier à la main.
 window.TECH_TALK_FEEDS = {
-  "updated": "2026-12-31T16:28:08.710Z",
+  "updated": "2027-01-01T01:25:40.745Z",
   "items": [
+    {
+      "title": "« Artificial » : un thriller horrifique qui retrace la genèse d'OpenAI et l'avènement d'une IA apocalyptique. Il dépeint l'hubris et la froideur de Sam Altman et d'autres magnats de la tech comme Elon Musk",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390722/-Artificial-un-thriller-horrifique-qui-retrace-la-genese-d-OpenAI-et-l-avenement-d-une-IA-apocalyptique-Il-depeint-l-hubris-et-la-froideur-de-Sam-Altman-et-d-autres-magnats-de-la-tech-comme-Elon-Musk/",
+      "source": "Developpez.com",
+      "site": "intelligence-artificielle.developpez.com",
+      "date": "2026-12-31T17:53:00.000Z"
+    },
+    {
+      "title": "Rétrospective 2026 : mon homelab, un an plus tard",
+      "link": "https://badraxas.com/retrospective-2026-mon-homelab-un-an-plus-tard/",
+      "source": "Journal du hacker",
+      "site": "badraxas.com",
+      "date": "2026-12-31T16:41:21.000Z"
+    },
     {
       "title": "Toute l’équipe de Next vous souhaite une excellente année 2027 !",
       "link": "https://next.ink/276099/toute-lequipe-de-next-vous-souhaite-une-excellente-annee-2027/",
@@ -45,13 +59,6 @@ window.TECH_TALK_FEEDS = {
       "date": "2026-12-31T14:04:00.000Z"
     },
     {
-      "title": "Mustafa Suleyman, PDG de Microsoft AI, met en garde contre une IA autosuffisante capable de générer des revenus, et prédit que l'IA finira par payer les frais de serveur et échappera au contrôle humain",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390695/Mustafa-Suleyman-PDG-de-Microsoft-AI-met-en-garde-contre-une-IA-autosuffisante-capable-de-generer-des-revenus-et-predit-que-l-IA-finira-par-payer-les-frais-de-serveur-et-echappera-au-controle-humain/",
-      "source": "Developpez.com",
-      "site": "intelligence-artificielle.developpez.com",
-      "date": "2026-12-31T14:02:00.000Z"
-    },
-    {
       "title": "Fuite de données : le risque d'un crédit à votre nom",
       "link": "https://ostraca.fr/blog/fuite-de-donnees-risque-credit-a-votre-nom/",
       "source": "Journal du hacker",
@@ -64,13 +71,6 @@ window.TECH_TALK_FEEDS = {
       "source": "Journal du hacker",
       "site": "news.humancoders.com",
       "date": "2026-12-31T10:24:48.000Z"
-    },
-    {
-      "title": "Actualité Cybersécurité de la semaine du 28/12/2026",
-      "link": "https://newsletter.erreur403.fr/p/erreur-403-108-vague-de-cyberattaques-contre-les-services-etatiques",
-      "source": "Journal du hacker",
-      "site": "newsletter.erreur403.fr",
-      "date": "2026-12-31T10:05:33.000Z"
     },
     {
       "title": "Aux origines du second GPU, une bande de fidèles collègues de la Silicon Valley",
